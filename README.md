@@ -23,14 +23,14 @@ Recent posts and longer notes are on [gelatoni.uk](https://gelatoni.uk/en/articl
 <!-- CONTRIBUTIONS:START -->
 ## Contributions, last 30 days
 
-2026-10-22 through 2026-11-20 · Asia/Shanghai · public repositories
+2026-10-23 through 2026-11-21 · Asia/Shanghai · public repositories
 
 | Repository | Commit | PR | Issue | Review |
 | --- | ---: | ---: | ---: | ---: |
-| [gelatoni-xh/tasuki-keifu-agent](https://github.com/gelatoni-xh/tasuki-keifu-agent) | 68 | 36 | 19 | 0 |
-| [gelatoni-xh/personal-site](https://github.com/gelatoni-xh/personal-site) | 70 | 21 | 4 | 0 |
-| [gelatoni-xh/tasuki-keifu](https://github.com/gelatoni-xh/tasuki-keifu) | 53 | 22 | 5 | 0 |
-| [gelatoni-xh/gelatoni-xh](https://github.com/gelatoni-xh/gelatoni-xh) | 32 | 4 | 3 | 0 |
+| [gelatoni-xh/tasuki-keifu-agent](https://github.com/gelatoni-xh/tasuki-keifu-agent) | 70 | 38 | 21 | 0 |
+| [gelatoni-xh/personal-site](https://github.com/gelatoni-xh/personal-site) | 73 | 22 | 4 | 0 |
+| [gelatoni-xh/tasuki-keifu](https://github.com/gelatoni-xh/tasuki-keifu) | 55 | 24 | 6 | 0 |
+| [gelatoni-xh/gelatoni-xh](https://github.com/gelatoni-xh/gelatoni-xh) | 36 | 5 | 3 | 0 |
 | [gelatoni-xh/telegram-job-alerts](https://github.com/gelatoni-xh/telegram-job-alerts) | 15 | 1 | 0 | 0 |
 
 <details>
@@ -38,22 +38,22 @@ Recent posts and longer notes are on [gelatoni.uk](https://gelatoni.uk/en/articl
 
 | Repository | Commit | PR | Issue | Review |
 | --- | ---: | ---: | ---: | ---: |
-| [gelatoni-xh/tasuki-keifu-agent](https://github.com/gelatoni-xh/tasuki-keifu-agent) | 68 | 36 | 19 | 0 |
-| [gelatoni-xh/personal-site](https://github.com/gelatoni-xh/personal-site) | 70 | 21 | 4 | 0 |
-| [gelatoni-xh/tasuki-keifu](https://github.com/gelatoni-xh/tasuki-keifu) | 53 | 22 | 5 | 0 |
-| [gelatoni-xh/gelatoni-xh](https://github.com/gelatoni-xh/gelatoni-xh) | 32 | 4 | 3 | 0 |
+| [gelatoni-xh/tasuki-keifu-agent](https://github.com/gelatoni-xh/tasuki-keifu-agent) | 70 | 38 | 21 | 0 |
+| [gelatoni-xh/personal-site](https://github.com/gelatoni-xh/personal-site) | 73 | 22 | 4 | 0 |
+| [gelatoni-xh/tasuki-keifu](https://github.com/gelatoni-xh/tasuki-keifu) | 55 | 24 | 6 | 0 |
+| [gelatoni-xh/gelatoni-xh](https://github.com/gelatoni-xh/gelatoni-xh) | 36 | 5 | 3 | 0 |
 | [gelatoni-xh/telegram-job-alerts](https://github.com/gelatoni-xh/telegram-job-alerts) | 15 | 1 | 0 | 0 |
 | [gelatoni-xh/telegram-channel-matrix](https://github.com/gelatoni-xh/telegram-channel-matrix) | 10 | 1 | 1 | 0 |
 | [gelatoni-xh/telegram-opportunity-atlas](https://github.com/gelatoni-xh/telegram-opportunity-atlas) | 10 | 1 | 0 | 0 |
 | [adorsys/keycloak-config-cli](https://github.com/adorsys/keycloak-config-cli) | 4 | 3 | 0 | 0 |
 | [gelatoni-xh/telegram-metadata](https://github.com/gelatoni-xh/telegram-metadata) | 6 | 1 | 0 | 0 |
-| [repowise-dev/repowise](https://github.com/repowise-dev/repowise) | 1 | 2 | 0 | 0 |
-| [apache/opennlp](https://github.com/apache/opennlp) | 1 | 1 | 0 | 0 |
+| [repowise-dev/repowise](https://github.com/repowise-dev/repowise) | 2 | 2 | 0 | 0 |
+| [apache/opennlp](https://github.com/apache/opennlp) | 1 | 2 | 0 | 0 |
+| [jbangdev/jbang](https://github.com/jbangdev/jbang) | 1 | 2 | 0 | 0 |
 | [checkstyle/checkstyle](https://github.com/checkstyle/checkstyle) | 1 | 1 | 0 | 0 |
-| [jbangdev/jbang](https://github.com/jbangdev/jbang) | 0 | 2 | 0 | 0 |
+| [CurvineIO/curvine](https://github.com/CurvineIO/curvine) | 1 | 1 | 0 | 0 |
 | [adrienverge/yamllint](https://github.com/adrienverge/yamllint) | 0 | 1 | 0 | 0 |
 | [apache/iggy](https://github.com/apache/iggy) | 0 | 1 | 0 | 0 |
-| [CurvineIO/curvine](https://github.com/CurvineIO/curvine) | 0 | 1 | 0 | 0 |
 | [gelatoni-xh/iggy](https://github.com/gelatoni-xh/iggy) | 0 | 1 | 0 | 0 |
 | [pmd/pmd](https://github.com/pmd/pmd) | 0 | 1 | 0 | 0 |
 
@@ -71,14 +71,14 @@ Recent posts and longer notes are on [gelatoni.uk](https://gelatoni.uk/en/articl
 <!-- TRAFFIC:START -->
 ## Service usage
 
-Previous day: **2026-11-20**, 00:00–24:00 Asia/Shanghai. Last 30 days: 2026-10-22 through 2026-11-20.
+Previous day: **2026-11-21**, 00:00–24:00 Asia/Shanghai. Last 30 days: 2026-10-23 through 2026-11-21.
 
 ### [Tasuki Keifu](https://tasukikeifu.com)
 
 | Metric | Prior day | Yesterday | Daily change | Last 30 days |
 | --- | ---: | ---: | ---: | ---: |
-| Views | 162 | 91 | -71 (-43.8%) | 1869 |
-| Visits | 49 | 19 | -30 (-61.2%) | 880 |
+| Views | 91 | 113 | +22 (+24.2%) | 1977 |
+| Visits | 19 | 19 | 0 (0%) | 886 |
 
 ### [AI Product Radar](https://t.me/ai_product_radar_cn)
 
@@ -86,23 +86,23 @@ Previous day: **2026-11-20**, 00:00–24:00 Asia/Shanghai. Last 30 days: 2026-10
 | --- | ---: | ---: |
 | Subscribers | 2 | 2 |
 | Status | Published | Published |
-| Items published | 8 | 8 |
+| Items published | 8 | 5 |
 
-Subscriber change yesterday: +0; snapshot collected: 2026-11-20T15:20:02.574Z.
-Current subscribers: 2 (2026-11-21; collected 2026-11-21 13:56:38 UTC).
-Yesterday's post: [view message](https://t.me/ai_product_radar_cn/24).
+Subscriber change yesterday: +0; snapshot collected: 2026-11-21T15:20:02.501Z.
+Current subscribers: 2 (2026-11-22; collected 2026-11-22 04:35:05 UTC).
+Yesterday's post: [view message](https://t.me/ai_product_radar_cn/26).
 
 ### [Steam Deals Radar](https://t.me/steam_deals_radar_cn)
 
 | Metric | Prior day | Yesterday |
 | --- | ---: | ---: |
-| Subscribers | — | 2 |
+| Subscribers | 2 | 2 |
 | Status | Published | Published |
-| Items published | 2 | 3 |
+| Items published | 3 | 2 |
 
-Subscriber change yesterday: —; snapshot collected: 2026-11-20T15:20:02.576Z.
-Current subscribers: 2 (2026-11-21; collected 2026-11-21 13:56:38 UTC).
-Yesterday's post: [view message](https://t.me/steam_deals_radar_cn/15).
+Subscriber change yesterday: +0; snapshot collected: 2026-11-21T15:20:03.920Z.
+Current subscribers: 2 (2026-11-22; collected 2026-11-22 04:35:05 UTC).
+Yesterday's post: [view message](https://t.me/steam_deals_radar_cn/16).
 
 Websites use Cloudflare Web Analytics; channel metrics include subscriber snapshots and publication receipts. Channel post views are not available through the Bot API. Products and metric types are not added together. Scheduled at 08:00 Asia/Shanghai (may be delayed). [Definitions and history](./analytics/README.md).
 <!-- TRAFFIC:END -->

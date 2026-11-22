@@ -1,44 +1,44 @@
 {
-  "generatedAt": "2026-11-21T13:56:39.534Z",
+  "generatedAt": "2026-11-22T04:35:06.604Z",
   "timezone": "Asia/Shanghai",
-  "startDate": "2026-10-22",
-  "endDate": "2026-11-20",
+  "startDate": "2026-10-23",
+  "endDate": "2026-11-21",
   "repositories": [
     {
       "name": "gelatoni-xh/tasuki-keifu-agent",
       "url": "https://github.com/gelatoni-xh/tasuki-keifu-agent",
-      "commits": 68,
-      "pullRequests": 36,
-      "issues": 19,
+      "commits": 70,
+      "pullRequests": 38,
+      "issues": 21,
       "reviews": 0,
-      "total": 123
+      "total": 129
     },
     {
       "name": "gelatoni-xh/personal-site",
       "url": "https://github.com/gelatoni-xh/personal-site",
-      "commits": 70,
-      "pullRequests": 21,
+      "commits": 73,
+      "pullRequests": 22,
       "issues": 4,
       "reviews": 0,
-      "total": 95
+      "total": 99
     },
     {
       "name": "gelatoni-xh/tasuki-keifu",
       "url": "https://github.com/gelatoni-xh/tasuki-keifu",
-      "commits": 53,
-      "pullRequests": 22,
-      "issues": 5,
+      "commits": 55,
+      "pullRequests": 24,
+      "issues": 6,
       "reviews": 0,
-      "total": 80
+      "total": 85
     },
     {
       "name": "gelatoni-xh/gelatoni-xh",
       "url": "https://github.com/gelatoni-xh/gelatoni-xh",
-      "commits": 32,
-      "pullRequests": 4,
+      "commits": 36,
+      "pullRequests": 5,
       "issues": 3,
       "reviews": 0,
-      "total": 39
+      "total": 44
     },
     {
       "name": "gelatoni-xh/telegram-job-alerts",
@@ -88,6 +88,15 @@
     {
       "name": "repowise-dev/repowise",
       "url": "https://github.com/repowise-dev/repowise",
+      "commits": 2,
+      "pullRequests": 2,
+      "issues": 0,
+      "reviews": 0,
+      "total": 4
+    },
+    {
+      "name": "apache/opennlp",
+      "url": "https://github.com/apache/opennlp",
       "commits": 1,
       "pullRequests": 2,
       "issues": 0,
@@ -95,13 +104,13 @@
       "total": 3
     },
     {
-      "name": "apache/opennlp",
-      "url": "https://github.com/apache/opennlp",
+      "name": "jbangdev/jbang",
+      "url": "https://github.com/jbangdev/jbang",
       "commits": 1,
-      "pullRequests": 1,
+      "pullRequests": 2,
       "issues": 0,
       "reviews": 0,
-      "total": 2
+      "total": 3
     },
     {
       "name": "checkstyle/checkstyle",
@@ -113,10 +122,10 @@
       "total": 2
     },
     {
-      "name": "jbangdev/jbang",
-      "url": "https://github.com/jbangdev/jbang",
-      "commits": 0,
-      "pullRequests": 2,
+      "name": "CurvineIO/curvine",
+      "url": "https://github.com/CurvineIO/curvine",
+      "commits": 1,
+      "pullRequests": 1,
       "issues": 0,
       "reviews": 0,
       "total": 2
@@ -133,15 +142,6 @@
     {
       "name": "apache/iggy",
       "url": "https://github.com/apache/iggy",
-      "commits": 0,
-      "pullRequests": 1,
-      "issues": 0,
-      "reviews": 0,
-      "total": 1
-    },
-    {
-      "name": "CurvineIO/curvine",
-      "url": "https://github.com/CurvineIO/curvine",
       "commits": 0,
       "pullRequests": 1,
       "issues": 0,
