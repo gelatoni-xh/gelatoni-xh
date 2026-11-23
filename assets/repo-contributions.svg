@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="1102" viewBox="0 0 900 1102" role="img" aria-labelledby="title desc">
 <title id="title">GitHub contributions by repository</title>
-<desc id="desc">Public repositories, 2026-10-23 to 2026-11-21 Asia/Shanghai. Counts combine commits, pull requests, issues, and reviews.</desc>
+<desc id="desc">Public repositories, 2026-10-24 to 2026-11-22 Asia/Shanghai. Counts combine commits, pull requests, issues, and reviews.</desc>
 <rect width="900" height="100%" fill="#ffffff"/>
 <text x="24" y="35" fill="#1f2937" font-family="Arial,sans-serif" font-size="21" font-weight="700">Last 30 days by repository</text>
-<text x="24" y="56" fill="#57606a" font-family="Arial,sans-serif" font-size="13">2026-10-23 – 2026-11-21 Asia/Shanghai · public activity</text>
+<text x="24" y="56" fill="#57606a" font-family="Arial,sans-serif" font-size="13">2026-10-24 – 2026-11-22 Asia/Shanghai · public activity</text>
 <rect x="24" y="74" width="10" height="10" rx="2" fill="#3178c6"/>
 <text x="40" y="84" fill="#374151" font-family="Arial,sans-serif" font-size="12">Commits</text>
 <rect x="109" y="74" width="10" height="10" rx="2" fill="#32a88a"/>
@@ -13,94 +13,94 @@
 <rect x="314" y="74" width="10" height="10" rx="2" fill="#d576a4"/>
 <text x="330" y="84" fill="#374151" font-family="Arial,sans-serif" font-size="12">Reviews</text>
 <text x="24" y="119" fill="#1f2937" font-family="Arial,sans-serif" font-size="14" font-weight="600">gelatoni-xh/tasuki-keifu-agent</text>
-<text x="875" y="119" text-anchor="end" fill="#1f2937" font-family="Arial,sans-serif" font-size="15" font-weight="700">129</text>
+<text x="875" y="119" text-anchor="end" fill="#1f2937" font-family="Arial,sans-serif" font-size="15" font-weight="700">132</text>
 <rect x="24" y="128" width="850" height="14" rx="3" fill="#f0f2f4"/>
-<rect x="24.00" y="128" width="461.24" height="14" fill="#3178c6"/>
-<rect x="485.24" y="128" width="250.39" height="14" fill="#32a88a"/>
-<rect x="735.63" y="128" width="138.37" height="14" fill="#e8a23a"/>
+<rect x="24.00" y="128" width="457.20" height="14" fill="#3178c6"/>
+<rect x="481.20" y="128" width="251.14" height="14" fill="#32a88a"/>
+<rect x="732.33" y="128" width="141.67" height="14" fill="#e8a23a"/>
 <text x="24" y="173" fill="#1f2937" font-family="Arial,sans-serif" font-size="14" font-weight="600">gelatoni-xh/personal-site</text>
 <text x="875" y="173" text-anchor="end" fill="#1f2937" font-family="Arial,sans-serif" font-size="15" font-weight="700">99</text>
 <rect x="24" y="182" width="850" height="14" rx="3" fill="#f0f2f4"/>
-<rect x="24.00" y="182" width="481.01" height="14" fill="#3178c6"/>
-<rect x="505.01" y="182" width="144.96" height="14" fill="#32a88a"/>
-<rect x="649.97" y="182" width="26.36" height="14" fill="#e8a23a"/>
+<rect x="24.00" y="182" width="470.08" height="14" fill="#3178c6"/>
+<rect x="494.08" y="182" width="141.67" height="14" fill="#32a88a"/>
+<rect x="635.74" y="182" width="25.76" height="14" fill="#e8a23a"/>
 <text x="24" y="227" fill="#1f2937" font-family="Arial,sans-serif" font-size="14" font-weight="600">gelatoni-xh/tasuki-keifu</text>
-<text x="875" y="227" text-anchor="end" fill="#1f2937" font-family="Arial,sans-serif" font-size="15" font-weight="700">85</text>
+<text x="875" y="227" text-anchor="end" fill="#1f2937" font-family="Arial,sans-serif" font-size="15" font-weight="700">94</text>
 <rect x="24" y="236" width="850" height="14" rx="3" fill="#f0f2f4"/>
-<rect x="24.00" y="236" width="362.40" height="14" fill="#3178c6"/>
-<rect x="386.40" y="236" width="158.14" height="14" fill="#32a88a"/>
-<rect x="544.54" y="236" width="39.53" height="14" fill="#e8a23a"/>
+<rect x="24.00" y="236" width="373.48" height="14" fill="#3178c6"/>
+<rect x="397.48" y="236" width="173.86" height="14" fill="#32a88a"/>
+<rect x="571.35" y="236" width="57.95" height="14" fill="#e8a23a"/>
 <text x="24" y="281" fill="#1f2937" font-family="Arial,sans-serif" font-size="14" font-weight="600">gelatoni-xh/gelatoni-xh</text>
 <text x="875" y="281" text-anchor="end" fill="#1f2937" font-family="Arial,sans-serif" font-size="15" font-weight="700">44</text>
 <rect x="24" y="290" width="850" height="14" rx="3" fill="#f0f2f4"/>
-<rect x="24.00" y="290" width="237.21" height="14" fill="#3178c6"/>
-<rect x="261.21" y="290" width="32.95" height="14" fill="#32a88a"/>
-<rect x="294.16" y="290" width="19.77" height="14" fill="#e8a23a"/>
+<rect x="24.00" y="290" width="231.82" height="14" fill="#3178c6"/>
+<rect x="255.82" y="290" width="32.20" height="14" fill="#32a88a"/>
+<rect x="288.02" y="290" width="19.32" height="14" fill="#e8a23a"/>
 <text x="24" y="335" fill="#1f2937" font-family="Arial,sans-serif" font-size="14" font-weight="600">gelatoni-xh/telegram-job-alerts</text>
 <text x="875" y="335" text-anchor="end" fill="#1f2937" font-family="Arial,sans-serif" font-size="15" font-weight="700">16</text>
 <rect x="24" y="344" width="850" height="14" rx="3" fill="#f0f2f4"/>
-<rect x="24.00" y="344" width="98.84" height="14" fill="#3178c6"/>
-<rect x="122.84" y="344" width="6.59" height="14" fill="#32a88a"/>
+<rect x="24.00" y="344" width="96.59" height="14" fill="#3178c6"/>
+<rect x="120.59" y="344" width="6.44" height="14" fill="#32a88a"/>
 <text x="24" y="389" fill="#1f2937" font-family="Arial,sans-serif" font-size="14" font-weight="600">gelatoni-xh/telegram-channel-matrix</text>
 <text x="875" y="389" text-anchor="end" fill="#1f2937" font-family="Arial,sans-serif" font-size="15" font-weight="700">12</text>
 <rect x="24" y="398" width="850" height="14" rx="3" fill="#f0f2f4"/>
-<rect x="24.00" y="398" width="65.89" height="14" fill="#3178c6"/>
-<rect x="89.89" y="398" width="6.59" height="14" fill="#32a88a"/>
-<rect x="96.48" y="398" width="6.59" height="14" fill="#e8a23a"/>
+<rect x="24.00" y="398" width="64.39" height="14" fill="#3178c6"/>
+<rect x="88.39" y="398" width="6.44" height="14" fill="#32a88a"/>
+<rect x="94.83" y="398" width="6.44" height="14" fill="#e8a23a"/>
 <text x="24" y="443" fill="#1f2937" font-family="Arial,sans-serif" font-size="14" font-weight="600">gelatoni-xh/telegram-opportunity-atlas</text>
 <text x="875" y="443" text-anchor="end" fill="#1f2937" font-family="Arial,sans-serif" font-size="15" font-weight="700">11</text>
 <rect x="24" y="452" width="850" height="14" rx="3" fill="#f0f2f4"/>
-<rect x="24.00" y="452" width="65.89" height="14" fill="#3178c6"/>
-<rect x="89.89" y="452" width="6.59" height="14" fill="#32a88a"/>
+<rect x="24.00" y="452" width="64.39" height="14" fill="#3178c6"/>
+<rect x="88.39" y="452" width="6.44" height="14" fill="#32a88a"/>
 <text x="24" y="497" fill="#1f2937" font-family="Arial,sans-serif" font-size="14" font-weight="600">adorsys/keycloak-config-cli</text>
 <text x="875" y="497" text-anchor="end" fill="#1f2937" font-family="Arial,sans-serif" font-size="15" font-weight="700">7</text>
 <rect x="24" y="506" width="850" height="14" rx="3" fill="#f0f2f4"/>
-<rect x="24.00" y="506" width="26.36" height="14" fill="#3178c6"/>
-<rect x="50.36" y="506" width="19.77" height="14" fill="#32a88a"/>
+<rect x="24.00" y="506" width="25.76" height="14" fill="#3178c6"/>
+<rect x="49.76" y="506" width="19.32" height="14" fill="#32a88a"/>
 <text x="24" y="551" fill="#1f2937" font-family="Arial,sans-serif" font-size="14" font-weight="600">gelatoni-xh/telegram-metadata</text>
 <text x="875" y="551" text-anchor="end" fill="#1f2937" font-family="Arial,sans-serif" font-size="15" font-weight="700">7</text>
 <rect x="24" y="560" width="850" height="14" rx="3" fill="#f0f2f4"/>
-<rect x="24.00" y="560" width="39.53" height="14" fill="#3178c6"/>
-<rect x="63.53" y="560" width="6.59" height="14" fill="#32a88a"/>
+<rect x="24.00" y="560" width="38.64" height="14" fill="#3178c6"/>
+<rect x="62.64" y="560" width="6.44" height="14" fill="#32a88a"/>
 <text x="24" y="605" fill="#1f2937" font-family="Arial,sans-serif" font-size="14" font-weight="600">repowise-dev/repowise</text>
 <text x="875" y="605" text-anchor="end" fill="#1f2937" font-family="Arial,sans-serif" font-size="15" font-weight="700">4</text>
 <rect x="24" y="614" width="850" height="14" rx="3" fill="#f0f2f4"/>
-<rect x="24.00" y="614" width="13.18" height="14" fill="#3178c6"/>
-<rect x="37.18" y="614" width="13.18" height="14" fill="#32a88a"/>
+<rect x="24.00" y="614" width="12.88" height="14" fill="#3178c6"/>
+<rect x="36.88" y="614" width="12.88" height="14" fill="#32a88a"/>
 <text x="24" y="659" fill="#1f2937" font-family="Arial,sans-serif" font-size="14" font-weight="600">apache/opennlp</text>
 <text x="875" y="659" text-anchor="end" fill="#1f2937" font-family="Arial,sans-serif" font-size="15" font-weight="700">3</text>
 <rect x="24" y="668" width="850" height="14" rx="3" fill="#f0f2f4"/>
-<rect x="24.00" y="668" width="6.59" height="14" fill="#3178c6"/>
-<rect x="30.59" y="668" width="13.18" height="14" fill="#32a88a"/>
+<rect x="24.00" y="668" width="6.44" height="14" fill="#3178c6"/>
+<rect x="30.44" y="668" width="12.88" height="14" fill="#32a88a"/>
 <text x="24" y="713" fill="#1f2937" font-family="Arial,sans-serif" font-size="14" font-weight="600">jbangdev/jbang</text>
 <text x="875" y="713" text-anchor="end" fill="#1f2937" font-family="Arial,sans-serif" font-size="15" font-weight="700">3</text>
 <rect x="24" y="722" width="850" height="14" rx="3" fill="#f0f2f4"/>
-<rect x="24.00" y="722" width="6.59" height="14" fill="#3178c6"/>
-<rect x="30.59" y="722" width="13.18" height="14" fill="#32a88a"/>
+<rect x="24.00" y="722" width="6.44" height="14" fill="#3178c6"/>
+<rect x="30.44" y="722" width="12.88" height="14" fill="#32a88a"/>
 <text x="24" y="767" fill="#1f2937" font-family="Arial,sans-serif" font-size="14" font-weight="600">checkstyle/checkstyle</text>
 <text x="875" y="767" text-anchor="end" fill="#1f2937" font-family="Arial,sans-serif" font-size="15" font-weight="700">2</text>
 <rect x="24" y="776" width="850" height="14" rx="3" fill="#f0f2f4"/>
-<rect x="24.00" y="776" width="6.59" height="14" fill="#3178c6"/>
-<rect x="30.59" y="776" width="6.59" height="14" fill="#32a88a"/>
+<rect x="24.00" y="776" width="6.44" height="14" fill="#3178c6"/>
+<rect x="30.44" y="776" width="6.44" height="14" fill="#32a88a"/>
 <text x="24" y="821" fill="#1f2937" font-family="Arial,sans-serif" font-size="14" font-weight="600">CurvineIO/curvine</text>
 <text x="875" y="821" text-anchor="end" fill="#1f2937" font-family="Arial,sans-serif" font-size="15" font-weight="700">2</text>
 <rect x="24" y="830" width="850" height="14" rx="3" fill="#f0f2f4"/>
-<rect x="24.00" y="830" width="6.59" height="14" fill="#3178c6"/>
-<rect x="30.59" y="830" width="6.59" height="14" fill="#32a88a"/>
+<rect x="24.00" y="830" width="6.44" height="14" fill="#3178c6"/>
+<rect x="30.44" y="830" width="6.44" height="14" fill="#32a88a"/>
 <text x="24" y="875" fill="#1f2937" font-family="Arial,sans-serif" font-size="14" font-weight="600">adrienverge/yamllint</text>
 <text x="875" y="875" text-anchor="end" fill="#1f2937" font-family="Arial,sans-serif" font-size="15" font-weight="700">1</text>
 <rect x="24" y="884" width="850" height="14" rx="3" fill="#f0f2f4"/>
-<rect x="24.00" y="884" width="6.59" height="14" fill="#32a88a"/>
+<rect x="24.00" y="884" width="6.44" height="14" fill="#32a88a"/>
 <text x="24" y="929" fill="#1f2937" font-family="Arial,sans-serif" font-size="14" font-weight="600">apache/iggy</text>
 <text x="875" y="929" text-anchor="end" fill="#1f2937" font-family="Arial,sans-serif" font-size="15" font-weight="700">1</text>
 <rect x="24" y="938" width="850" height="14" rx="3" fill="#f0f2f4"/>
-<rect x="24.00" y="938" width="6.59" height="14" fill="#32a88a"/>
+<rect x="24.00" y="938" width="6.44" height="14" fill="#32a88a"/>
 <text x="24" y="983" fill="#1f2937" font-family="Arial,sans-serif" font-size="14" font-weight="600">gelatoni-xh/iggy</text>
 <text x="875" y="983" text-anchor="end" fill="#1f2937" font-family="Arial,sans-serif" font-size="15" font-weight="700">1</text>
 <rect x="24" y="992" width="850" height="14" rx="3" fill="#f0f2f4"/>
-<rect x="24.00" y="992" width="6.59" height="14" fill="#32a88a"/>
+<rect x="24.00" y="992" width="6.44" height="14" fill="#32a88a"/>
 <text x="24" y="1037" fill="#1f2937" font-family="Arial,sans-serif" font-size="14" font-weight="600">pmd/pmd</text>
 <text x="875" y="1037" text-anchor="end" fill="#1f2937" font-family="Arial,sans-serif" font-size="15" font-weight="700">1</text>
 <rect x="24" y="1046" width="850" height="14" rx="3" fill="#f0f2f4"/>
-<rect x="24.00" y="1046" width="6.59" height="14" fill="#32a88a"/>
+<rect x="24.00" y="1046" width="6.44" height="14" fill="#32a88a"/>
 </svg>

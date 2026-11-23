@@ -23,13 +23,13 @@ Recent posts and longer notes are on [gelatoni.uk](https://gelatoni.uk/en/articl
 <!-- CONTRIBUTIONS:START -->
 ## Contributions, last 30 days
 
-2026-10-23 through 2026-11-21 · Asia/Shanghai · public repositories
+2026-10-24 through 2026-11-22 · Asia/Shanghai · public repositories
 
 | Repository | Commit | PR | Issue | Review |
 | --- | ---: | ---: | ---: | ---: |
-| [gelatoni-xh/tasuki-keifu-agent](https://github.com/gelatoni-xh/tasuki-keifu-agent) | 70 | 38 | 21 | 0 |
+| [gelatoni-xh/tasuki-keifu-agent](https://github.com/gelatoni-xh/tasuki-keifu-agent) | 71 | 39 | 22 | 0 |
 | [gelatoni-xh/personal-site](https://github.com/gelatoni-xh/personal-site) | 73 | 22 | 4 | 0 |
-| [gelatoni-xh/tasuki-keifu](https://github.com/gelatoni-xh/tasuki-keifu) | 55 | 24 | 6 | 0 |
+| [gelatoni-xh/tasuki-keifu](https://github.com/gelatoni-xh/tasuki-keifu) | 58 | 27 | 9 | 0 |
 | [gelatoni-xh/gelatoni-xh](https://github.com/gelatoni-xh/gelatoni-xh) | 36 | 5 | 3 | 0 |
 | [gelatoni-xh/telegram-job-alerts](https://github.com/gelatoni-xh/telegram-job-alerts) | 15 | 1 | 0 | 0 |
 
@@ -38,9 +38,9 @@ Recent posts and longer notes are on [gelatoni.uk](https://gelatoni.uk/en/articl
 
 | Repository | Commit | PR | Issue | Review |
 | --- | ---: | ---: | ---: | ---: |
-| [gelatoni-xh/tasuki-keifu-agent](https://github.com/gelatoni-xh/tasuki-keifu-agent) | 70 | 38 | 21 | 0 |
+| [gelatoni-xh/tasuki-keifu-agent](https://github.com/gelatoni-xh/tasuki-keifu-agent) | 71 | 39 | 22 | 0 |
 | [gelatoni-xh/personal-site](https://github.com/gelatoni-xh/personal-site) | 73 | 22 | 4 | 0 |
-| [gelatoni-xh/tasuki-keifu](https://github.com/gelatoni-xh/tasuki-keifu) | 55 | 24 | 6 | 0 |
+| [gelatoni-xh/tasuki-keifu](https://github.com/gelatoni-xh/tasuki-keifu) | 58 | 27 | 9 | 0 |
 | [gelatoni-xh/gelatoni-xh](https://github.com/gelatoni-xh/gelatoni-xh) | 36 | 5 | 3 | 0 |
 | [gelatoni-xh/telegram-job-alerts](https://github.com/gelatoni-xh/telegram-job-alerts) | 15 | 1 | 0 | 0 |
 | [gelatoni-xh/telegram-channel-matrix](https://github.com/gelatoni-xh/telegram-channel-matrix) | 10 | 1 | 1 | 0 |
@@ -71,14 +71,14 @@ Recent posts and longer notes are on [gelatoni.uk](https://gelatoni.uk/en/articl
 <!-- TRAFFIC:START -->
 ## Service usage
 
-Previous day: **2026-11-21**, 00:00–24:00 Asia/Shanghai. Last 30 days: 2026-10-23 through 2026-11-21.
+Previous day: **2026-11-22**, 00:00–24:00 Asia/Shanghai. Last 30 days: 2026-10-24 through 2026-11-22.
 
 ### [Tasuki Keifu](https://tasukikeifu.com)
 
 | Metric | Prior day | Yesterday | Daily change | Last 30 days |
 | --- | ---: | ---: | ---: | ---: |
-| Views | 91 | 113 | +22 (+24.2%) | 1977 |
-| Visits | 19 | 19 | 0 (0%) | 886 |
+| Views | 113 | 179 | +66 (+58.4%) | 2141 |
+| Visits | 19 | 37 | +18 (+94.7%) | 913 |
 
 ### [AI Product Radar](https://t.me/ai_product_radar_cn)
 
@@ -86,11 +86,11 @@ Previous day: **2026-11-21**, 00:00–24:00 Asia/Shanghai. Last 30 days: 2026-10
 | --- | ---: | ---: |
 | Subscribers | 2 | 2 |
 | Status | Published | Published |
-| Items published | 8 | 5 |
+| Items published | 5 | 1 |
 
-Subscriber change yesterday: +0; snapshot collected: 2026-11-21T15:20:02.501Z.
-Current subscribers: 2 (2026-11-22; collected 2026-11-22 04:35:05 UTC).
-Yesterday's post: [view message](https://t.me/ai_product_radar_cn/26).
+Subscriber change yesterday: +0; snapshot collected: 2026-11-22T15:20:02.398Z.
+Current subscribers: 2 (2026-11-23; collected 2026-11-23 05:11:02 UTC).
+Yesterday's post: [view message](https://t.me/ai_product_radar_cn/27).
 
 ### [Steam Deals Radar](https://t.me/steam_deals_radar_cn)
 
@@ -98,11 +98,11 @@ Yesterday's post: [view message](https://t.me/ai_product_radar_cn/26).
 | --- | ---: | ---: |
 | Subscribers | 2 | 2 |
 | Status | Published | Published |
-| Items published | 3 | 2 |
+| Items published | 2 | 2 |
 
-Subscriber change yesterday: +0; snapshot collected: 2026-11-21T15:20:03.920Z.
-Current subscribers: 2 (2026-11-22; collected 2026-11-22 04:35:05 UTC).
-Yesterday's post: [view message](https://t.me/steam_deals_radar_cn/16).
+Subscriber change yesterday: +0; snapshot collected: 2026-11-22T15:20:02.346Z.
+Current subscribers: 2 (2026-11-23; collected 2026-11-23 05:11:02 UTC).
+Yesterday's post: [view message](https://t.me/steam_deals_radar_cn/17).
 
 Websites use Cloudflare Web Analytics; channel metrics include subscriber snapshots and publication receipts. Channel post views are not available through the Bot API. Products and metric types are not added together. Scheduled at 08:00 Asia/Shanghai (may be delayed). [Definitions and history](./analytics/README.md).
 <!-- TRAFFIC:END -->
