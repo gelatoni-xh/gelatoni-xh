@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-11-27T06:11:48.130Z",
+  "generatedAt": "2026-11-28T05:51:53.646Z",
   "timezone": "Asia/Shanghai",
-  "startDate": "2026-10-28",
-  "endDate": "2026-11-26",
+  "startDate": "2026-10-29",
+  "endDate": "2026-11-27",
   "repositories": [
     {
       "name": "gelatoni-xh/tasuki-keifu-agent",
