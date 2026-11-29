@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-11-28T05:51:53.646Z",
+  "generatedAt": "2026-11-29T05:00:31.761Z",
   "timezone": "Asia/Shanghai",
-  "startDate": "2026-10-29",
-  "endDate": "2026-11-27",
+  "startDate": "2026-10-30",
+  "endDate": "2026-11-28",
   "repositories": [
     {
       "name": "gelatoni-xh/tasuki-keifu-agent",
@@ -86,6 +86,15 @@
       "total": 7
     },
     {
+      "name": "jbangdev/jbang",
+      "url": "https://github.com/jbangdev/jbang",
+      "commits": 2,
+      "pullRequests": 2,
+      "issues": 0,
+      "reviews": 0,
+      "total": 4
+    },
+    {
       "name": "repowise-dev/repowise",
       "url": "https://github.com/repowise-dev/repowise",
       "commits": 2,
@@ -97,15 +106,6 @@
     {
       "name": "apache/opennlp",
       "url": "https://github.com/apache/opennlp",
-      "commits": 1,
-      "pullRequests": 2,
-      "issues": 0,
-      "reviews": 0,
-      "total": 3
-    },
-    {
-      "name": "jbangdev/jbang",
-      "url": "https://github.com/jbangdev/jbang",
       "commits": 1,
       "pullRequests": 2,
       "issues": 0,

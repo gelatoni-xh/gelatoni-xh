@@ -1,7 +1,14 @@
 {
-  "generatedAt": "2026-11-28T05:51:54.584Z",
+  "generatedAt": "2026-11-29T05:00:32.797Z",
   "timezone": "Asia/Shanghai",
   "items": [
+    {
+      "repository": "jbangdev/jbang",
+      "number": 2697,
+      "title": "docs: explain how to identify JBang applications in VisualVM",
+      "url": "https://github.com/jbangdev/jbang/pull/2697",
+      "mergedAt": "2026-11-28T09:06:42Z"
+    },
     {
       "repository": "jbangdev/jbang",
       "number": 2709,
