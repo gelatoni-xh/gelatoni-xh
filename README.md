@@ -23,12 +23,12 @@ Recent posts and longer notes are on [gelatoni.uk](https://gelatoni.uk/en/articl
 <!-- CONTRIBUTIONS:START -->
 ## Contributions, last 30 days
 
-2026-11-01 through 2026-11-30 · Asia/Shanghai · public repositories
+2026-11-03 through 2026-12-02 · Asia/Shanghai · public repositories
 
 | Repository | Commit | PR | Issue | Review |
 | --- | ---: | ---: | ---: | ---: |
-| [gelatoni-xh/tasuki-keifu-agent](https://github.com/gelatoni-xh/tasuki-keifu-agent) | 82 | 47 | 29 | 0 |
-| [gelatoni-xh/tasuki-keifu](https://github.com/gelatoni-xh/tasuki-keifu) | 68 | 37 | 18 | 0 |
+| [gelatoni-xh/tasuki-keifu-agent](https://github.com/gelatoni-xh/tasuki-keifu-agent) | 88 | 51 | 31 | 0 |
+| [gelatoni-xh/tasuki-keifu](https://github.com/gelatoni-xh/tasuki-keifu) | 73 | 40 | 19 | 0 |
 | [gelatoni-xh/personal-site](https://github.com/gelatoni-xh/personal-site) | 50 | 22 | 4 | 0 |
 | [gelatoni-xh/gelatoni-xh](https://github.com/gelatoni-xh/gelatoni-xh) | 25 | 5 | 3 | 0 |
 | [gelatoni-xh/telegram-job-alerts](https://github.com/gelatoni-xh/telegram-job-alerts) | 15 | 1 | 0 | 0 |
@@ -38,8 +38,8 @@ Recent posts and longer notes are on [gelatoni.uk](https://gelatoni.uk/en/articl
 
 | Repository | Commit | PR | Issue | Review |
 | --- | ---: | ---: | ---: | ---: |
-| [gelatoni-xh/tasuki-keifu-agent](https://github.com/gelatoni-xh/tasuki-keifu-agent) | 82 | 47 | 29 | 0 |
-| [gelatoni-xh/tasuki-keifu](https://github.com/gelatoni-xh/tasuki-keifu) | 68 | 37 | 18 | 0 |
+| [gelatoni-xh/tasuki-keifu-agent](https://github.com/gelatoni-xh/tasuki-keifu-agent) | 88 | 51 | 31 | 0 |
+| [gelatoni-xh/tasuki-keifu](https://github.com/gelatoni-xh/tasuki-keifu) | 73 | 40 | 19 | 0 |
 | [gelatoni-xh/personal-site](https://github.com/gelatoni-xh/personal-site) | 50 | 22 | 4 | 0 |
 | [gelatoni-xh/gelatoni-xh](https://github.com/gelatoni-xh/gelatoni-xh) | 25 | 5 | 3 | 0 |
 | [gelatoni-xh/telegram-job-alerts](https://github.com/gelatoni-xh/telegram-job-alerts) | 15 | 1 | 0 | 0 |
@@ -71,37 +71,37 @@ Recent posts and longer notes are on [gelatoni.uk](https://gelatoni.uk/en/articl
 <!-- TRAFFIC:START -->
 ## Service usage
 
-Previous day: **2026-11-30**, 00:00–24:00 Asia/Shanghai. Last 30 days: 2026-11-01 through 2026-11-30.
+Previous day: **2026-12-02**, 00:00–24:00 Asia/Shanghai. Last 30 days: 2026-11-03 through 2026-12-02.
 
 ### [Tasuki Keifu](https://tasukikeifu.com)
 
 | Metric | Prior day | Yesterday | Daily change | Last 30 days |
 | --- | ---: | ---: | ---: | ---: |
-| Views | 0 | 33 | +33 (prior day was 0) | 2615 |
-| Visits | 0 | 14 | +14 (prior day was 0) | 1033 |
+| Views | 242 | 73 | -169 (-69.8%) | 2762 |
+| Visits | 48 | 36 | -12 (-25%) | 1011 |
 
 ### [AI Product Radar](https://t.me/ai_product_radar_cn)
 
 | Metric | Prior day | Yesterday |
 | --- | ---: | ---: |
 | Subscribers | 2 | 2 |
-| Status | no_run | Published |
-| Items published | 0 | 2 |
+| Status | Published | Published |
+| Items published | 3 | 4 |
 
-Subscriber change yesterday: +0; snapshot collected: 2026-11-30T15:20:04.010Z.
-Current subscribers: 2 (2026-12-01; collected 2026-12-01 13:38:49 UTC).
-Yesterday's post: [view message](https://t.me/ai_product_radar_cn/32).
+Subscriber change yesterday: +0; snapshot collected: 2026-12-02T15:20:03.768Z.
+Current subscribers: 2 (2026-12-03; collected 2026-12-02 19:39:39 UTC).
+Yesterday's post: [view message](https://t.me/ai_product_radar_cn/36).
 
 ### [Steam Deals Radar](https://t.me/steam_deals_radar_cn)
 
 | Metric | Prior day | Yesterday |
 | --- | ---: | ---: |
 | Subscribers | 2 | 2 |
-| Status | no_run | no_run |
-| Items published | 0 | 0 |
+| Status | Published | no_run |
+| Items published | 1 | 0 |
 
-Subscriber change yesterday: +0; snapshot collected: 2026-11-30T15:20:03.958Z.
-Current subscribers: 2 (2026-12-01; collected 2026-12-01 13:38:49 UTC).
+Subscriber change yesterday: +0; snapshot collected: 2026-12-02T15:20:03.523Z.
+Current subscribers: 2 (2026-12-03; collected 2026-12-02 19:39:39 UTC).
 
 
 Websites use Cloudflare Web Analytics; channel metrics include subscriber snapshots and publication receipts. Channel post views are not available through the Bot API. Products and metric types are not added together. Scheduled at 08:00 Asia/Shanghai (may be delayed). [Definitions and history](./analytics/README.md).
