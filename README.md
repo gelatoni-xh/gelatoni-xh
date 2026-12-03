@@ -23,7 +23,7 @@ Recent posts and longer notes are on [gelatoni.uk](https://gelatoni.uk/en/articl
 <!-- CONTRIBUTIONS:START -->
 ## Contributions, last 30 days
 
-2026-11-03 through 2026-12-02 · Asia/Shanghai · public repositories
+2026-11-04 through 2026-12-03 · Asia/Shanghai · public repositories
 
 | Repository | Commit | PR | Issue | Review |
 | --- | ---: | ---: | ---: | ---: |
@@ -47,9 +47,9 @@ Recent posts and longer notes are on [gelatoni.uk](https://gelatoni.uk/en/articl
 | [gelatoni-xh/telegram-opportunity-atlas](https://github.com/gelatoni-xh/telegram-opportunity-atlas) | 10 | 1 | 0 | 0 |
 | [adorsys/keycloak-config-cli](https://github.com/adorsys/keycloak-config-cli) | 4 | 3 | 0 | 0 |
 | [gelatoni-xh/telegram-metadata](https://github.com/gelatoni-xh/telegram-metadata) | 6 | 1 | 0 | 0 |
+| [apache/opennlp](https://github.com/apache/opennlp) | 2 | 2 | 0 | 0 |
 | [jbangdev/jbang](https://github.com/jbangdev/jbang) | 2 | 2 | 0 | 0 |
 | [repowise-dev/repowise](https://github.com/repowise-dev/repowise) | 2 | 2 | 0 | 0 |
-| [apache/opennlp](https://github.com/apache/opennlp) | 1 | 2 | 0 | 0 |
 | [checkstyle/checkstyle](https://github.com/checkstyle/checkstyle) | 1 | 1 | 0 | 0 |
 | [CurvineIO/curvine](https://github.com/CurvineIO/curvine) | 1 | 1 | 0 | 0 |
 | [adrienverge/yamllint](https://github.com/adrienverge/yamllint) | 0 | 1 | 0 | 0 |
@@ -64,21 +64,21 @@ Recent posts and longer notes are on [gelatoni.uk](https://gelatoni.uk/en/articl
 <!-- EXTERNAL-PRS:START -->
 ## Recently merged external PRs
 
-[jbangdev/jbang#2697](https://github.com/jbangdev/jbang/pull/2697), [jbangdev/jbang#2709](https://github.com/jbangdev/jbang/pull/2709), [repowise-dev/repowise#5863](https://github.com/repowise-dev/repowise/pull/5863), [CurvineIO/curvine#2329](https://github.com/CurvineIO/curvine/pull/2329), [adorsys/keycloak-config-cli#1746](https://github.com/adorsys/keycloak-config-cli/pull/1746), [adorsys/keycloak-config-cli#1745](https://github.com/adorsys/keycloak-config-cli/pull/1745), [adorsys/keycloak-config-cli#1744](https://github.com/adorsys/keycloak-config-cli/pull/1744), [apache/opennlp#1584](https://github.com/apache/opennlp/pull/1584), [repowise-dev/repowise#5388](https://github.com/repowise-dev/repowise/pull/5388), [checkstyle/checkstyle#22495](https://github.com/checkstyle/checkstyle/pull/22495)
+[apache/opennlp#1698](https://github.com/apache/opennlp/pull/1698), [jbangdev/jbang#2697](https://github.com/jbangdev/jbang/pull/2697), [jbangdev/jbang#2709](https://github.com/jbangdev/jbang/pull/2709), [repowise-dev/repowise#5863](https://github.com/repowise-dev/repowise/pull/5863), [CurvineIO/curvine#2329](https://github.com/CurvineIO/curvine/pull/2329), [adorsys/keycloak-config-cli#1746](https://github.com/adorsys/keycloak-config-cli/pull/1746), [adorsys/keycloak-config-cli#1745](https://github.com/adorsys/keycloak-config-cli/pull/1745), [adorsys/keycloak-config-cli#1744](https://github.com/adorsys/keycloak-config-cli/pull/1744), [apache/opennlp#1584](https://github.com/apache/opennlp/pull/1584), [repowise-dev/repowise#5388](https://github.com/repowise-dev/repowise/pull/5388), [checkstyle/checkstyle#22495](https://github.com/checkstyle/checkstyle/pull/22495)
 
 <!-- EXTERNAL-PRS:END -->
 
 <!-- TRAFFIC:START -->
 ## Service usage
 
-Previous day: **2026-12-02**, 00:00–24:00 Asia/Shanghai. Last 30 days: 2026-11-03 through 2026-12-02.
+Previous day: **2026-12-03**, 00:00–24:00 Asia/Shanghai. Last 30 days: 2026-11-04 through 2026-12-03.
 
 ### [Tasuki Keifu](https://tasukikeifu.com)
 
 | Metric | Prior day | Yesterday | Daily change | Last 30 days |
 | --- | ---: | ---: | ---: | ---: |
-| Views | 242 | 73 | -169 (-69.8%) | 2762 |
-| Visits | 48 | 36 | -12 (-25%) | 1011 |
+| Views | 73 | 60 | -13 (-17.8%) | 2784 |
+| Visits | 36 | 27 | -9 (-25%) | 1042 |
 
 ### [AI Product Radar](https://t.me/ai_product_radar_cn)
 
@@ -86,22 +86,22 @@ Previous day: **2026-12-02**, 00:00–24:00 Asia/Shanghai. Last 30 days: 2026-11
 | --- | ---: | ---: |
 | Subscribers | 2 | 2 |
 | Status | Published | Published |
-| Items published | 3 | 4 |
+| Items published | 4 | 4 |
 
-Subscriber change yesterday: +0; snapshot collected: 2026-12-02T15:20:03.768Z.
-Current subscribers: 2 (2026-12-03; collected 2026-12-02 19:39:39 UTC).
-Yesterday's post: [view message](https://t.me/ai_product_radar_cn/36).
+Subscriber change yesterday: +0; snapshot collected: 2026-12-03T15:20:03.705Z.
+Current subscribers: 2 (2026-12-04; collected 2026-12-03 23:14:25 UTC).
+Yesterday's post: [view message](https://t.me/ai_product_radar_cn/38).
 
 ### [Steam Deals Radar](https://t.me/steam_deals_radar_cn)
 
 | Metric | Prior day | Yesterday |
 | --- | ---: | ---: |
 | Subscribers | 2 | 2 |
-| Status | Published | no_run |
-| Items published | 1 | 0 |
+| Status | no_run | no_run |
+| Items published | 0 | 0 |
 
-Subscriber change yesterday: +0; snapshot collected: 2026-12-02T15:20:03.523Z.
-Current subscribers: 2 (2026-12-03; collected 2026-12-02 19:39:39 UTC).
+Subscriber change yesterday: +0; snapshot collected: 2026-12-03T15:20:03.903Z.
+Current subscribers: 2 (2026-12-04; collected 2026-12-03 23:14:25 UTC).
 
 
 Websites use Cloudflare Web Analytics; channel metrics include subscriber snapshots and publication receipts. Channel post views are not available through the Bot API. Products and metric types are not added together. Scheduled at 08:00 Asia/Shanghai (may be delayed). [Definitions and history](./analytics/README.md).

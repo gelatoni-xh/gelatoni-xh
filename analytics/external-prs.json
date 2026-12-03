@@ -1,7 +1,14 @@
 {
-  "generatedAt": "2026-12-02T19:39:44.244Z",
+  "generatedAt": "2026-12-03T23:14:28.164Z",
   "timezone": "Asia/Shanghai",
   "items": [
+    {
+      "repository": "apache/opennlp",
+      "number": 1698,
+      "title": "GH-1579: Reject invalid outcome-pattern counts when loading models",
+      "url": "https://github.com/apache/opennlp/pull/1698",
+      "mergedAt": "2026-12-03T09:03:38Z"
+    },
     {
       "repository": "jbangdev/jbang",
       "number": 2697,
