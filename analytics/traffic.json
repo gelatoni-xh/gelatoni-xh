@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T23:14:10.708Z",
+  "generatedAt": "2026-12-04T12:27:22.819Z",
   "source": "Cloudflare Web Analytics / rumPageloadEventsAdaptiveGroups",
   "timezone": "Asia/Shanghai",
   "metrics": {
@@ -36,8 +36,8 @@
       "last30Days": {
         "startDate": "2026-11-04",
         "endDateExclusive": "2026-12-04",
-        "pageViews": 2784,
-        "visits": 1042,
+        "pageViews": 2752,
+        "visits": 1031,
         "sampled": true
       }
     }
@@ -69,10 +69,10 @@
   "channelStats": {
     "aiChannel": {
       "source": "Telegram Bot API getChatMemberCount + channel publication ledger",
-      "generatedAt": "2026-12-03T23:14:23.061971+00:00",
+      "generatedAt": "2026-12-04T12:27:36.730241+00:00",
       "currentSnapshot": {
         "date": "2026-12-04",
-        "collectedAt": "2026-12-03T23:14:25.345Z",
+        "collectedAt": "2026-12-04T12:27:42.254Z",
         "memberCount": 2
       },
       "trackingSince": "2026-11-07",
@@ -360,10 +360,10 @@
     },
     "steamChannel": {
       "source": "Telegram Bot API getChatMemberCount + channel publication ledger",
-      "generatedAt": "2026-12-03T23:14:23.061971+00:00",
+      "generatedAt": "2026-12-04T12:27:36.730241+00:00",
       "currentSnapshot": {
         "date": "2026-12-04",
-        "collectedAt": "2026-12-03T23:14:25.345Z",
+        "collectedAt": "2026-12-04T12:27:42.254Z",
         "memberCount": 2
       },
       "trackingSince": "2026-11-07",

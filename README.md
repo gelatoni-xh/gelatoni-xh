@@ -77,8 +77,8 @@ Previous day: **2026-12-03**, 00:00–24:00 Asia/Shanghai. Last 30 days: 2026-11
 
 | Metric | Prior day | Yesterday | Daily change | Last 30 days |
 | --- | ---: | ---: | ---: | ---: |
-| Views | 73 | 60 | -13 (-17.8%) | 2784 |
-| Visits | 36 | 27 | -9 (-25%) | 1042 |
+| Views | 73 | 60 | -13 (-17.8%) | 2752 |
+| Visits | 36 | 27 | -9 (-25%) | 1031 |
 
 ### [AI Product Radar](https://t.me/ai_product_radar_cn)
 
@@ -89,7 +89,7 @@ Previous day: **2026-12-03**, 00:00–24:00 Asia/Shanghai. Last 30 days: 2026-11
 | Items published | 4 | 4 |
 
 Subscriber change yesterday: +0; snapshot collected: 2026-12-03T15:20:03.705Z.
-Current subscribers: 2 (2026-12-04; collected 2026-12-03 23:14:25 UTC).
+Current subscribers: 2 (2026-12-04; collected 2026-12-04 12:27:42 UTC).
 Yesterday's post: [view message](https://t.me/ai_product_radar_cn/38).
 
 ### [Steam Deals Radar](https://t.me/steam_deals_radar_cn)
@@ -101,7 +101,7 @@ Yesterday's post: [view message](https://t.me/ai_product_radar_cn/38).
 | Items published | 0 | 0 |
 
 Subscriber change yesterday: +0; snapshot collected: 2026-12-03T15:20:03.903Z.
-Current subscribers: 2 (2026-12-04; collected 2026-12-03 23:14:25 UTC).
+Current subscribers: 2 (2026-12-04; collected 2026-12-04 12:27:42 UTC).
 
 
 Websites use Cloudflare Web Analytics; channel metrics include subscriber snapshots and publication receipts. Channel post views are not available through the Bot API. Products and metric types are not added together. Scheduled at 08:00 Asia/Shanghai (may be delayed). [Definitions and history](./analytics/README.md).
