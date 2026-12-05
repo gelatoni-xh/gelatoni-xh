@@ -23,14 +23,14 @@
 <!-- CONTRIBUTIONS:START -->
 ## 近 30 天贡献
 
-2026-11-04 至 2026-12-03 · 北京时间 · 公开仓库
+2026-11-05 至 2026-12-04 · 北京时间 · 公开仓库
 
 | 仓库 | Commit | PR | Issue | Review |
 | --- | ---: | ---: | ---: | ---: |
 | [gelatoni-xh/tasuki-keifu-agent](https://github.com/gelatoni-xh/tasuki-keifu-agent) | 88 | 51 | 31 | 0 |
-| [gelatoni-xh/tasuki-keifu](https://github.com/gelatoni-xh/tasuki-keifu) | 73 | 40 | 19 | 0 |
-| [gelatoni-xh/personal-site](https://github.com/gelatoni-xh/personal-site) | 50 | 22 | 4 | 0 |
-| [gelatoni-xh/gelatoni-xh](https://github.com/gelatoni-xh/gelatoni-xh) | 25 | 5 | 3 | 0 |
+| [gelatoni-xh/tasuki-keifu](https://github.com/gelatoni-xh/tasuki-keifu) | 66 | 39 | 18 | 0 |
+| [gelatoni-xh/personal-site](https://github.com/gelatoni-xh/personal-site) | 46 | 21 | 3 | 0 |
+| [gelatoni-xh/gelatoni-xh](https://github.com/gelatoni-xh/gelatoni-xh) | 23 | 5 | 3 | 0 |
 | [gelatoni-xh/telegram-job-alerts](https://github.com/gelatoni-xh/telegram-job-alerts) | 15 | 1 | 0 | 0 |
 
 <details>
@@ -39,17 +39,16 @@
 | 仓库 | Commit | PR | Issue | Review |
 | --- | ---: | ---: | ---: | ---: |
 | [gelatoni-xh/tasuki-keifu-agent](https://github.com/gelatoni-xh/tasuki-keifu-agent) | 88 | 51 | 31 | 0 |
-| [gelatoni-xh/tasuki-keifu](https://github.com/gelatoni-xh/tasuki-keifu) | 73 | 40 | 19 | 0 |
-| [gelatoni-xh/personal-site](https://github.com/gelatoni-xh/personal-site) | 50 | 22 | 4 | 0 |
-| [gelatoni-xh/gelatoni-xh](https://github.com/gelatoni-xh/gelatoni-xh) | 25 | 5 | 3 | 0 |
+| [gelatoni-xh/tasuki-keifu](https://github.com/gelatoni-xh/tasuki-keifu) | 66 | 39 | 18 | 0 |
+| [gelatoni-xh/personal-site](https://github.com/gelatoni-xh/personal-site) | 46 | 21 | 3 | 0 |
+| [gelatoni-xh/gelatoni-xh](https://github.com/gelatoni-xh/gelatoni-xh) | 23 | 5 | 3 | 0 |
 | [gelatoni-xh/telegram-job-alerts](https://github.com/gelatoni-xh/telegram-job-alerts) | 15 | 1 | 0 | 0 |
 | [gelatoni-xh/telegram-channel-matrix](https://github.com/gelatoni-xh/telegram-channel-matrix) | 10 | 1 | 1 | 0 |
-| [gelatoni-xh/telegram-opportunity-atlas](https://github.com/gelatoni-xh/telegram-opportunity-atlas) | 10 | 1 | 0 | 0 |
-| [adorsys/keycloak-config-cli](https://github.com/adorsys/keycloak-config-cli) | 4 | 3 | 0 | 0 |
 | [gelatoni-xh/telegram-metadata](https://github.com/gelatoni-xh/telegram-metadata) | 6 | 1 | 0 | 0 |
 | [apache/opennlp](https://github.com/apache/opennlp) | 2 | 2 | 0 | 0 |
-| [jbangdev/jbang](https://github.com/jbangdev/jbang) | 2 | 2 | 0 | 0 |
+| [gelatoni-xh/telegram-opportunity-atlas](https://github.com/gelatoni-xh/telegram-opportunity-atlas) | 4 | 0 | 0 | 0 |
 | [repowise-dev/repowise](https://github.com/repowise-dev/repowise) | 2 | 2 | 0 | 0 |
+| [jbangdev/jbang](https://github.com/jbangdev/jbang) | 2 | 1 | 0 | 0 |
 | [checkstyle/checkstyle](https://github.com/checkstyle/checkstyle) | 1 | 1 | 0 | 0 |
 | [CurvineIO/curvine](https://github.com/CurvineIO/curvine) | 1 | 1 | 0 | 0 |
 | [adrienverge/yamllint](https://github.com/adrienverge/yamllint) | 0 | 1 | 0 | 0 |
@@ -71,14 +70,14 @@
 <!-- TRAFFIC:START -->
 ## 服务使用记录
 
-前一天：**2026-12-03**（北京时间 00:00–24:00）；近 30 天：2026-11-04 至 2026-12-03。
+前一天：**2026-12-04**（北京时间 00:00–24:00）；近 30 天：2026-11-05 至 2026-12-04。
 
 ### [跑步数据站](https://tasukikeifu.com)
 
 | 指标 | 前天 | 昨日 | 日变化 | 近 30 天 |
 | --- | ---: | ---: | ---: | ---: |
-| 浏览量 | 73 | 60 | -13 (-17.8%) | 2752 |
-| 访问次数 | 36 | 27 | -9 (-25%) | 1031 |
+| 浏览量 | 60 | 47 | -13 (-21.7%) | 2803 |
+| 访问次数 | 27 | 24 | -3 (-11.1%) | 1076 |
 
 ### [AI产品雷达](https://t.me/ai_product_radar_cn)
 
@@ -86,11 +85,11 @@
 | --- | ---: | ---: |
 | 订阅人数 | 2 | 2 |
 | 发布状态 | 已发布 | 已发布 |
-| 发布条数 | 4 | 4 |
+| 发布条数 | 4 | 8 |
 
-昨日订阅人数变化：+0；快照采集时间：2026-12-03T15:20:03.705Z。
-当前订阅人数：2（2026-12-04；采集于 2026-12-04 12:27:42 UTC）。
-昨日消息：[查看发布](https://t.me/ai_product_radar_cn/38)。
+昨日订阅人数变化：+0；快照采集时间：2026-12-04T15:20:02.272Z。
+当前订阅人数：2（2026-12-05；采集于 2026-12-05 05:37:41 UTC）。
+昨日消息：[查看发布](https://t.me/ai_product_radar_cn/41)。
 
 ### [Steam折扣情报局](https://t.me/steam_deals_radar_cn)
 
@@ -100,8 +99,8 @@
 | 发布状态 | no_run | no_run |
 | 发布条数 | 0 | 0 |
 
-昨日订阅人数变化：+0；快照采集时间：2026-12-03T15:20:03.903Z。
-当前订阅人数：2（2026-12-04；采集于 2026-12-04 12:27:42 UTC）。
+昨日订阅人数变化：+0；快照采集时间：2026-12-04T15:20:02.280Z。
+当前订阅人数：2（2026-12-05；采集于 2026-12-05 05:37:41 UTC）。
 
 
 网站来源为 Cloudflare Web Analytics；频道记录订阅人数快照与发布回执。频道帖子浏览量无法通过 Bot API 获取。不同产品与口径不合计。每天北京时间 08:00 调度（可能延迟）。[统计口径与历史](./analytics/README.md)。
