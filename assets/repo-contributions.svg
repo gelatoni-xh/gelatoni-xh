@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="1048" viewBox="0 0 900 1048" role="img" aria-labelledby="title desc">
 <title id="title">GitHub contributions by repository</title>
-<desc id="desc">Public repositories, 2026-11-05 to 2026-12-04 Asia/Shanghai. Counts combine commits, pull requests, issues, and reviews.</desc>
+<desc id="desc">Public repositories, 2026-11-06 to 2026-12-05 Asia/Shanghai. Counts combine commits, pull requests, issues, and reviews.</desc>
 <rect width="900" height="100%" fill="#ffffff"/>
 <text x="24" y="35" fill="#1f2937" font-family="Arial,sans-serif" font-size="21" font-weight="700">Last 30 days by repository</text>
-<text x="24" y="56" fill="#57606a" font-family="Arial,sans-serif" font-size="13">2026-11-05 – 2026-12-04 Asia/Shanghai · public activity</text>
+<text x="24" y="56" fill="#57606a" font-family="Arial,sans-serif" font-size="13">2026-11-06 – 2026-12-05 Asia/Shanghai · public activity</text>
 <rect x="24" y="74" width="10" height="10" rx="2" fill="#3178c6"/>
 <text x="40" y="84" fill="#374151" font-family="Arial,sans-serif" font-size="12">Commits</text>
 <rect x="109" y="74" width="10" height="10" rx="2" fill="#32a88a"/>
@@ -19,68 +19,68 @@
 <rect x="464.00" y="128" width="255.00" height="14" fill="#32a88a"/>
 <rect x="719.00" y="128" width="155.00" height="14" fill="#e8a23a"/>
 <text x="24" y="173" fill="#1f2937" font-family="Arial,sans-serif" font-size="14" font-weight="600">gelatoni-xh/tasuki-keifu</text>
-<text x="875" y="173" text-anchor="end" fill="#1f2937" font-family="Arial,sans-serif" font-size="15" font-weight="700">123</text>
+<text x="875" y="173" text-anchor="end" fill="#1f2937" font-family="Arial,sans-serif" font-size="15" font-weight="700">120</text>
 <rect x="24" y="182" width="850" height="14" rx="3" fill="#f0f2f4"/>
-<rect x="24.00" y="182" width="330.00" height="14" fill="#3178c6"/>
-<rect x="354.00" y="182" width="195.00" height="14" fill="#32a88a"/>
-<rect x="549.00" y="182" width="90.00" height="14" fill="#e8a23a"/>
+<rect x="24.00" y="182" width="315.00" height="14" fill="#3178c6"/>
+<rect x="339.00" y="182" width="195.00" height="14" fill="#32a88a"/>
+<rect x="534.00" y="182" width="90.00" height="14" fill="#e8a23a"/>
 <text x="24" y="227" fill="#1f2937" font-family="Arial,sans-serif" font-size="14" font-weight="600">gelatoni-xh/personal-site</text>
-<text x="875" y="227" text-anchor="end" fill="#1f2937" font-family="Arial,sans-serif" font-size="15" font-weight="700">70</text>
+<text x="875" y="227" text-anchor="end" fill="#1f2937" font-family="Arial,sans-serif" font-size="15" font-weight="700">67</text>
 <rect x="24" y="236" width="850" height="14" rx="3" fill="#f0f2f4"/>
-<rect x="24.00" y="236" width="230.00" height="14" fill="#3178c6"/>
-<rect x="254.00" y="236" width="105.00" height="14" fill="#32a88a"/>
-<rect x="359.00" y="236" width="15.00" height="14" fill="#e8a23a"/>
+<rect x="24.00" y="236" width="215.00" height="14" fill="#3178c6"/>
+<rect x="239.00" y="236" width="105.00" height="14" fill="#32a88a"/>
+<rect x="344.00" y="236" width="15.00" height="14" fill="#e8a23a"/>
 <text x="24" y="281" fill="#1f2937" font-family="Arial,sans-serif" font-size="14" font-weight="600">gelatoni-xh/gelatoni-xh</text>
-<text x="875" y="281" text-anchor="end" fill="#1f2937" font-family="Arial,sans-serif" font-size="15" font-weight="700">31</text>
+<text x="875" y="281" text-anchor="end" fill="#1f2937" font-family="Arial,sans-serif" font-size="15" font-weight="700">27</text>
 <rect x="24" y="290" width="850" height="14" rx="3" fill="#f0f2f4"/>
-<rect x="24.00" y="290" width="115.00" height="14" fill="#3178c6"/>
-<rect x="139.00" y="290" width="25.00" height="14" fill="#32a88a"/>
-<rect x="164.00" y="290" width="15.00" height="14" fill="#e8a23a"/>
-<text x="24" y="335" fill="#1f2937" font-family="Arial,sans-serif" font-size="14" font-weight="600">gelatoni-xh/telegram-job-alerts</text>
-<text x="875" y="335" text-anchor="end" fill="#1f2937" font-family="Arial,sans-serif" font-size="15" font-weight="700">16</text>
+<rect x="24.00" y="290" width="95.00" height="14" fill="#3178c6"/>
+<rect x="119.00" y="290" width="25.00" height="14" fill="#32a88a"/>
+<rect x="144.00" y="290" width="15.00" height="14" fill="#e8a23a"/>
+<text x="24" y="335" fill="#1f2937" font-family="Arial,sans-serif" font-size="14" font-weight="600">gelatoni-xh/telegram-channel-matrix</text>
+<text x="875" y="335" text-anchor="end" fill="#1f2937" font-family="Arial,sans-serif" font-size="15" font-weight="700">12</text>
 <rect x="24" y="344" width="850" height="14" rx="3" fill="#f0f2f4"/>
-<rect x="24.00" y="344" width="75.00" height="14" fill="#3178c6"/>
-<rect x="99.00" y="344" width="5.00" height="14" fill="#32a88a"/>
-<text x="24" y="389" fill="#1f2937" font-family="Arial,sans-serif" font-size="14" font-weight="600">gelatoni-xh/telegram-channel-matrix</text>
-<text x="875" y="389" text-anchor="end" fill="#1f2937" font-family="Arial,sans-serif" font-size="15" font-weight="700">12</text>
+<rect x="24.00" y="344" width="50.00" height="14" fill="#3178c6"/>
+<rect x="74.00" y="344" width="5.00" height="14" fill="#32a88a"/>
+<rect x="79.00" y="344" width="5.00" height="14" fill="#e8a23a"/>
+<text x="24" y="389" fill="#1f2937" font-family="Arial,sans-serif" font-size="14" font-weight="600">gelatoni-xh/telegram-metadata</text>
+<text x="875" y="389" text-anchor="end" fill="#1f2937" font-family="Arial,sans-serif" font-size="15" font-weight="700">7</text>
 <rect x="24" y="398" width="850" height="14" rx="3" fill="#f0f2f4"/>
-<rect x="24.00" y="398" width="50.00" height="14" fill="#3178c6"/>
-<rect x="74.00" y="398" width="5.00" height="14" fill="#32a88a"/>
-<rect x="79.00" y="398" width="5.00" height="14" fill="#e8a23a"/>
-<text x="24" y="443" fill="#1f2937" font-family="Arial,sans-serif" font-size="14" font-weight="600">gelatoni-xh/telegram-metadata</text>
-<text x="875" y="443" text-anchor="end" fill="#1f2937" font-family="Arial,sans-serif" font-size="15" font-weight="700">7</text>
+<rect x="24.00" y="398" width="30.00" height="14" fill="#3178c6"/>
+<rect x="54.00" y="398" width="5.00" height="14" fill="#32a88a"/>
+<text x="24" y="443" fill="#1f2937" font-family="Arial,sans-serif" font-size="14" font-weight="600">apache/opennlp</text>
+<text x="875" y="443" text-anchor="end" fill="#1f2937" font-family="Arial,sans-serif" font-size="15" font-weight="700">4</text>
 <rect x="24" y="452" width="850" height="14" rx="3" fill="#f0f2f4"/>
-<rect x="24.00" y="452" width="30.00" height="14" fill="#3178c6"/>
-<rect x="54.00" y="452" width="5.00" height="14" fill="#32a88a"/>
-<text x="24" y="497" fill="#1f2937" font-family="Arial,sans-serif" font-size="14" font-weight="600">apache/opennlp</text>
+<rect x="24.00" y="452" width="10.00" height="14" fill="#3178c6"/>
+<rect x="34.00" y="452" width="10.00" height="14" fill="#32a88a"/>
+<text x="24" y="497" fill="#1f2937" font-family="Arial,sans-serif" font-size="14" font-weight="600">gelatoni-xh/telegram-job-alerts</text>
 <text x="875" y="497" text-anchor="end" fill="#1f2937" font-family="Arial,sans-serif" font-size="15" font-weight="700">4</text>
 <rect x="24" y="506" width="850" height="14" rx="3" fill="#f0f2f4"/>
-<rect x="24.00" y="506" width="10.00" height="14" fill="#3178c6"/>
-<rect x="34.00" y="506" width="10.00" height="14" fill="#32a88a"/>
-<text x="24" y="551" fill="#1f2937" font-family="Arial,sans-serif" font-size="14" font-weight="600">gelatoni-xh/telegram-opportunity-atlas</text>
+<rect x="24.00" y="506" width="15.00" height="14" fill="#3178c6"/>
+<rect x="39.00" y="506" width="5.00" height="14" fill="#32a88a"/>
+<text x="24" y="551" fill="#1f2937" font-family="Arial,sans-serif" font-size="14" font-weight="600">repowise-dev/repowise</text>
 <text x="875" y="551" text-anchor="end" fill="#1f2937" font-family="Arial,sans-serif" font-size="15" font-weight="700">4</text>
 <rect x="24" y="560" width="850" height="14" rx="3" fill="#f0f2f4"/>
-<rect x="24.00" y="560" width="20.00" height="14" fill="#3178c6"/>
-<text x="24" y="605" fill="#1f2937" font-family="Arial,sans-serif" font-size="14" font-weight="600">repowise-dev/repowise</text>
-<text x="875" y="605" text-anchor="end" fill="#1f2937" font-family="Arial,sans-serif" font-size="15" font-weight="700">4</text>
+<rect x="24.00" y="560" width="10.00" height="14" fill="#3178c6"/>
+<rect x="34.00" y="560" width="10.00" height="14" fill="#32a88a"/>
+<text x="24" y="605" fill="#1f2937" font-family="Arial,sans-serif" font-size="14" font-weight="600">jbangdev/jbang</text>
+<text x="875" y="605" text-anchor="end" fill="#1f2937" font-family="Arial,sans-serif" font-size="15" font-weight="700">3</text>
 <rect x="24" y="614" width="850" height="14" rx="3" fill="#f0f2f4"/>
 <rect x="24.00" y="614" width="10.00" height="14" fill="#3178c6"/>
-<rect x="34.00" y="614" width="10.00" height="14" fill="#32a88a"/>
-<text x="24" y="659" fill="#1f2937" font-family="Arial,sans-serif" font-size="14" font-weight="600">jbangdev/jbang</text>
-<text x="875" y="659" text-anchor="end" fill="#1f2937" font-family="Arial,sans-serif" font-size="15" font-weight="700">3</text>
+<rect x="34.00" y="614" width="5.00" height="14" fill="#32a88a"/>
+<text x="24" y="659" fill="#1f2937" font-family="Arial,sans-serif" font-size="14" font-weight="600">checkstyle/checkstyle</text>
+<text x="875" y="659" text-anchor="end" fill="#1f2937" font-family="Arial,sans-serif" font-size="15" font-weight="700">2</text>
 <rect x="24" y="668" width="850" height="14" rx="3" fill="#f0f2f4"/>
-<rect x="24.00" y="668" width="10.00" height="14" fill="#3178c6"/>
-<rect x="34.00" y="668" width="5.00" height="14" fill="#32a88a"/>
-<text x="24" y="713" fill="#1f2937" font-family="Arial,sans-serif" font-size="14" font-weight="600">checkstyle/checkstyle</text>
+<rect x="24.00" y="668" width="5.00" height="14" fill="#3178c6"/>
+<rect x="29.00" y="668" width="5.00" height="14" fill="#32a88a"/>
+<text x="24" y="713" fill="#1f2937" font-family="Arial,sans-serif" font-size="14" font-weight="600">CurvineIO/curvine</text>
 <text x="875" y="713" text-anchor="end" fill="#1f2937" font-family="Arial,sans-serif" font-size="15" font-weight="700">2</text>
 <rect x="24" y="722" width="850" height="14" rx="3" fill="#f0f2f4"/>
 <rect x="24.00" y="722" width="5.00" height="14" fill="#3178c6"/>
 <rect x="29.00" y="722" width="5.00" height="14" fill="#32a88a"/>
-<text x="24" y="767" fill="#1f2937" font-family="Arial,sans-serif" font-size="14" font-weight="600">CurvineIO/curvine</text>
+<text x="24" y="767" fill="#1f2937" font-family="Arial,sans-serif" font-size="14" font-weight="600">gelatoni-xh/telegram-opportunity-atlas</text>
 <text x="875" y="767" text-anchor="end" fill="#1f2937" font-family="Arial,sans-serif" font-size="15" font-weight="700">2</text>
 <rect x="24" y="776" width="850" height="14" rx="3" fill="#f0f2f4"/>
-<rect x="24.00" y="776" width="5.00" height="14" fill="#3178c6"/>
-<rect x="29.00" y="776" width="5.00" height="14" fill="#32a88a"/>
+<rect x="24.00" y="776" width="10.00" height="14" fill="#3178c6"/>
 <text x="24" y="821" fill="#1f2937" font-family="Arial,sans-serif" font-size="14" font-weight="600">adrienverge/yamllint</text>
 <text x="875" y="821" text-anchor="end" fill="#1f2937" font-family="Arial,sans-serif" font-size="15" font-weight="700">1</text>
 <rect x="24" y="830" width="850" height="14" rx="3" fill="#f0f2f4"/>

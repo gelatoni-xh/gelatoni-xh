@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-05T05:37:42.418Z",
+  "generatedAt": "2026-12-06T05:18:38.265Z",
   "timezone": "Asia/Shanghai",
-  "startDate": "2026-11-05",
-  "endDate": "2026-12-04",
+  "startDate": "2026-11-06",
+  "endDate": "2026-12-05",
   "repositories": [
     {
       "name": "gelatoni-xh/tasuki-keifu-agent",
@@ -16,38 +16,29 @@
     {
       "name": "gelatoni-xh/tasuki-keifu",
       "url": "https://github.com/gelatoni-xh/tasuki-keifu",
-      "commits": 66,
+      "commits": 63,
       "pullRequests": 39,
       "issues": 18,
       "reviews": 0,
-      "total": 123
+      "total": 120
     },
     {
       "name": "gelatoni-xh/personal-site",
       "url": "https://github.com/gelatoni-xh/personal-site",
-      "commits": 46,
+      "commits": 43,
       "pullRequests": 21,
       "issues": 3,
       "reviews": 0,
-      "total": 70
+      "total": 67
     },
     {
       "name": "gelatoni-xh/gelatoni-xh",
       "url": "https://github.com/gelatoni-xh/gelatoni-xh",
-      "commits": 23,
+      "commits": 19,
       "pullRequests": 5,
       "issues": 3,
       "reviews": 0,
-      "total": 31
-    },
-    {
-      "name": "gelatoni-xh/telegram-job-alerts",
-      "url": "https://github.com/gelatoni-xh/telegram-job-alerts",
-      "commits": 15,
-      "pullRequests": 1,
-      "issues": 0,
-      "reviews": 0,
-      "total": 16
+      "total": 27
     },
     {
       "name": "gelatoni-xh/telegram-channel-matrix",
@@ -77,10 +68,10 @@
       "total": 4
     },
     {
-      "name": "gelatoni-xh/telegram-opportunity-atlas",
-      "url": "https://github.com/gelatoni-xh/telegram-opportunity-atlas",
-      "commits": 4,
-      "pullRequests": 0,
+      "name": "gelatoni-xh/telegram-job-alerts",
+      "url": "https://github.com/gelatoni-xh/telegram-job-alerts",
+      "commits": 3,
+      "pullRequests": 1,
       "issues": 0,
       "reviews": 0,
       "total": 4
@@ -117,6 +108,15 @@
       "url": "https://github.com/CurvineIO/curvine",
       "commits": 1,
       "pullRequests": 1,
+      "issues": 0,
+      "reviews": 0,
+      "total": 2
+    },
+    {
+      "name": "gelatoni-xh/telegram-opportunity-atlas",
+      "url": "https://github.com/gelatoni-xh/telegram-opportunity-atlas",
+      "commits": 2,
+      "pullRequests": 0,
       "issues": 0,
       "reviews": 0,
       "total": 2
