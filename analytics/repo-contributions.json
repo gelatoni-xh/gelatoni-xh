@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-06T05:18:38.265Z",
+  "generatedAt": "2026-12-07T05:42:42.754Z",
   "timezone": "Asia/Shanghai",
-  "startDate": "2026-11-06",
-  "endDate": "2026-12-05",
+  "startDate": "2026-11-07",
+  "endDate": "2026-12-06",
   "repositories": [
     {
       "name": "gelatoni-xh/tasuki-keifu-agent",
@@ -16,29 +16,29 @@
     {
       "name": "gelatoni-xh/tasuki-keifu",
       "url": "https://github.com/gelatoni-xh/tasuki-keifu",
-      "commits": 63,
-      "pullRequests": 39,
+      "commits": 62,
+      "pullRequests": 38,
       "issues": 18,
       "reviews": 0,
-      "total": 120
+      "total": 118
     },
     {
       "name": "gelatoni-xh/personal-site",
       "url": "https://github.com/gelatoni-xh/personal-site",
-      "commits": 43,
+      "commits": 41,
       "pullRequests": 21,
       "issues": 3,
       "reviews": 0,
-      "total": 67
+      "total": 65
     },
     {
       "name": "gelatoni-xh/gelatoni-xh",
       "url": "https://github.com/gelatoni-xh/gelatoni-xh",
-      "commits": 19,
+      "commits": 18,
       "pullRequests": 5,
       "issues": 3,
       "reviews": 0,
-      "total": 27
+      "total": 26
     },
     {
       "name": "gelatoni-xh/telegram-channel-matrix",
@@ -50,15 +50,6 @@
       "total": 12
     },
     {
-      "name": "gelatoni-xh/telegram-metadata",
-      "url": "https://github.com/gelatoni-xh/telegram-metadata",
-      "commits": 6,
-      "pullRequests": 1,
-      "issues": 0,
-      "reviews": 0,
-      "total": 7
-    },
-    {
       "name": "apache/opennlp",
       "url": "https://github.com/apache/opennlp",
       "commits": 2,
@@ -68,8 +59,8 @@
       "total": 4
     },
     {
-      "name": "gelatoni-xh/telegram-job-alerts",
-      "url": "https://github.com/gelatoni-xh/telegram-job-alerts",
+      "name": "gelatoni-xh/telegram-metadata",
+      "url": "https://github.com/gelatoni-xh/telegram-metadata",
       "commits": 3,
       "pullRequests": 1,
       "issues": 0,
@@ -84,6 +75,15 @@
       "issues": 0,
       "reviews": 0,
       "total": 4
+    },
+    {
+      "name": "gelatoni-xh/telegram-job-alerts",
+      "url": "https://github.com/gelatoni-xh/telegram-job-alerts",
+      "commits": 2,
+      "pullRequests": 1,
+      "issues": 0,
+      "reviews": 0,
+      "total": 3
     },
     {
       "name": "jbangdev/jbang",
@@ -113,15 +113,6 @@
       "total": 2
     },
     {
-      "name": "gelatoni-xh/telegram-opportunity-atlas",
-      "url": "https://github.com/gelatoni-xh/telegram-opportunity-atlas",
-      "commits": 2,
-      "pullRequests": 0,
-      "issues": 0,
-      "reviews": 0,
-      "total": 2
-    },
-    {
       "name": "adrienverge/yamllint",
       "url": "https://github.com/adrienverge/yamllint",
       "commits": 0,
@@ -144,6 +135,15 @@
       "url": "https://github.com/gelatoni-xh/iggy",
       "commits": 0,
       "pullRequests": 1,
+      "issues": 0,
+      "reviews": 0,
+      "total": 1
+    },
+    {
+      "name": "gelatoni-xh/telegram-opportunity-atlas",
+      "url": "https://github.com/gelatoni-xh/telegram-opportunity-atlas",
+      "commits": 1,
+      "pullRequests": 0,
       "issues": 0,
       "reviews": 0,
       "total": 1
