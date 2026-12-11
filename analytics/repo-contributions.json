@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-10T12:30:30.730Z",
+  "generatedAt": "2026-12-11T13:11:15.658Z",
   "timezone": "Asia/Shanghai",
-  "startDate": "2026-11-10",
-  "endDate": "2026-12-09",
+  "startDate": "2026-11-11",
+  "endDate": "2026-12-10",
   "repositories": [
     {
       "name": "gelatoni-xh/tasuki-keifu-agent",
@@ -25,20 +25,20 @@
     {
       "name": "gelatoni-xh/personal-site",
       "url": "https://github.com/gelatoni-xh/personal-site",
-      "commits": 35,
+      "commits": 32,
       "pullRequests": 17,
       "issues": 3,
       "reviews": 0,
-      "total": 55
+      "total": 52
     },
     {
       "name": "gelatoni-xh/gelatoni-xh",
       "url": "https://github.com/gelatoni-xh/gelatoni-xh",
-      "commits": 14,
-      "pullRequests": 5,
-      "issues": 3,
+      "commits": 10,
+      "pullRequests": 4,
+      "issues": 2,
       "reviews": 0,
-      "total": 22
+      "total": 16
     },
     {
       "name": "apache/opennlp",
@@ -50,26 +50,17 @@
       "total": 4
     },
     {
-      "name": "repowise-dev/repowise",
-      "url": "https://github.com/repowise-dev/repowise",
+      "name": "jbangdev/jbang",
+      "url": "https://github.com/jbangdev/jbang",
       "commits": 2,
-      "pullRequests": 2,
-      "issues": 0,
-      "reviews": 0,
-      "total": 4
-    },
-    {
-      "name": "gelatoni-xh/telegram-channel-matrix",
-      "url": "https://github.com/gelatoni-xh/telegram-channel-matrix",
-      "commits": 1,
       "pullRequests": 1,
-      "issues": 1,
+      "issues": 0,
       "reviews": 0,
       "total": 3
     },
     {
-      "name": "jbangdev/jbang",
-      "url": "https://github.com/jbangdev/jbang",
+      "name": "repowise-dev/repowise",
+      "url": "https://github.com/repowise-dev/repowise",
       "commits": 2,
       "pullRequests": 1,
       "issues": 0,
@@ -86,15 +77,6 @@
       "total": 2
     },
     {
-      "name": "adrienverge/yamllint",
-      "url": "https://github.com/adrienverge/yamllint",
-      "commits": 0,
-      "pullRequests": 1,
-      "issues": 0,
-      "reviews": 0,
-      "total": 1
-    },
-    {
       "name": "apache/iggy",
       "url": "https://github.com/apache/iggy",
       "commits": 0,
@@ -106,15 +88,6 @@
     {
       "name": "gelatoni-xh/iggy",
       "url": "https://github.com/gelatoni-xh/iggy",
-      "commits": 0,
-      "pullRequests": 1,
-      "issues": 0,
-      "reviews": 0,
-      "total": 1
-    },
-    {
-      "name": "pmd/pmd",
-      "url": "https://github.com/pmd/pmd",
       "commits": 0,
       "pullRequests": 1,
       "issues": 0,

@@ -1,0 +1,973 @@
+{
+  "generatedAt": "2026-12-11T13:11:00.238Z",
+  "source": "Cloudflare Web Analytics / rumPageloadEventsAdaptiveGroups",
+  "timezone": "Asia/Shanghai",
+  "metrics": {
+    "pageViews": "Browser page load events; may be estimated through adaptive sampling",
+    "visits": "Page views initiated from a different website (referrer hostname differs); not unique users or GA4 sessions"
+  },
+  "sites": {
+    "running": {
+      "domain": "tasukikeifu.com",
+      "previousDay": {
+        "startDate": "2026-12-10",
+        "endDateExclusive": "2026-12-11",
+        "pageViews": 71,
+        "visits": 33,
+        "sampled": false
+      },
+      "dayBeforePrevious": {
+        "startDate": "2026-12-09",
+        "endDateExclusive": "2026-12-10",
+        "pageViews": 79,
+        "visits": 29,
+        "sampled": false
+      },
+      "comparison": {
+        "pageViews": {
+          "difference": -8,
+          "percent": -10.126582278481013
+        },
+        "visits": {
+          "difference": 4,
+          "percent": 13.793103448275861
+        }
+      },
+      "last30Days": {
+        "startDate": "2026-11-11",
+        "endDateExclusive": "2026-12-11",
+        "pageViews": 2559,
+        "visits": 934,
+        "sampled": true
+      }
+    }
+  },
+  "reportDate": "2026-12-10",
+  "products": [
+    {
+      "key": "running",
+      "kind": "website",
+      "name": "Tasuki Keifu",
+      "nameZh": "跑步数据站",
+      "url": "https://tasukikeifu.com"
+    },
+    {
+      "key": "aiChannel",
+      "kind": "telegram-channel",
+      "name": "AI Product Radar",
+      "nameZh": "AI产品雷达",
+      "url": "https://t.me/ai_product_radar_cn"
+    },
+    {
+      "key": "steamChannel",
+      "kind": "telegram-channel",
+      "name": "Steam Deals Radar",
+      "nameZh": "Steam折扣情报局",
+      "url": "https://t.me/steam_deals_radar_cn"
+    }
+  ],
+  "channelStats": {
+    "aiChannel": {
+      "source": "Telegram Bot API getChatMemberCount + channel publication ledger",
+      "generatedAt": "2026-12-11T13:11:12.562047+00:00",
+      "currentSnapshot": {
+        "date": "2026-12-11",
+        "collectedAt": "2026-12-11T13:11:14.507Z",
+        "memberCount": 2
+      },
+      "trackingSince": "2026-11-11",
+      "previousDay": {
+        "date": "2026-12-10",
+        "status": "sent",
+        "publishedItems": 7,
+        "memberCount": 2,
+        "messageId": 46,
+        "url": "https://t.me/ai_product_radar_cn/46",
+        "collectedAt": "2026-12-10T15:20:04.360Z"
+      },
+      "dayBeforePrevious": {
+        "date": "2026-12-09",
+        "status": "sent",
+        "publishedItems": 8,
+        "memberCount": null,
+        "messageId": 44,
+        "url": "https://t.me/ai_product_radar_cn/44",
+        "collectedAt": "2026-12-09T15:20:03.489Z"
+      },
+      "daily": [
+        {
+          "date": "2026-11-11",
+          "status": "sent",
+          "publishedItems": 4,
+          "memberCount": 2,
+          "messageId": 13,
+          "url": "https://t.me/ai_product_radar_cn/13",
+          "collectedAt": "2026-11-11T15:20:03.155Z"
+        },
+        {
+          "date": "2026-11-12",
+          "status": "sent",
+          "publishedItems": 5,
+          "memberCount": 2,
+          "messageId": 14,
+          "url": "https://t.me/ai_product_radar_cn/14",
+          "collectedAt": "2026-11-12T15:20:03.216Z"
+        },
+        {
+          "date": "2026-11-13",
+          "status": "sent",
+          "publishedItems": 6,
+          "memberCount": 2,
+          "messageId": 16,
+          "url": "https://t.me/ai_product_radar_cn/16",
+          "collectedAt": "2026-11-13T15:20:03.014Z"
+        },
+        {
+          "date": "2026-11-14",
+          "status": "sent",
+          "publishedItems": 5,
+          "memberCount": 2,
+          "messageId": 17,
+          "url": "https://t.me/ai_product_radar_cn/17",
+          "collectedAt": "2026-11-14T15:20:03.418Z"
+        },
+        {
+          "date": "2026-11-15",
+          "status": "no_run",
+          "publishedItems": 0,
+          "memberCount": 2,
+          "messageId": null,
+          "url": null,
+          "collectedAt": "2026-11-15T15:20:03.559Z"
+        },
+        {
+          "date": "2026-11-16",
+          "status": "sent",
+          "publishedItems": 2,
+          "memberCount": 2,
+          "messageId": 18,
+          "url": "https://t.me/ai_product_radar_cn/18",
+          "collectedAt": "2026-11-16T15:20:02.308Z"
+        },
+        {
+          "date": "2026-11-17",
+          "status": "sent",
+          "publishedItems": 7,
+          "memberCount": 2,
+          "messageId": 19,
+          "url": "https://t.me/ai_product_radar_cn/19",
+          "collectedAt": "2026-11-17T15:20:03.403Z"
+        },
+        {
+          "date": "2026-11-18",
+          "status": "sent",
+          "publishedItems": 8,
+          "memberCount": 2,
+          "messageId": 20,
+          "url": "https://t.me/ai_product_radar_cn/20",
+          "collectedAt": "2026-11-18T15:20:02.251Z"
+        },
+        {
+          "date": "2026-11-19",
+          "status": "sent",
+          "publishedItems": 8,
+          "memberCount": 2,
+          "messageId": 22,
+          "url": "https://t.me/ai_product_radar_cn/22",
+          "collectedAt": "2026-11-19T15:20:02.582Z"
+        },
+        {
+          "date": "2026-11-20",
+          "status": "sent",
+          "publishedItems": 8,
+          "memberCount": 2,
+          "messageId": 24,
+          "url": "https://t.me/ai_product_radar_cn/24",
+          "collectedAt": "2026-11-20T15:20:02.574Z"
+        },
+        {
+          "date": "2026-11-21",
+          "status": "sent",
+          "publishedItems": 5,
+          "memberCount": 2,
+          "messageId": 26,
+          "url": "https://t.me/ai_product_radar_cn/26",
+          "collectedAt": "2026-11-21T15:20:02.501Z"
+        },
+        {
+          "date": "2026-11-22",
+          "status": "sent",
+          "publishedItems": 1,
+          "memberCount": 2,
+          "messageId": 27,
+          "url": "https://t.me/ai_product_radar_cn/27",
+          "collectedAt": "2026-11-22T15:20:02.398Z"
+        },
+        {
+          "date": "2026-11-23",
+          "status": "no_run",
+          "publishedItems": 0,
+          "memberCount": 2,
+          "messageId": null,
+          "url": null,
+          "collectedAt": "2026-11-23T15:20:02.315Z"
+        },
+        {
+          "date": "2026-11-24",
+          "status": "sent",
+          "publishedItems": 5,
+          "memberCount": null,
+          "messageId": 29,
+          "url": "https://t.me/ai_product_radar_cn/29",
+          "collectedAt": "2026-11-24T15:20:04.422Z"
+        },
+        {
+          "date": "2026-11-25",
+          "status": "sent",
+          "publishedItems": 1,
+          "memberCount": 2,
+          "messageId": 30,
+          "url": "https://t.me/ai_product_radar_cn/30",
+          "collectedAt": "2026-11-25T15:20:03.727Z"
+        },
+        {
+          "date": "2026-11-26",
+          "status": "sent",
+          "publishedItems": 1,
+          "memberCount": 2,
+          "messageId": 31,
+          "url": "https://t.me/ai_product_radar_cn/31",
+          "collectedAt": "2026-11-26T15:20:02.563Z"
+        },
+        {
+          "date": "2026-11-27",
+          "status": "no_run",
+          "publishedItems": 0,
+          "memberCount": 2,
+          "messageId": null,
+          "url": null,
+          "collectedAt": "2026-11-27T15:20:03.808Z"
+        },
+        {
+          "date": "2026-11-28",
+          "status": "no_run",
+          "publishedItems": 0,
+          "memberCount": 2,
+          "messageId": null,
+          "url": null,
+          "collectedAt": "2026-11-28T15:20:03.389Z"
+        },
+        {
+          "date": "2026-11-29",
+          "status": "no_run",
+          "publishedItems": 0,
+          "memberCount": 2,
+          "messageId": null,
+          "url": null,
+          "collectedAt": "2026-11-29T15:20:02.776Z"
+        },
+        {
+          "date": "2026-11-30",
+          "status": "sent",
+          "publishedItems": 2,
+          "memberCount": 2,
+          "messageId": 32,
+          "url": "https://t.me/ai_product_radar_cn/32",
+          "collectedAt": "2026-11-30T15:20:04.010Z"
+        },
+        {
+          "date": "2026-12-01",
+          "status": "sent",
+          "publishedItems": 3,
+          "memberCount": 2,
+          "messageId": 34,
+          "url": "https://t.me/ai_product_radar_cn/34",
+          "collectedAt": "2026-12-01T15:20:02.246Z"
+        },
+        {
+          "date": "2026-12-02",
+          "status": "sent",
+          "publishedItems": 4,
+          "memberCount": 2,
+          "messageId": 36,
+          "url": "https://t.me/ai_product_radar_cn/36",
+          "collectedAt": "2026-12-02T15:20:03.768Z"
+        },
+        {
+          "date": "2026-12-03",
+          "status": "sent",
+          "publishedItems": 4,
+          "memberCount": 2,
+          "messageId": 38,
+          "url": "https://t.me/ai_product_radar_cn/38",
+          "collectedAt": "2026-12-03T15:20:03.705Z"
+        },
+        {
+          "date": "2026-12-04",
+          "status": "sent",
+          "publishedItems": 8,
+          "memberCount": 2,
+          "messageId": 41,
+          "url": "https://t.me/ai_product_radar_cn/41",
+          "collectedAt": "2026-12-04T15:20:02.272Z"
+        },
+        {
+          "date": "2026-12-05",
+          "status": "sent",
+          "publishedItems": 4,
+          "memberCount": 2,
+          "messageId": 42,
+          "url": "https://t.me/ai_product_radar_cn/42",
+          "collectedAt": "2026-12-05T15:20:02.880Z"
+        },
+        {
+          "date": "2026-12-06",
+          "status": "no_run",
+          "publishedItems": 0,
+          "memberCount": 2,
+          "messageId": null,
+          "url": null,
+          "collectedAt": "2026-12-06T15:20:03.875Z"
+        },
+        {
+          "date": "2026-12-07",
+          "status": "no_run",
+          "publishedItems": 0,
+          "memberCount": 2,
+          "messageId": null,
+          "url": null,
+          "collectedAt": "2026-12-07T15:20:02.397Z"
+        },
+        {
+          "date": "2026-12-08",
+          "status": "sent",
+          "publishedItems": 1,
+          "memberCount": 2,
+          "messageId": 43,
+          "url": "https://t.me/ai_product_radar_cn/43",
+          "collectedAt": "2026-12-08T15:20:02.497Z"
+        },
+        {
+          "date": "2026-12-09",
+          "status": "sent",
+          "publishedItems": 8,
+          "memberCount": null,
+          "messageId": 44,
+          "url": "https://t.me/ai_product_radar_cn/44",
+          "collectedAt": "2026-12-09T15:20:03.489Z"
+        },
+        {
+          "date": "2026-12-10",
+          "status": "sent",
+          "publishedItems": 7,
+          "memberCount": 2,
+          "messageId": 46,
+          "url": "https://t.me/ai_product_radar_cn/46",
+          "collectedAt": "2026-12-10T15:20:04.360Z"
+        }
+      ]
+    },
+    "steamChannel": {
+      "source": "Telegram Bot API getChatMemberCount + channel publication ledger",
+      "generatedAt": "2026-12-11T13:11:12.562047+00:00",
+      "currentSnapshot": {
+        "date": "2026-12-11",
+        "collectedAt": "2026-12-11T13:11:14.507Z",
+        "memberCount": 2
+      },
+      "trackingSince": "2026-11-11",
+      "previousDay": {
+        "date": "2026-12-10",
+        "status": "no_run",
+        "publishedItems": 0,
+        "memberCount": 2,
+        "messageId": null,
+        "url": null,
+        "collectedAt": "2026-12-10T15:20:04.358Z"
+      },
+      "dayBeforePrevious": {
+        "date": "2026-12-09",
+        "status": "no_run",
+        "publishedItems": 0,
+        "memberCount": 2,
+        "messageId": null,
+        "url": null,
+        "collectedAt": "2026-12-09T15:20:03.360Z"
+      },
+      "daily": [
+        {
+          "date": "2026-11-11",
+          "status": "sent",
+          "publishedItems": 2,
+          "memberCount": 2,
+          "messageId": 9,
+          "url": "https://t.me/steam_deals_radar_cn/9",
+          "collectedAt": "2026-11-11T15:20:03.297Z"
+        },
+        {
+          "date": "2026-11-12",
+          "status": "sent",
+          "publishedItems": 2,
+          "memberCount": 2,
+          "messageId": 10,
+          "url": "https://t.me/steam_deals_radar_cn/10",
+          "collectedAt": "2026-11-12T15:20:03.219Z"
+        },
+        {
+          "date": "2026-11-13",
+          "status": "no_run",
+          "publishedItems": 0,
+          "memberCount": null,
+          "messageId": null,
+          "url": null,
+          "collectedAt": "2026-11-13T15:20:04.100Z"
+        },
+        {
+          "date": "2026-11-14",
+          "status": "no_run",
+          "publishedItems": 0,
+          "memberCount": 2,
+          "messageId": null,
+          "url": null,
+          "collectedAt": "2026-11-14T15:20:03.416Z"
+        },
+        {
+          "date": "2026-11-15",
+          "status": "no_run",
+          "publishedItems": 0,
+          "memberCount": 2,
+          "messageId": null,
+          "url": null,
+          "collectedAt": "2026-11-15T15:20:03.159Z"
+        },
+        {
+          "date": "2026-11-16",
+          "status": "sent",
+          "publishedItems": 2,
+          "memberCount": 2,
+          "messageId": 11,
+          "url": "https://t.me/steam_deals_radar_cn/11",
+          "collectedAt": "2026-11-16T15:20:02.780Z"
+        },
+        {
+          "date": "2026-11-17",
+          "status": "sent",
+          "publishedItems": 1,
+          "memberCount": 2,
+          "messageId": 12,
+          "url": "https://t.me/steam_deals_radar_cn/12",
+          "collectedAt": "2026-11-17T15:20:03.451Z"
+        },
+        {
+          "date": "2026-11-18",
+          "status": "sent",
+          "publishedItems": 1,
+          "memberCount": 2,
+          "messageId": 13,
+          "url": "https://t.me/steam_deals_radar_cn/13",
+          "collectedAt": "2026-11-18T15:20:02.262Z"
+        },
+        {
+          "date": "2026-11-19",
+          "status": "sent",
+          "publishedItems": 2,
+          "memberCount": null,
+          "messageId": 14,
+          "url": "https://t.me/steam_deals_radar_cn/14",
+          "collectedAt": "2026-11-19T15:20:02.764Z"
+        },
+        {
+          "date": "2026-11-20",
+          "status": "sent",
+          "publishedItems": 3,
+          "memberCount": 2,
+          "messageId": 15,
+          "url": "https://t.me/steam_deals_radar_cn/15",
+          "collectedAt": "2026-11-20T15:20:02.576Z"
+        },
+        {
+          "date": "2026-11-21",
+          "status": "sent",
+          "publishedItems": 2,
+          "memberCount": 2,
+          "messageId": 16,
+          "url": "https://t.me/steam_deals_radar_cn/16",
+          "collectedAt": "2026-11-21T15:20:03.920Z"
+        },
+        {
+          "date": "2026-11-22",
+          "status": "sent",
+          "publishedItems": 2,
+          "memberCount": 2,
+          "messageId": 17,
+          "url": "https://t.me/steam_deals_radar_cn/17",
+          "collectedAt": "2026-11-22T15:20:02.346Z"
+        },
+        {
+          "date": "2026-11-23",
+          "status": "no_run",
+          "publishedItems": 0,
+          "memberCount": 2,
+          "messageId": null,
+          "url": null,
+          "collectedAt": "2026-11-23T15:20:02.332Z"
+        },
+        {
+          "date": "2026-11-24",
+          "status": "sent",
+          "publishedItems": 2,
+          "memberCount": 2,
+          "messageId": 18,
+          "url": "https://t.me/steam_deals_radar_cn/18",
+          "collectedAt": "2026-11-24T15:20:02.165Z"
+        },
+        {
+          "date": "2026-11-25",
+          "status": "sent",
+          "publishedItems": 2,
+          "memberCount": 2,
+          "messageId": 19,
+          "url": "https://t.me/steam_deals_radar_cn/19",
+          "collectedAt": "2026-11-25T15:20:03.805Z"
+        },
+        {
+          "date": "2026-11-26",
+          "status": "sent",
+          "publishedItems": 1,
+          "memberCount": 2,
+          "messageId": 20,
+          "url": "https://t.me/steam_deals_radar_cn/20",
+          "collectedAt": "2026-11-26T15:20:02.225Z"
+        },
+        {
+          "date": "2026-11-27",
+          "status": "no_run",
+          "publishedItems": 0,
+          "memberCount": 2,
+          "messageId": null,
+          "url": null,
+          "collectedAt": "2026-11-27T15:20:03.822Z"
+        },
+        {
+          "date": "2026-11-28",
+          "status": "sent",
+          "publishedItems": 1,
+          "memberCount": 2,
+          "messageId": 21,
+          "url": "https://t.me/steam_deals_radar_cn/21",
+          "collectedAt": "2026-11-28T15:20:02.204Z"
+        },
+        {
+          "date": "2026-11-29",
+          "status": "no_run",
+          "publishedItems": 0,
+          "memberCount": 2,
+          "messageId": null,
+          "url": null,
+          "collectedAt": "2026-11-29T15:20:02.744Z"
+        },
+        {
+          "date": "2026-11-30",
+          "status": "no_run",
+          "publishedItems": 0,
+          "memberCount": 2,
+          "messageId": null,
+          "url": null,
+          "collectedAt": "2026-11-30T15:20:03.958Z"
+        },
+        {
+          "date": "2026-12-01",
+          "status": "sent",
+          "publishedItems": 1,
+          "memberCount": 2,
+          "messageId": 22,
+          "url": "https://t.me/steam_deals_radar_cn/22",
+          "collectedAt": "2026-12-01T15:20:02.438Z"
+        },
+        {
+          "date": "2026-12-02",
+          "status": "no_run",
+          "publishedItems": 0,
+          "memberCount": 2,
+          "messageId": null,
+          "url": null,
+          "collectedAt": "2026-12-02T15:20:03.523Z"
+        },
+        {
+          "date": "2026-12-03",
+          "status": "no_run",
+          "publishedItems": 0,
+          "memberCount": 2,
+          "messageId": null,
+          "url": null,
+          "collectedAt": "2026-12-03T15:20:03.903Z"
+        },
+        {
+          "date": "2026-12-04",
+          "status": "no_run",
+          "publishedItems": 0,
+          "memberCount": 2,
+          "messageId": null,
+          "url": null,
+          "collectedAt": "2026-12-04T15:20:02.280Z"
+        },
+        {
+          "date": "2026-12-05",
+          "status": "sent",
+          "publishedItems": 1,
+          "memberCount": 2,
+          "messageId": 23,
+          "url": "https://t.me/steam_deals_radar_cn/23",
+          "collectedAt": "2026-12-05T15:20:02.894Z"
+        },
+        {
+          "date": "2026-12-06",
+          "status": "sent",
+          "publishedItems": 1,
+          "memberCount": 2,
+          "messageId": 24,
+          "url": "https://t.me/steam_deals_radar_cn/24",
+          "collectedAt": "2026-12-06T15:20:03.826Z"
+        },
+        {
+          "date": "2026-12-07",
+          "status": "no_run",
+          "publishedItems": 0,
+          "memberCount": 2,
+          "messageId": null,
+          "url": null,
+          "collectedAt": "2026-12-07T15:20:02.338Z"
+        },
+        {
+          "date": "2026-12-08",
+          "status": "sent",
+          "publishedItems": 3,
+          "memberCount": 2,
+          "messageId": 25,
+          "url": "https://t.me/steam_deals_radar_cn/25",
+          "collectedAt": "2026-12-08T15:20:02.617Z"
+        },
+        {
+          "date": "2026-12-09",
+          "status": "no_run",
+          "publishedItems": 0,
+          "memberCount": 2,
+          "messageId": null,
+          "url": null,
+          "collectedAt": "2026-12-09T15:20:03.360Z"
+        },
+        {
+          "date": "2026-12-10",
+          "status": "no_run",
+          "publishedItems": 0,
+          "memberCount": 2,
+          "messageId": null,
+          "url": null,
+          "collectedAt": "2026-12-10T15:20:04.358Z"
+        }
+      ]
+    }
+  },
+  "daily": [
+    {
+      "date": "2026-11-11",
+      "sites": {
+        "running": {
+          "pageViews": 80,
+          "visits": 40,
+          "sampled": true
+        }
+      }
+    },
+    {
+      "date": "2026-11-12",
+      "sites": {
+        "running": {
+          "pageViews": 80,
+          "visits": 30,
+          "sampled": true
+        }
+      }
+    },
+    {
+      "date": "2026-11-13",
+      "sites": {
+        "running": {
+          "pageViews": 80,
+          "visits": 30,
+          "sampled": true
+        }
+      }
+    },
+    {
+      "date": "2026-11-14",
+      "sites": {
+        "running": {
+          "pageViews": 20,
+          "visits": 10,
+          "sampled": true
+        }
+      }
+    },
+    {
+      "date": "2026-11-15",
+      "sites": {
+        "running": {
+          "pageViews": 10,
+          "visits": 10,
+          "sampled": true
+        }
+      }
+    },
+    {
+      "date": "2026-11-16",
+      "sites": {
+        "running": {
+          "pageViews": 170,
+          "visits": 110,
+          "sampled": true
+        }
+      }
+    },
+    {
+      "date": "2026-11-17",
+      "sites": {
+        "running": {
+          "pageViews": 110,
+          "visits": 50,
+          "sampled": true
+        }
+      }
+    },
+    {
+      "date": "2026-11-18",
+      "sites": {
+        "running": {
+          "pageViews": 130,
+          "visits": 20,
+          "sampled": true
+        }
+      }
+    },
+    {
+      "date": "2026-11-19",
+      "sites": {
+        "running": {
+          "pageViews": 190,
+          "visits": 80,
+          "sampled": true
+        }
+      }
+    },
+    {
+      "date": "2026-11-20",
+      "sites": {
+        "running": {
+          "pageViews": 130,
+          "visits": 0,
+          "sampled": true
+        }
+      }
+    },
+    {
+      "date": "2026-11-21",
+      "sites": {
+        "running": {
+          "pageViews": 140,
+          "visits": 50,
+          "sampled": true
+        }
+      }
+    },
+    {
+      "date": "2026-11-22",
+      "sites": {
+        "running": {
+          "pageViews": 190,
+          "visits": 10,
+          "sampled": true
+        }
+      }
+    },
+    {
+      "date": "2026-11-23",
+      "sites": {
+        "running": {
+          "pageViews": 170,
+          "visits": 50,
+          "sampled": true
+        }
+      }
+    },
+    {
+      "date": "2026-11-24",
+      "sites": {
+        "running": {
+          "pageViews": 160,
+          "visits": 20,
+          "sampled": true
+        }
+      }
+    },
+    {
+      "date": "2026-11-25",
+      "sites": {
+        "running": {
+          "pageViews": 50,
+          "visits": 50,
+          "sampled": true
+        }
+      }
+    },
+    {
+      "date": "2026-11-26",
+      "sites": {
+        "running": {
+          "pageViews": 10,
+          "visits": 10,
+          "sampled": true
+        }
+      }
+    },
+    {
+      "date": "2026-11-27",
+      "sites": {
+        "running": {
+          "pageViews": 100,
+          "visits": 70,
+          "sampled": true
+        }
+      }
+    },
+    {
+      "date": "2026-11-28",
+      "sites": {
+        "running": {
+          "pageViews": 40,
+          "visits": 30,
+          "sampled": true
+        }
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "sites": {
+        "running": {
+          "pageViews": 0,
+          "visits": 0,
+          "sampled": false
+        }
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "sites": {
+        "running": {
+          "pageViews": 20,
+          "visits": 10,
+          "sampled": true
+        }
+      }
+    },
+    {
+      "date": "2026-12-01",
+      "sites": {
+        "running": {
+          "pageViews": 200,
+          "visits": 50,
+          "sampled": true
+        }
+      }
+    },
+    {
+      "date": "2026-12-02",
+      "sites": {
+        "running": {
+          "pageViews": 90,
+          "visits": 30,
+          "sampled": true
+        }
+      }
+    },
+    {
+      "date": "2026-12-03",
+      "sites": {
+        "running": {
+          "pageViews": 30,
+          "visits": 0,
+          "sampled": true
+        }
+      }
+    },
+    {
+      "date": "2026-12-04",
+      "sites": {
+        "running": {
+          "pageViews": 47,
+          "visits": 24,
+          "sampled": false
+        }
+      }
+    },
+    {
+      "date": "2026-12-05",
+      "sites": {
+        "running": {
+          "pageViews": 33,
+          "visits": 19,
+          "sampled": false
+        }
+      }
+    },
+    {
+      "date": "2026-12-06",
+      "sites": {
+        "running": {
+          "pageViews": 47,
+          "visits": 21,
+          "sampled": false
+        }
+      }
+    },
+    {
+      "date": "2026-12-07",
+      "sites": {
+        "running": {
+          "pageViews": 39,
+          "visits": 29,
+          "sampled": false
+        }
+      }
+    },
+    {
+      "date": "2026-12-08",
+      "sites": {
+        "running": {
+          "pageViews": 43,
+          "visits": 19,
+          "sampled": false
+        }
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "sites": {
+        "running": {
+          "pageViews": 79,
+          "visits": 29,
+          "sampled": false
+        }
+      }
+    },
+    {
+      "date": "2026-12-10",
+      "sites": {
+        "running": {
+          "pageViews": 71,
+          "visits": 33,
+          "sampled": false
+        }
+      }
+    }
+  ]
+}
