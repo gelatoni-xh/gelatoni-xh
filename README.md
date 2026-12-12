@@ -23,7 +23,7 @@ Recent posts and longer notes are on [gelatoni.uk](https://gelatoni.uk/en/articl
 <!-- CONTRIBUTIONS:START -->
 ## Contributions, last 30 days
 
-2026-11-11 through 2026-12-10 · Asia/Shanghai · public repositories
+2026-11-12 through 2026-12-11 · Asia/Shanghai · public repositories
 
 | Repository | Commit | PR | Issue | Review |
 | --- | ---: | ---: | ---: | ---: |
@@ -56,45 +56,45 @@ Recent posts and longer notes are on [gelatoni.uk](https://gelatoni.uk/en/articl
 <!-- EXTERNAL-PRS:START -->
 ## Recently merged external PRs
 
-[apache/opennlp#1698](https://github.com/apache/opennlp/pull/1698), [jbangdev/jbang#2697](https://github.com/jbangdev/jbang/pull/2697), [jbangdev/jbang#2709](https://github.com/jbangdev/jbang/pull/2709), [repowise-dev/repowise#5863](https://github.com/repowise-dev/repowise/pull/5863), [CurvineIO/curvine#2329](https://github.com/CurvineIO/curvine/pull/2329), [adorsys/keycloak-config-cli#1746](https://github.com/adorsys/keycloak-config-cli/pull/1746), [adorsys/keycloak-config-cli#1745](https://github.com/adorsys/keycloak-config-cli/pull/1745), [adorsys/keycloak-config-cli#1744](https://github.com/adorsys/keycloak-config-cli/pull/1744), [apache/opennlp#1584](https://github.com/apache/opennlp/pull/1584), [repowise-dev/repowise#5388](https://github.com/repowise-dev/repowise/pull/5388), [checkstyle/checkstyle#22495](https://github.com/checkstyle/checkstyle/pull/22495)
+[apache/iggy#4944](https://github.com/apache/iggy/pull/4944), [apache/opennlp#1698](https://github.com/apache/opennlp/pull/1698), [jbangdev/jbang#2697](https://github.com/jbangdev/jbang/pull/2697), [jbangdev/jbang#2709](https://github.com/jbangdev/jbang/pull/2709), [repowise-dev/repowise#5863](https://github.com/repowise-dev/repowise/pull/5863), [CurvineIO/curvine#2329](https://github.com/CurvineIO/curvine/pull/2329), [adorsys/keycloak-config-cli#1746](https://github.com/adorsys/keycloak-config-cli/pull/1746), [adorsys/keycloak-config-cli#1745](https://github.com/adorsys/keycloak-config-cli/pull/1745), [adorsys/keycloak-config-cli#1744](https://github.com/adorsys/keycloak-config-cli/pull/1744), [apache/opennlp#1584](https://github.com/apache/opennlp/pull/1584), [repowise-dev/repowise#5388](https://github.com/repowise-dev/repowise/pull/5388), [checkstyle/checkstyle#22495](https://github.com/checkstyle/checkstyle/pull/22495)
 
 <!-- EXTERNAL-PRS:END -->
 
 <!-- TRAFFIC:START -->
 ## Service usage
 
-Previous day: **2026-12-10**, 00:00–24:00 Asia/Shanghai. Last 30 days: 2026-11-11 through 2026-12-10.
+Previous day: **2026-12-11**, 00:00–24:00 Asia/Shanghai. Last 30 days: 2026-11-12 through 2026-12-11.
 
 ### [Tasuki Keifu](https://tasukikeifu.com)
 
 | Metric | Prior day | Yesterday | Daily change | Last 30 days |
 | --- | ---: | ---: | ---: | ---: |
-| Views | 79 | 71 | -8 (-10.1%) | 2559 |
-| Visits | 29 | 33 | +4 (+13.8%) | 934 |
+| Views | 71 | 70 | -1 (-1.4%) | 2672 |
+| Visits | 33 | 22 | -11 (-33.3%) | 882 |
 
 ### [AI Product Radar](https://t.me/ai_product_radar_cn)
 
 | Metric | Prior day | Yesterday |
 | --- | ---: | ---: |
-| Subscribers | — | 2 |
+| Subscribers | 2 | 2 |
 | Status | Published | Published |
-| Items published | 8 | 7 |
+| Items published | 7 | 9 |
 
-Subscriber change yesterday: —; snapshot collected: 2026-12-10T15:20:04.360Z.
-Current subscribers: 2 (2026-12-11; collected 2026-12-11 13:11:14 UTC).
-Yesterday's post: [view message](https://t.me/ai_product_radar_cn/46).
+Subscriber change yesterday: +0; snapshot collected: 2026-12-11T15:20:03.941Z.
+Current subscribers: 2 (2026-12-12; collected 2026-12-12 13:18:15 UTC).
+Yesterday's post: [view message](https://t.me/ai_product_radar_cn/48).
 
 ### [Steam Deals Radar](https://t.me/steam_deals_radar_cn)
 
 | Metric | Prior day | Yesterday |
 | --- | ---: | ---: |
 | Subscribers | 2 | 2 |
-| Status | no_run | no_run |
-| Items published | 0 | 0 |
+| Status | no_run | Published |
+| Items published | 0 | 2 |
 
-Subscriber change yesterday: +0; snapshot collected: 2026-12-10T15:20:04.358Z.
-Current subscribers: 2 (2026-12-11; collected 2026-12-11 13:11:14 UTC).
-
+Subscriber change yesterday: +0; snapshot collected: 2026-12-11T15:20:03.875Z.
+Current subscribers: 2 (2026-12-12; collected 2026-12-12 13:18:15 UTC).
+Yesterday's post: [view message](https://t.me/steam_deals_radar_cn/26).
 
 Websites use Cloudflare Web Analytics; channel metrics include subscriber snapshots and publication receipts. Channel post views are not available through the Bot API. Products and metric types are not added together. Scheduled at 08:00 Asia/Shanghai (may be delayed). [Definitions and history](./analytics/README.md).
 <!-- TRAFFIC:END -->

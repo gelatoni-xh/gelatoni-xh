@@ -1,7 +1,14 @@
 {
-  "generatedAt": "2026-12-11T13:11:16.545Z",
+  "generatedAt": "2026-12-12T13:18:17.101Z",
   "timezone": "Asia/Shanghai",
   "items": [
+    {
+      "repository": "apache/iggy",
+      "number": 4944,
+      "title": "test(node): cover update permissions serialization",
+      "url": "https://github.com/apache/iggy/pull/4944",
+      "mergedAt": "2026-12-12T06:56:55Z"
+    },
     {
       "repository": "apache/opennlp",
       "number": 1698,
