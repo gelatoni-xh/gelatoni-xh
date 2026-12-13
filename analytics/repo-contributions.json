@@ -1,35 +1,35 @@
 {
-  "generatedAt": "2026-12-12T13:18:16.482Z",
+  "generatedAt": "2026-12-13T11:11:00.566Z",
   "timezone": "Asia/Shanghai",
-  "startDate": "2026-11-12",
-  "endDate": "2026-12-11",
+  "startDate": "2026-11-13",
+  "endDate": "2026-12-12",
   "repositories": [
     {
       "name": "gelatoni-xh/tasuki-keifu-agent",
       "url": "https://github.com/gelatoni-xh/tasuki-keifu-agent",
-      "commits": 87,
-      "pullRequests": 51,
+      "commits": 81,
+      "pullRequests": 50,
       "issues": 31,
       "reviews": 0,
-      "total": 169
+      "total": 162
     },
     {
       "name": "gelatoni-xh/tasuki-keifu",
       "url": "https://github.com/gelatoni-xh/tasuki-keifu",
-      "commits": 56,
-      "pullRequests": 38,
-      "issues": 18,
+      "commits": 55,
+      "pullRequests": 37,
+      "issues": 17,
       "reviews": 0,
-      "total": 112
+      "total": 109
     },
     {
       "name": "gelatoni-xh/personal-site",
       "url": "https://github.com/gelatoni-xh/personal-site",
-      "commits": 32,
-      "pullRequests": 17,
+      "commits": 22,
+      "pullRequests": 12,
       "issues": 3,
       "reviews": 0,
-      "total": 52
+      "total": 37
     },
     {
       "name": "gelatoni-xh/gelatoni-xh",
@@ -68,8 +68,8 @@
       "total": 3
     },
     {
-      "name": "CurvineIO/curvine",
-      "url": "https://github.com/CurvineIO/curvine",
+      "name": "apache/iggy",
+      "url": "https://github.com/apache/iggy",
       "commits": 1,
       "pullRequests": 1,
       "issues": 0,
@@ -77,13 +77,13 @@
       "total": 2
     },
     {
-      "name": "apache/iggy",
-      "url": "https://github.com/apache/iggy",
-      "commits": 0,
+      "name": "CurvineIO/curvine",
+      "url": "https://github.com/CurvineIO/curvine",
+      "commits": 1,
       "pullRequests": 1,
       "issues": 0,
       "reviews": 0,
-      "total": 1
+      "total": 2
     },
     {
       "name": "gelatoni-xh/iggy",
