@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-13T11:11:00.566Z",
+  "generatedAt": "2026-12-14T11:56:51.782Z",
   "timezone": "Asia/Shanghai",
-  "startDate": "2026-11-13",
-  "endDate": "2026-12-12",
+  "startDate": "2026-11-14",
+  "endDate": "2026-12-13",
   "repositories": [
     {
       "name": "gelatoni-xh/tasuki-keifu-agent",
       "url": "https://github.com/gelatoni-xh/tasuki-keifu-agent",
-      "commits": 81,
-      "pullRequests": 50,
-      "issues": 31,
+      "commits": 69,
+      "pullRequests": 44,
+      "issues": 29,
       "reviews": 0,
-      "total": 162
+      "total": 142
     },
     {
       "name": "gelatoni-xh/tasuki-keifu",
@@ -25,20 +25,20 @@
     {
       "name": "gelatoni-xh/personal-site",
       "url": "https://github.com/gelatoni-xh/personal-site",
-      "commits": 22,
-      "pullRequests": 12,
-      "issues": 3,
+      "commits": 19,
+      "pullRequests": 10,
+      "issues": 2,
       "reviews": 0,
-      "total": 37
+      "total": 31
     },
     {
       "name": "gelatoni-xh/gelatoni-xh",
       "url": "https://github.com/gelatoni-xh/gelatoni-xh",
-      "commits": 10,
-      "pullRequests": 4,
+      "commits": 9,
+      "pullRequests": 3,
       "issues": 2,
       "reviews": 0,
-      "total": 16
+      "total": 14
     },
     {
       "name": "apache/opennlp",

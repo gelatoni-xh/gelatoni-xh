@@ -23,14 +23,14 @@
 <!-- CONTRIBUTIONS:START -->
 ## 近 30 天贡献
 
-2026-11-13 至 2026-12-12 · 北京时间 · 公开仓库
+2026-11-14 至 2026-12-13 · 北京时间 · 公开仓库
 
 | 仓库 | Commit | PR | Issue | Review |
 | --- | ---: | ---: | ---: | ---: |
-| [gelatoni-xh/tasuki-keifu-agent](https://github.com/gelatoni-xh/tasuki-keifu-agent) | 81 | 50 | 31 | 0 |
+| [gelatoni-xh/tasuki-keifu-agent](https://github.com/gelatoni-xh/tasuki-keifu-agent) | 69 | 44 | 29 | 0 |
 | [gelatoni-xh/tasuki-keifu](https://github.com/gelatoni-xh/tasuki-keifu) | 55 | 37 | 17 | 0 |
-| [gelatoni-xh/personal-site](https://github.com/gelatoni-xh/personal-site) | 22 | 12 | 3 | 0 |
-| [gelatoni-xh/gelatoni-xh](https://github.com/gelatoni-xh/gelatoni-xh) | 10 | 4 | 2 | 0 |
+| [gelatoni-xh/personal-site](https://github.com/gelatoni-xh/personal-site) | 19 | 10 | 2 | 0 |
+| [gelatoni-xh/gelatoni-xh](https://github.com/gelatoni-xh/gelatoni-xh) | 9 | 3 | 2 | 0 |
 | [apache/opennlp](https://github.com/apache/opennlp) | 2 | 2 | 0 | 0 |
 
 <details>
@@ -38,10 +38,10 @@
 
 | 仓库 | Commit | PR | Issue | Review |
 | --- | ---: | ---: | ---: | ---: |
-| [gelatoni-xh/tasuki-keifu-agent](https://github.com/gelatoni-xh/tasuki-keifu-agent) | 81 | 50 | 31 | 0 |
+| [gelatoni-xh/tasuki-keifu-agent](https://github.com/gelatoni-xh/tasuki-keifu-agent) | 69 | 44 | 29 | 0 |
 | [gelatoni-xh/tasuki-keifu](https://github.com/gelatoni-xh/tasuki-keifu) | 55 | 37 | 17 | 0 |
-| [gelatoni-xh/personal-site](https://github.com/gelatoni-xh/personal-site) | 22 | 12 | 3 | 0 |
-| [gelatoni-xh/gelatoni-xh](https://github.com/gelatoni-xh/gelatoni-xh) | 10 | 4 | 2 | 0 |
+| [gelatoni-xh/personal-site](https://github.com/gelatoni-xh/personal-site) | 19 | 10 | 2 | 0 |
+| [gelatoni-xh/gelatoni-xh](https://github.com/gelatoni-xh/gelatoni-xh) | 9 | 3 | 2 | 0 |
 | [apache/opennlp](https://github.com/apache/opennlp) | 2 | 2 | 0 | 0 |
 | [jbangdev/jbang](https://github.com/jbangdev/jbang) | 2 | 1 | 0 | 0 |
 | [repowise-dev/repowise](https://github.com/repowise-dev/repowise) | 2 | 1 | 0 | 0 |
@@ -63,38 +63,38 @@
 <!-- TRAFFIC:START -->
 ## 服务使用记录
 
-前一天：**2026-12-12**（北京时间 00:00–24:00）；近 30 天：2026-11-13 至 2026-12-12。
+前一天：**2026-12-13**（北京时间 00:00–24:00）；近 30 天：2026-11-14 至 2026-12-13。
 
 ### [跑步数据站](https://tasukikeifu.com)
 
 | 指标 | 前天 | 昨日 | 日变化 | 近 30 天 |
 | --- | ---: | ---: | ---: | ---: |
-| 浏览量 | 70 | 50 | -20 (-28.6%) | 2549 |
-| 访问次数 | 22 | 21 | -1 (-4.5%) | 924 |
+| 浏览量 | 50 | 49 | -1 (-2%) | 2501 |
+| 访问次数 | 21 | 27 | +6 (+28.6%) | 920 |
 
 ### [AI产品雷达](https://t.me/ai_product_radar_cn)
 
 | 指标 | 前天 | 昨日 |
 | --- | ---: | ---: |
 | 订阅人数 | 2 | 2 |
-| 发布状态 | 已发布 | 已发布 |
-| 发布条数 | 9 | 3 |
+| 发布状态 | 已发布 | no_run |
+| 发布条数 | 3 | 0 |
 
-昨日订阅人数变化：+0；快照采集时间：2026-12-12T15:20:02.352Z。
-当前订阅人数：2（2026-12-13；采集于 2026-12-13 11:10:59 UTC）。
-昨日消息：[查看发布](https://t.me/ai_product_radar_cn/50)。
+昨日订阅人数变化：+0；快照采集时间：2026-12-13T15:20:03.094Z。
+当前订阅人数：2（2026-12-14；采集于 2026-12-14 11:56:50 UTC）。
+
 
 ### [Steam折扣情报局](https://t.me/steam_deals_radar_cn)
 
 | 指标 | 前天 | 昨日 |
 | --- | ---: | ---: |
 | 订阅人数 | 2 | 2 |
-| 发布状态 | 已发布 | 已发布 |
-| 发布条数 | 2 | 2 |
+| 发布状态 | 已发布 | no_run |
+| 发布条数 | 2 | 0 |
 
-昨日订阅人数变化：+0；快照采集时间：2026-12-12T15:20:02.313Z。
-当前订阅人数：2（2026-12-13；采集于 2026-12-13 11:10:59 UTC）。
-昨日消息：[查看发布](https://t.me/steam_deals_radar_cn/27)。
+昨日订阅人数变化：+0；快照采集时间：2026-12-13T15:20:03.097Z。
+当前订阅人数：3（2026-12-14；采集于 2026-12-14 11:56:50 UTC）。
+
 
 网站来源为 Cloudflare Web Analytics；频道记录订阅人数快照与发布回执。频道帖子浏览量无法通过 Bot API 获取。不同产品与口径不合计。每天北京时间 08:00 调度（可能延迟）。[统计口径与历史](./analytics/README.md)。
 <!-- TRAFFIC:END -->

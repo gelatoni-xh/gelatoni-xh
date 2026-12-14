@@ -23,14 +23,14 @@ Recent posts and longer notes are on [gelatoni.uk](https://gelatoni.uk/en/articl
 <!-- CONTRIBUTIONS:START -->
 ## Contributions, last 30 days
 
-2026-11-13 through 2026-12-12 · Asia/Shanghai · public repositories
+2026-11-14 through 2026-12-13 · Asia/Shanghai · public repositories
 
 | Repository | Commit | PR | Issue | Review |
 | --- | ---: | ---: | ---: | ---: |
-| [gelatoni-xh/tasuki-keifu-agent](https://github.com/gelatoni-xh/tasuki-keifu-agent) | 81 | 50 | 31 | 0 |
+| [gelatoni-xh/tasuki-keifu-agent](https://github.com/gelatoni-xh/tasuki-keifu-agent) | 69 | 44 | 29 | 0 |
 | [gelatoni-xh/tasuki-keifu](https://github.com/gelatoni-xh/tasuki-keifu) | 55 | 37 | 17 | 0 |
-| [gelatoni-xh/personal-site](https://github.com/gelatoni-xh/personal-site) | 22 | 12 | 3 | 0 |
-| [gelatoni-xh/gelatoni-xh](https://github.com/gelatoni-xh/gelatoni-xh) | 10 | 4 | 2 | 0 |
+| [gelatoni-xh/personal-site](https://github.com/gelatoni-xh/personal-site) | 19 | 10 | 2 | 0 |
+| [gelatoni-xh/gelatoni-xh](https://github.com/gelatoni-xh/gelatoni-xh) | 9 | 3 | 2 | 0 |
 | [apache/opennlp](https://github.com/apache/opennlp) | 2 | 2 | 0 | 0 |
 
 <details>
@@ -38,10 +38,10 @@ Recent posts and longer notes are on [gelatoni.uk](https://gelatoni.uk/en/articl
 
 | Repository | Commit | PR | Issue | Review |
 | --- | ---: | ---: | ---: | ---: |
-| [gelatoni-xh/tasuki-keifu-agent](https://github.com/gelatoni-xh/tasuki-keifu-agent) | 81 | 50 | 31 | 0 |
+| [gelatoni-xh/tasuki-keifu-agent](https://github.com/gelatoni-xh/tasuki-keifu-agent) | 69 | 44 | 29 | 0 |
 | [gelatoni-xh/tasuki-keifu](https://github.com/gelatoni-xh/tasuki-keifu) | 55 | 37 | 17 | 0 |
-| [gelatoni-xh/personal-site](https://github.com/gelatoni-xh/personal-site) | 22 | 12 | 3 | 0 |
-| [gelatoni-xh/gelatoni-xh](https://github.com/gelatoni-xh/gelatoni-xh) | 10 | 4 | 2 | 0 |
+| [gelatoni-xh/personal-site](https://github.com/gelatoni-xh/personal-site) | 19 | 10 | 2 | 0 |
+| [gelatoni-xh/gelatoni-xh](https://github.com/gelatoni-xh/gelatoni-xh) | 9 | 3 | 2 | 0 |
 | [apache/opennlp](https://github.com/apache/opennlp) | 2 | 2 | 0 | 0 |
 | [jbangdev/jbang](https://github.com/jbangdev/jbang) | 2 | 1 | 0 | 0 |
 | [repowise-dev/repowise](https://github.com/repowise-dev/repowise) | 2 | 1 | 0 | 0 |
@@ -63,38 +63,38 @@ Recent posts and longer notes are on [gelatoni.uk](https://gelatoni.uk/en/articl
 <!-- TRAFFIC:START -->
 ## Service usage
 
-Previous day: **2026-12-12**, 00:00–24:00 Asia/Shanghai. Last 30 days: 2026-11-13 through 2026-12-12.
+Previous day: **2026-12-13**, 00:00–24:00 Asia/Shanghai. Last 30 days: 2026-11-14 through 2026-12-13.
 
 ### [Tasuki Keifu](https://tasukikeifu.com)
 
 | Metric | Prior day | Yesterday | Daily change | Last 30 days |
 | --- | ---: | ---: | ---: | ---: |
-| Views | 70 | 50 | -20 (-28.6%) | 2549 |
-| Visits | 22 | 21 | -1 (-4.5%) | 924 |
+| Views | 50 | 49 | -1 (-2%) | 2501 |
+| Visits | 21 | 27 | +6 (+28.6%) | 920 |
 
 ### [AI Product Radar](https://t.me/ai_product_radar_cn)
 
 | Metric | Prior day | Yesterday |
 | --- | ---: | ---: |
 | Subscribers | 2 | 2 |
-| Status | Published | Published |
-| Items published | 9 | 3 |
+| Status | Published | no_run |
+| Items published | 3 | 0 |
 
-Subscriber change yesterday: +0; snapshot collected: 2026-12-12T15:20:02.352Z.
-Current subscribers: 2 (2026-12-13; collected 2026-12-13 11:10:59 UTC).
-Yesterday's post: [view message](https://t.me/ai_product_radar_cn/50).
+Subscriber change yesterday: +0; snapshot collected: 2026-12-13T15:20:03.094Z.
+Current subscribers: 2 (2026-12-14; collected 2026-12-14 11:56:50 UTC).
+
 
 ### [Steam Deals Radar](https://t.me/steam_deals_radar_cn)
 
 | Metric | Prior day | Yesterday |
 | --- | ---: | ---: |
 | Subscribers | 2 | 2 |
-| Status | Published | Published |
-| Items published | 2 | 2 |
+| Status | Published | no_run |
+| Items published | 2 | 0 |
 
-Subscriber change yesterday: +0; snapshot collected: 2026-12-12T15:20:02.313Z.
-Current subscribers: 2 (2026-12-13; collected 2026-12-13 11:10:59 UTC).
-Yesterday's post: [view message](https://t.me/steam_deals_radar_cn/27).
+Subscriber change yesterday: +0; snapshot collected: 2026-12-13T15:20:03.097Z.
+Current subscribers: 3 (2026-12-14; collected 2026-12-14 11:56:50 UTC).
+
 
 Websites use Cloudflare Web Analytics; channel metrics include subscriber snapshots and publication receipts. Channel post views are not available through the Bot API. Products and metric types are not added together. Scheduled at 08:00 Asia/Shanghai (may be delayed). [Definitions and history](./analytics/README.md).
 <!-- TRAFFIC:END -->
