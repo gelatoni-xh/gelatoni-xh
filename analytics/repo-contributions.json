@@ -1,35 +1,35 @@
 {
-  "generatedAt": "2026-12-14T11:56:51.782Z",
+  "generatedAt": "2026-12-15T17:56:14.223Z",
   "timezone": "Asia/Shanghai",
-  "startDate": "2026-11-14",
-  "endDate": "2026-12-13",
+  "startDate": "2026-11-16",
+  "endDate": "2026-12-15",
   "repositories": [
-    {
-      "name": "gelatoni-xh/tasuki-keifu-agent",
-      "url": "https://github.com/gelatoni-xh/tasuki-keifu-agent",
-      "commits": 69,
-      "pullRequests": 44,
-      "issues": 29,
-      "reviews": 0,
-      "total": 142
-    },
     {
       "name": "gelatoni-xh/tasuki-keifu",
       "url": "https://github.com/gelatoni-xh/tasuki-keifu",
-      "commits": 55,
-      "pullRequests": 37,
-      "issues": 17,
+      "commits": 83,
+      "pullRequests": 61,
+      "issues": 28,
       "reviews": 0,
-      "total": 109
+      "total": 172
+    },
+    {
+      "name": "gelatoni-xh/tasuki-keifu-agent",
+      "url": "https://github.com/gelatoni-xh/tasuki-keifu-agent",
+      "commits": 72,
+      "pullRequests": 48,
+      "issues": 32,
+      "reviews": 0,
+      "total": 152
     },
     {
       "name": "gelatoni-xh/personal-site",
       "url": "https://github.com/gelatoni-xh/personal-site",
-      "commits": 19,
-      "pullRequests": 10,
-      "issues": 2,
+      "commits": 15,
+      "pullRequests": 8,
+      "issues": 1,
       "reviews": 0,
-      "total": 31
+      "total": 24
     },
     {
       "name": "gelatoni-xh/gelatoni-xh",
@@ -50,24 +50,6 @@
       "total": 4
     },
     {
-      "name": "jbangdev/jbang",
-      "url": "https://github.com/jbangdev/jbang",
-      "commits": 2,
-      "pullRequests": 1,
-      "issues": 0,
-      "reviews": 0,
-      "total": 3
-    },
-    {
-      "name": "repowise-dev/repowise",
-      "url": "https://github.com/repowise-dev/repowise",
-      "commits": 2,
-      "pullRequests": 1,
-      "issues": 0,
-      "reviews": 0,
-      "total": 3
-    },
-    {
       "name": "apache/iggy",
       "url": "https://github.com/apache/iggy",
       "commits": 1,
@@ -79,6 +61,24 @@
     {
       "name": "CurvineIO/curvine",
       "url": "https://github.com/CurvineIO/curvine",
+      "commits": 1,
+      "pullRequests": 1,
+      "issues": 0,
+      "reviews": 0,
+      "total": 2
+    },
+    {
+      "name": "jbangdev/jbang",
+      "url": "https://github.com/jbangdev/jbang",
+      "commits": 2,
+      "pullRequests": 0,
+      "issues": 0,
+      "reviews": 0,
+      "total": 2
+    },
+    {
+      "name": "repowise-dev/repowise",
+      "url": "https://github.com/repowise-dev/repowise",
       "commits": 1,
       "pullRequests": 1,
       "issues": 0,
