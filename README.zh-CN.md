@@ -23,12 +23,12 @@
 <!-- CONTRIBUTIONS:START -->
 ## 近 30 天贡献
 
-2026-11-16 至 2026-12-15 · 北京时间 · 公开仓库
+2026-11-17 至 2026-12-16 · 北京时间 · 公开仓库
 
 | 仓库 | Commit | PR | Issue | Review |
 | --- | ---: | ---: | ---: | ---: |
-| [gelatoni-xh/tasuki-keifu](https://github.com/gelatoni-xh/tasuki-keifu) | 83 | 61 | 28 | 0 |
-| [gelatoni-xh/tasuki-keifu-agent](https://github.com/gelatoni-xh/tasuki-keifu-agent) | 72 | 48 | 32 | 0 |
+| [gelatoni-xh/tasuki-keifu](https://github.com/gelatoni-xh/tasuki-keifu) | 86 | 63 | 29 | 0 |
+| [gelatoni-xh/tasuki-keifu-agent](https://github.com/gelatoni-xh/tasuki-keifu-agent) | 74 | 49 | 32 | 0 |
 | [gelatoni-xh/personal-site](https://github.com/gelatoni-xh/personal-site) | 15 | 8 | 1 | 0 |
 | [gelatoni-xh/gelatoni-xh](https://github.com/gelatoni-xh/gelatoni-xh) | 9 | 3 | 2 | 0 |
 | [apache/opennlp](https://github.com/apache/opennlp) | 2 | 2 | 0 | 0 |
@@ -38,8 +38,8 @@
 
 | 仓库 | Commit | PR | Issue | Review |
 | --- | ---: | ---: | ---: | ---: |
-| [gelatoni-xh/tasuki-keifu](https://github.com/gelatoni-xh/tasuki-keifu) | 83 | 61 | 28 | 0 |
-| [gelatoni-xh/tasuki-keifu-agent](https://github.com/gelatoni-xh/tasuki-keifu-agent) | 72 | 48 | 32 | 0 |
+| [gelatoni-xh/tasuki-keifu](https://github.com/gelatoni-xh/tasuki-keifu) | 86 | 63 | 29 | 0 |
+| [gelatoni-xh/tasuki-keifu-agent](https://github.com/gelatoni-xh/tasuki-keifu-agent) | 74 | 49 | 32 | 0 |
 | [gelatoni-xh/personal-site](https://github.com/gelatoni-xh/personal-site) | 15 | 8 | 1 | 0 |
 | [gelatoni-xh/gelatoni-xh](https://github.com/gelatoni-xh/gelatoni-xh) | 9 | 3 | 2 | 0 |
 | [apache/opennlp](https://github.com/apache/opennlp) | 2 | 2 | 0 | 0 |
@@ -63,38 +63,38 @@
 <!-- TRAFFIC:START -->
 ## 服务使用记录
 
-前一天：**2026-12-15**（北京时间 00:00–24:00）；近 30 天：2026-11-16 至 2026-12-15。
+前一天：**2026-12-16**（北京时间 00:00–24:00）；近 30 天：2026-11-17 至 2026-12-16。
 
 ### [跑步数据站](https://tasukikeifu.com)
 
 | 指标 | 前天 | 昨日 | 日变化 | 近 30 天 |
 | --- | ---: | ---: | ---: | ---: |
-| 浏览量 | 308 | 144 | -164 (-53.2%) | 2931 |
-| 访问次数 | 49 | 63 | +14 (+28.6%) | 1014 |
+| 浏览量 | 144 | 231 | +87 (+60.4%) | 2983 |
+| 访问次数 | 63 | 87 | +24 (+38.1%) | 992 |
 
 ### [AI产品雷达](https://t.me/ai_product_radar_cn)
 
 | 指标 | 前天 | 昨日 |
 | --- | ---: | ---: |
-| 订阅人数 | — | 2 |
-| 发布状态 | no_run | 已发布 |
-| 发布条数 | 0 | 5 |
+| 订阅人数 | 2 | 2 |
+| 发布状态 | 已发布 | 已发布 |
+| 发布条数 | 5 | 11 |
 
-昨日订阅人数变化：—；快照采集时间：2026-12-15T15:20:04.127Z。
-当前订阅人数：2（2026-12-16；采集于 2026-12-16 10:47:11 UTC）。
-昨日消息：[查看发布](https://t.me/ai_product_radar_cn/52)。
+昨日订阅人数变化：+0；快照采集时间：2026-12-16T15:20:03.478Z。
+当前订阅人数：2（2026-12-17；采集于 2026-12-17 04:15:17 UTC）。
+昨日消息：[查看发布](https://t.me/ai_product_radar_cn/55)。
 
 ### [Steam折扣情报局](https://t.me/steam_deals_radar_cn)
 
 | 指标 | 前天 | 昨日 |
 | --- | ---: | ---: |
 | 订阅人数 | 3 | 3 |
-| 发布状态 | no_run | 已发布 |
-| 发布条数 | 0 | 1 |
+| 发布状态 | 已发布 | 已发布 |
+| 发布条数 | 1 | 1 |
 
-昨日订阅人数变化：+0；快照采集时间：2026-12-15T15:20:04.080Z。
-当前订阅人数：3（2026-12-16；采集于 2026-12-16 10:47:11 UTC）。
-昨日消息：[查看发布](https://t.me/steam_deals_radar_cn/28)。
+昨日订阅人数变化：+0；快照采集时间：2026-12-16T15:20:03.353Z。
+当前订阅人数：3（2026-12-17；采集于 2026-12-17 04:15:17 UTC）。
+昨日消息：[查看发布](https://t.me/steam_deals_radar_cn/29)。
 
 网站来源为 Cloudflare Web Analytics；频道记录订阅人数快照与发布回执。频道帖子浏览量无法通过 Bot API 获取。不同产品与口径不合计。每天北京时间 08:00 调度（可能延迟）。[统计口径与历史](./analytics/README.md)。
 <!-- TRAFFIC:END -->

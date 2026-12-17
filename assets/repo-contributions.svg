@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="670" viewBox="0 0 900 670" role="img" aria-labelledby="title desc">
 <title id="title">GitHub contributions by repository</title>
-<desc id="desc">Public repositories, 2026-11-16 to 2026-12-15 Asia/Shanghai. Counts combine commits, pull requests, issues, and reviews.</desc>
+<desc id="desc">Public repositories, 2026-11-17 to 2026-12-16 Asia/Shanghai. Counts combine commits, pull requests, issues, and reviews.</desc>
 <rect width="900" height="100%" fill="#ffffff"/>
 <text x="24" y="35" fill="#1f2937" font-family="Arial,sans-serif" font-size="21" font-weight="700">Last 30 days by repository</text>
-<text x="24" y="56" fill="#57606a" font-family="Arial,sans-serif" font-size="13">2026-11-16 – 2026-12-15 Asia/Shanghai · public activity</text>
+<text x="24" y="56" fill="#57606a" font-family="Arial,sans-serif" font-size="13">2026-11-17 – 2026-12-16 Asia/Shanghai · public activity</text>
 <rect x="24" y="74" width="10" height="10" rx="2" fill="#3178c6"/>
 <text x="40" y="84" fill="#374151" font-family="Arial,sans-serif" font-size="12">Commits</text>
 <rect x="109" y="74" width="10" height="10" rx="2" fill="#32a88a"/>
@@ -13,55 +13,55 @@
 <rect x="314" y="74" width="10" height="10" rx="2" fill="#d576a4"/>
 <text x="330" y="84" fill="#374151" font-family="Arial,sans-serif" font-size="12">Reviews</text>
 <text x="24" y="119" fill="#1f2937" font-family="Arial,sans-serif" font-size="14" font-weight="600">gelatoni-xh/tasuki-keifu</text>
-<text x="875" y="119" text-anchor="end" fill="#1f2937" font-family="Arial,sans-serif" font-size="15" font-weight="700">172</text>
+<text x="875" y="119" text-anchor="end" fill="#1f2937" font-family="Arial,sans-serif" font-size="15" font-weight="700">178</text>
 <rect x="24" y="128" width="850" height="14" rx="3" fill="#f0f2f4"/>
-<rect x="24.00" y="128" width="410.17" height="14" fill="#3178c6"/>
-<rect x="434.17" y="128" width="301.45" height="14" fill="#32a88a"/>
-<rect x="735.63" y="128" width="138.37" height="14" fill="#e8a23a"/>
+<rect x="24.00" y="128" width="410.67" height="14" fill="#3178c6"/>
+<rect x="434.67" y="128" width="300.84" height="14" fill="#32a88a"/>
+<rect x="735.52" y="128" width="138.48" height="14" fill="#e8a23a"/>
 <text x="24" y="173" fill="#1f2937" font-family="Arial,sans-serif" font-size="14" font-weight="600">gelatoni-xh/tasuki-keifu-agent</text>
-<text x="875" y="173" text-anchor="end" fill="#1f2937" font-family="Arial,sans-serif" font-size="15" font-weight="700">152</text>
+<text x="875" y="173" text-anchor="end" fill="#1f2937" font-family="Arial,sans-serif" font-size="15" font-weight="700">155</text>
 <rect x="24" y="182" width="850" height="14" rx="3" fill="#f0f2f4"/>
-<rect x="24.00" y="182" width="355.81" height="14" fill="#3178c6"/>
-<rect x="379.81" y="182" width="237.21" height="14" fill="#32a88a"/>
-<rect x="617.02" y="182" width="158.14" height="14" fill="#e8a23a"/>
+<rect x="24.00" y="182" width="353.37" height="14" fill="#3178c6"/>
+<rect x="377.37" y="182" width="233.99" height="14" fill="#32a88a"/>
+<rect x="611.36" y="182" width="152.81" height="14" fill="#e8a23a"/>
 <text x="24" y="227" fill="#1f2937" font-family="Arial,sans-serif" font-size="14" font-weight="600">gelatoni-xh/personal-site</text>
 <text x="875" y="227" text-anchor="end" fill="#1f2937" font-family="Arial,sans-serif" font-size="15" font-weight="700">24</text>
 <rect x="24" y="236" width="850" height="14" rx="3" fill="#f0f2f4"/>
-<rect x="24.00" y="236" width="74.13" height="14" fill="#3178c6"/>
-<rect x="98.13" y="236" width="39.53" height="14" fill="#32a88a"/>
-<rect x="137.66" y="236" width="4.94" height="14" fill="#e8a23a"/>
+<rect x="24.00" y="236" width="71.63" height="14" fill="#3178c6"/>
+<rect x="95.63" y="236" width="38.20" height="14" fill="#32a88a"/>
+<rect x="133.83" y="236" width="4.78" height="14" fill="#e8a23a"/>
 <text x="24" y="281" fill="#1f2937" font-family="Arial,sans-serif" font-size="14" font-weight="600">gelatoni-xh/gelatoni-xh</text>
 <text x="875" y="281" text-anchor="end" fill="#1f2937" font-family="Arial,sans-serif" font-size="15" font-weight="700">14</text>
 <rect x="24" y="290" width="850" height="14" rx="3" fill="#f0f2f4"/>
-<rect x="24.00" y="290" width="44.48" height="14" fill="#3178c6"/>
-<rect x="68.48" y="290" width="14.83" height="14" fill="#32a88a"/>
-<rect x="83.30" y="290" width="9.88" height="14" fill="#e8a23a"/>
+<rect x="24.00" y="290" width="42.98" height="14" fill="#3178c6"/>
+<rect x="66.98" y="290" width="14.33" height="14" fill="#32a88a"/>
+<rect x="81.30" y="290" width="9.55" height="14" fill="#e8a23a"/>
 <text x="24" y="335" fill="#1f2937" font-family="Arial,sans-serif" font-size="14" font-weight="600">apache/opennlp</text>
 <text x="875" y="335" text-anchor="end" fill="#1f2937" font-family="Arial,sans-serif" font-size="15" font-weight="700">4</text>
 <rect x="24" y="344" width="850" height="14" rx="3" fill="#f0f2f4"/>
-<rect x="24.00" y="344" width="9.88" height="14" fill="#3178c6"/>
-<rect x="33.88" y="344" width="9.88" height="14" fill="#32a88a"/>
+<rect x="24.00" y="344" width="9.55" height="14" fill="#3178c6"/>
+<rect x="33.55" y="344" width="9.55" height="14" fill="#32a88a"/>
 <text x="24" y="389" fill="#1f2937" font-family="Arial,sans-serif" font-size="14" font-weight="600">apache/iggy</text>
 <text x="875" y="389" text-anchor="end" fill="#1f2937" font-family="Arial,sans-serif" font-size="15" font-weight="700">2</text>
 <rect x="24" y="398" width="850" height="14" rx="3" fill="#f0f2f4"/>
-<rect x="24.00" y="398" width="4.94" height="14" fill="#3178c6"/>
-<rect x="28.94" y="398" width="4.94" height="14" fill="#32a88a"/>
+<rect x="24.00" y="398" width="4.78" height="14" fill="#3178c6"/>
+<rect x="28.78" y="398" width="4.78" height="14" fill="#32a88a"/>
 <text x="24" y="443" fill="#1f2937" font-family="Arial,sans-serif" font-size="14" font-weight="600">CurvineIO/curvine</text>
 <text x="875" y="443" text-anchor="end" fill="#1f2937" font-family="Arial,sans-serif" font-size="15" font-weight="700">2</text>
 <rect x="24" y="452" width="850" height="14" rx="3" fill="#f0f2f4"/>
-<rect x="24.00" y="452" width="4.94" height="14" fill="#3178c6"/>
-<rect x="28.94" y="452" width="4.94" height="14" fill="#32a88a"/>
+<rect x="24.00" y="452" width="4.78" height="14" fill="#3178c6"/>
+<rect x="28.78" y="452" width="4.78" height="14" fill="#32a88a"/>
 <text x="24" y="497" fill="#1f2937" font-family="Arial,sans-serif" font-size="14" font-weight="600">jbangdev/jbang</text>
 <text x="875" y="497" text-anchor="end" fill="#1f2937" font-family="Arial,sans-serif" font-size="15" font-weight="700">2</text>
 <rect x="24" y="506" width="850" height="14" rx="3" fill="#f0f2f4"/>
-<rect x="24.00" y="506" width="9.88" height="14" fill="#3178c6"/>
+<rect x="24.00" y="506" width="9.55" height="14" fill="#3178c6"/>
 <text x="24" y="551" fill="#1f2937" font-family="Arial,sans-serif" font-size="14" font-weight="600">repowise-dev/repowise</text>
 <text x="875" y="551" text-anchor="end" fill="#1f2937" font-family="Arial,sans-serif" font-size="15" font-weight="700">2</text>
 <rect x="24" y="560" width="850" height="14" rx="3" fill="#f0f2f4"/>
-<rect x="24.00" y="560" width="4.94" height="14" fill="#3178c6"/>
-<rect x="28.94" y="560" width="4.94" height="14" fill="#32a88a"/>
+<rect x="24.00" y="560" width="4.78" height="14" fill="#3178c6"/>
+<rect x="28.78" y="560" width="4.78" height="14" fill="#32a88a"/>
 <text x="24" y="605" fill="#1f2937" font-family="Arial,sans-serif" font-size="14" font-weight="600">gelatoni-xh/iggy</text>
 <text x="875" y="605" text-anchor="end" fill="#1f2937" font-family="Arial,sans-serif" font-size="15" font-weight="700">1</text>
 <rect x="24" y="614" width="850" height="14" rx="3" fill="#f0f2f4"/>
-<rect x="24.00" y="614" width="4.94" height="14" fill="#32a88a"/>
+<rect x="24.00" y="614" width="4.78" height="14" fill="#32a88a"/>
 </svg>

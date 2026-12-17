@@ -23,12 +23,12 @@ Recent posts and longer notes are on [gelatoni.uk](https://gelatoni.uk/en/articl
 <!-- CONTRIBUTIONS:START -->
 ## Contributions, last 30 days
 
-2026-11-16 through 2026-12-15 · Asia/Shanghai · public repositories
+2026-11-17 through 2026-12-16 · Asia/Shanghai · public repositories
 
 | Repository | Commit | PR | Issue | Review |
 | --- | ---: | ---: | ---: | ---: |
-| [gelatoni-xh/tasuki-keifu](https://github.com/gelatoni-xh/tasuki-keifu) | 83 | 61 | 28 | 0 |
-| [gelatoni-xh/tasuki-keifu-agent](https://github.com/gelatoni-xh/tasuki-keifu-agent) | 72 | 48 | 32 | 0 |
+| [gelatoni-xh/tasuki-keifu](https://github.com/gelatoni-xh/tasuki-keifu) | 86 | 63 | 29 | 0 |
+| [gelatoni-xh/tasuki-keifu-agent](https://github.com/gelatoni-xh/tasuki-keifu-agent) | 74 | 49 | 32 | 0 |
 | [gelatoni-xh/personal-site](https://github.com/gelatoni-xh/personal-site) | 15 | 8 | 1 | 0 |
 | [gelatoni-xh/gelatoni-xh](https://github.com/gelatoni-xh/gelatoni-xh) | 9 | 3 | 2 | 0 |
 | [apache/opennlp](https://github.com/apache/opennlp) | 2 | 2 | 0 | 0 |
@@ -38,8 +38,8 @@ Recent posts and longer notes are on [gelatoni.uk](https://gelatoni.uk/en/articl
 
 | Repository | Commit | PR | Issue | Review |
 | --- | ---: | ---: | ---: | ---: |
-| [gelatoni-xh/tasuki-keifu](https://github.com/gelatoni-xh/tasuki-keifu) | 83 | 61 | 28 | 0 |
-| [gelatoni-xh/tasuki-keifu-agent](https://github.com/gelatoni-xh/tasuki-keifu-agent) | 72 | 48 | 32 | 0 |
+| [gelatoni-xh/tasuki-keifu](https://github.com/gelatoni-xh/tasuki-keifu) | 86 | 63 | 29 | 0 |
+| [gelatoni-xh/tasuki-keifu-agent](https://github.com/gelatoni-xh/tasuki-keifu-agent) | 74 | 49 | 32 | 0 |
 | [gelatoni-xh/personal-site](https://github.com/gelatoni-xh/personal-site) | 15 | 8 | 1 | 0 |
 | [gelatoni-xh/gelatoni-xh](https://github.com/gelatoni-xh/gelatoni-xh) | 9 | 3 | 2 | 0 |
 | [apache/opennlp](https://github.com/apache/opennlp) | 2 | 2 | 0 | 0 |
@@ -63,38 +63,38 @@ Recent posts and longer notes are on [gelatoni.uk](https://gelatoni.uk/en/articl
 <!-- TRAFFIC:START -->
 ## Service usage
 
-Previous day: **2026-12-15**, 00:00–24:00 Asia/Shanghai. Last 30 days: 2026-11-16 through 2026-12-15.
+Previous day: **2026-12-16**, 00:00–24:00 Asia/Shanghai. Last 30 days: 2026-11-17 through 2026-12-16.
 
 ### [Tasuki Keifu](https://tasukikeifu.com)
 
 | Metric | Prior day | Yesterday | Daily change | Last 30 days |
 | --- | ---: | ---: | ---: | ---: |
-| Views | 308 | 144 | -164 (-53.2%) | 2931 |
-| Visits | 49 | 63 | +14 (+28.6%) | 1014 |
+| Views | 144 | 231 | +87 (+60.4%) | 2983 |
+| Visits | 63 | 87 | +24 (+38.1%) | 992 |
 
 ### [AI Product Radar](https://t.me/ai_product_radar_cn)
 
 | Metric | Prior day | Yesterday |
 | --- | ---: | ---: |
-| Subscribers | — | 2 |
-| Status | no_run | Published |
-| Items published | 0 | 5 |
+| Subscribers | 2 | 2 |
+| Status | Published | Published |
+| Items published | 5 | 11 |
 
-Subscriber change yesterday: —; snapshot collected: 2026-12-15T15:20:04.127Z.
-Current subscribers: 2 (2026-12-16; collected 2026-12-16 10:47:11 UTC).
-Yesterday's post: [view message](https://t.me/ai_product_radar_cn/52).
+Subscriber change yesterday: +0; snapshot collected: 2026-12-16T15:20:03.478Z.
+Current subscribers: 2 (2026-12-17; collected 2026-12-17 04:15:17 UTC).
+Yesterday's post: [view message](https://t.me/ai_product_radar_cn/55).
 
 ### [Steam Deals Radar](https://t.me/steam_deals_radar_cn)
 
 | Metric | Prior day | Yesterday |
 | --- | ---: | ---: |
 | Subscribers | 3 | 3 |
-| Status | no_run | Published |
-| Items published | 0 | 1 |
+| Status | Published | Published |
+| Items published | 1 | 1 |
 
-Subscriber change yesterday: +0; snapshot collected: 2026-12-15T15:20:04.080Z.
-Current subscribers: 3 (2026-12-16; collected 2026-12-16 10:47:11 UTC).
-Yesterday's post: [view message](https://t.me/steam_deals_radar_cn/28).
+Subscriber change yesterday: +0; snapshot collected: 2026-12-16T15:20:03.353Z.
+Current subscribers: 3 (2026-12-17; collected 2026-12-17 04:15:17 UTC).
+Yesterday's post: [view message](https://t.me/steam_deals_radar_cn/29).
 
 Websites use Cloudflare Web Analytics; channel metrics include subscriber snapshots and publication receipts. Channel post views are not available through the Bot API. Products and metric types are not added together. Scheduled at 08:00 Asia/Shanghai (may be delayed). [Definitions and history](./analytics/README.md).
 <!-- TRAFFIC:END -->
