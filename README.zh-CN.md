@@ -23,31 +23,30 @@
 <!-- CONTRIBUTIONS:START -->
 ## 近 30 天贡献
 
-2026-11-18 至 2026-12-17 · 北京时间 · 公开仓库
+2026-11-19 至 2026-12-18 · 北京时间 · 公开仓库
 
 | 仓库 | Commit | PR | Issue | Review |
 | --- | ---: | ---: | ---: | ---: |
-| [gelatoni-xh/tasuki-keifu-agent](https://github.com/gelatoni-xh/tasuki-keifu-agent) | 78 | 52 | 34 | 0 |
-| [gelatoni-xh/tasuki-keifu](https://github.com/gelatoni-xh/tasuki-keifu) | 76 | 57 | 29 | 0 |
+| [gelatoni-xh/tasuki-keifu](https://github.com/gelatoni-xh/tasuki-keifu) | 68 | 54 | 31 | 0 |
+| [gelatoni-xh/tasuki-keifu-agent](https://github.com/gelatoni-xh/tasuki-keifu-agent) | 60 | 44 | 34 | 0 |
 | [gelatoni-xh/personal-site](https://github.com/gelatoni-xh/personal-site) | 15 | 8 | 1 | 0 |
 | [gelatoni-xh/gelatoni-xh](https://github.com/gelatoni-xh/gelatoni-xh) | 9 | 3 | 2 | 0 |
-| [apache/opennlp](https://github.com/apache/opennlp) | 2 | 2 | 0 | 0 |
+| [apache/opennlp](https://github.com/apache/opennlp) | 2 | 1 | 0 | 0 |
 
 <details>
 <summary>展开全部</summary>
 
 | 仓库 | Commit | PR | Issue | Review |
 | --- | ---: | ---: | ---: | ---: |
-| [gelatoni-xh/tasuki-keifu-agent](https://github.com/gelatoni-xh/tasuki-keifu-agent) | 78 | 52 | 34 | 0 |
-| [gelatoni-xh/tasuki-keifu](https://github.com/gelatoni-xh/tasuki-keifu) | 76 | 57 | 29 | 0 |
+| [gelatoni-xh/tasuki-keifu](https://github.com/gelatoni-xh/tasuki-keifu) | 68 | 54 | 31 | 0 |
+| [gelatoni-xh/tasuki-keifu-agent](https://github.com/gelatoni-xh/tasuki-keifu-agent) | 60 | 44 | 34 | 0 |
 | [gelatoni-xh/personal-site](https://github.com/gelatoni-xh/personal-site) | 15 | 8 | 1 | 0 |
 | [gelatoni-xh/gelatoni-xh](https://github.com/gelatoni-xh/gelatoni-xh) | 9 | 3 | 2 | 0 |
-| [apache/opennlp](https://github.com/apache/opennlp) | 2 | 2 | 0 | 0 |
-| [apache/iggy](https://github.com/apache/iggy) | 1 | 1 | 0 | 0 |
+| [apache/opennlp](https://github.com/apache/opennlp) | 2 | 1 | 0 | 0 |
 | [CurvineIO/curvine](https://github.com/CurvineIO/curvine) | 1 | 1 | 0 | 0 |
 | [jbangdev/jbang](https://github.com/jbangdev/jbang) | 2 | 0 | 0 | 0 |
 | [repowise-dev/repowise](https://github.com/repowise-dev/repowise) | 1 | 1 | 0 | 0 |
-| [gelatoni-xh/iggy](https://github.com/gelatoni-xh/iggy) | 0 | 1 | 0 | 0 |
+| [apache/iggy](https://github.com/apache/iggy) | 1 | 0 | 0 | 0 |
 
 </details>
 
@@ -63,14 +62,14 @@
 <!-- TRAFFIC:START -->
 ## 服务使用记录
 
-前一天：**2026-12-17**（北京时间 00:00–24:00）；近 30 天：2026-11-18 至 2026-12-17。
+前一天：**2026-12-18**（北京时间 00:00–24:00）；近 30 天：2026-11-19 至 2026-12-18。
 
 ### [跑步数据站](https://tasukikeifu.com)
 
 | 指标 | 前天 | 昨日 | 日变化 | 近 30 天 |
 | --- | ---: | ---: | ---: | ---: |
-| 浏览量 | 231 | 331 | +100 (+43.3%) | 3233 |
-| 访问次数 | 87 | 62 | -25 (-28.7%) | 1011 |
+| 浏览量 | 331 | 207 | -124 (-37.5%) | 3300 |
+| 访问次数 | 62 | 50 | -12 (-19.4%) | 1029 |
 
 ### [AI产品雷达](https://t.me/ai_product_radar_cn)
 
@@ -78,11 +77,11 @@
 | --- | ---: | ---: |
 | 订阅人数 | 2 | 2 |
 | 发布状态 | 已发布 | 已发布 |
-| 发布条数 | 11 | 7 |
+| 发布条数 | 7 | 12 |
 
-昨日订阅人数变化：+0；快照采集时间：2026-12-17T15:20:05.647Z。
-当前订阅人数：2（2026-12-18；采集于 2026-12-18 03:35:58 UTC）。
-昨日消息：[查看发布](https://t.me/ai_product_radar_cn/57)。
+昨日订阅人数变化：+0；快照采集时间：2026-12-18T15:20:05.695Z。
+当前订阅人数：2（2026-12-19；采集于 2026-12-19 03:30:22 UTC）。
+昨日消息：[查看发布](https://t.me/ai_product_radar_cn/60)。
 
 ### [Steam折扣情报局](https://t.me/steam_deals_radar_cn)
 
@@ -90,11 +89,11 @@
 | --- | ---: | ---: |
 | 订阅人数 | 3 | 3 |
 | 发布状态 | 已发布 | 已发布 |
-| 发布条数 | 1 | 1 |
+| 发布条数 | 1 | 4 |
 
-昨日订阅人数变化：+0；快照采集时间：2026-12-17T15:20:06.629Z。
-当前订阅人数：3（2026-12-18；采集于 2026-12-18 03:35:58 UTC）。
-昨日消息：[查看发布](https://t.me/steam_deals_radar_cn/30)。
+昨日订阅人数变化：+0；快照采集时间：2026-12-18T15:20:05.544Z。
+当前订阅人数：3（2026-12-19；采集于 2026-12-19 03:30:22 UTC）。
+昨日消息：[查看发布](https://t.me/steam_deals_radar_cn/31)。
 
 网站来源为 Cloudflare Web Analytics；频道记录订阅人数快照与发布回执。频道帖子浏览量无法通过 Bot API 获取。不同产品与口径不合计。每天北京时间 08:00 调度（可能延迟）。[统计口径与历史](./analytics/README.md)。
 <!-- TRAFFIC:END -->
