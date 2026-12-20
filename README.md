@@ -23,26 +23,26 @@ Recent posts and longer notes are on [gelatoni.uk](https://gelatoni.uk/en/articl
 <!-- CONTRIBUTIONS:START -->
 ## Contributions, last 30 days
 
-2026-11-19 through 2026-12-18 · Asia/Shanghai · public repositories
+2026-11-20 through 2026-12-19 · Asia/Shanghai · public repositories
 
 | Repository | Commit | PR | Issue | Review |
 | --- | ---: | ---: | ---: | ---: |
-| [gelatoni-xh/tasuki-keifu](https://github.com/gelatoni-xh/tasuki-keifu) | 68 | 54 | 31 | 0 |
-| [gelatoni-xh/tasuki-keifu-agent](https://github.com/gelatoni-xh/tasuki-keifu-agent) | 60 | 44 | 34 | 0 |
-| [gelatoni-xh/personal-site](https://github.com/gelatoni-xh/personal-site) | 15 | 8 | 1 | 0 |
-| [gelatoni-xh/gelatoni-xh](https://github.com/gelatoni-xh/gelatoni-xh) | 9 | 3 | 2 | 0 |
-| [apache/opennlp](https://github.com/apache/opennlp) | 2 | 1 | 0 | 0 |
+| [gelatoni-xh/tasuki-keifu](https://github.com/gelatoni-xh/tasuki-keifu) | 68 | 55 | 33 | 0 |
+| [gelatoni-xh/tasuki-keifu-agent](https://github.com/gelatoni-xh/tasuki-keifu-agent) | 55 | 42 | 33 | 0 |
+| [gelatoni-xh/personal-site](https://github.com/gelatoni-xh/personal-site) | 10 | 4 | 1 | 0 |
+| [gelatoni-xh/gelatoni-xh](https://github.com/gelatoni-xh/gelatoni-xh) | 7 | 2 | 1 | 0 |
+| [apache/opennlp](https://github.com/apache/opennlp) | 1 | 1 | 0 | 0 |
 
 <details>
 <summary>Show all</summary>
 
 | Repository | Commit | PR | Issue | Review |
 | --- | ---: | ---: | ---: | ---: |
-| [gelatoni-xh/tasuki-keifu](https://github.com/gelatoni-xh/tasuki-keifu) | 68 | 54 | 31 | 0 |
-| [gelatoni-xh/tasuki-keifu-agent](https://github.com/gelatoni-xh/tasuki-keifu-agent) | 60 | 44 | 34 | 0 |
-| [gelatoni-xh/personal-site](https://github.com/gelatoni-xh/personal-site) | 15 | 8 | 1 | 0 |
-| [gelatoni-xh/gelatoni-xh](https://github.com/gelatoni-xh/gelatoni-xh) | 9 | 3 | 2 | 0 |
-| [apache/opennlp](https://github.com/apache/opennlp) | 2 | 1 | 0 | 0 |
+| [gelatoni-xh/tasuki-keifu](https://github.com/gelatoni-xh/tasuki-keifu) | 68 | 55 | 33 | 0 |
+| [gelatoni-xh/tasuki-keifu-agent](https://github.com/gelatoni-xh/tasuki-keifu-agent) | 55 | 42 | 33 | 0 |
+| [gelatoni-xh/personal-site](https://github.com/gelatoni-xh/personal-site) | 10 | 4 | 1 | 0 |
+| [gelatoni-xh/gelatoni-xh](https://github.com/gelatoni-xh/gelatoni-xh) | 7 | 2 | 1 | 0 |
+| [apache/opennlp](https://github.com/apache/opennlp) | 1 | 1 | 0 | 0 |
 | [CurvineIO/curvine](https://github.com/CurvineIO/curvine) | 1 | 1 | 0 | 0 |
 | [jbangdev/jbang](https://github.com/jbangdev/jbang) | 2 | 0 | 0 | 0 |
 | [repowise-dev/repowise](https://github.com/repowise-dev/repowise) | 1 | 1 | 0 | 0 |
@@ -62,14 +62,14 @@ Recent posts and longer notes are on [gelatoni.uk](https://gelatoni.uk/en/articl
 <!-- TRAFFIC:START -->
 ## Service usage
 
-Previous day: **2026-12-18**, 00:00–24:00 Asia/Shanghai. Last 30 days: 2026-11-19 through 2026-12-18.
+Previous day: **2026-12-19**, 00:00–24:00 Asia/Shanghai. Last 30 days: 2026-11-20 through 2026-12-19.
 
 ### [Tasuki Keifu](https://tasukikeifu.com)
 
 | Metric | Prior day | Yesterday | Daily change | Last 30 days |
 | --- | ---: | ---: | ---: | ---: |
-| Views | 331 | 207 | -124 (-37.5%) | 3300 |
-| Visits | 62 | 50 | -12 (-19.4%) | 1029 |
+| Views | 207 | 293 | +86 (+41.5%) | 3383 |
+| Visits | 50 | 42 | -8 (-16%) | 980 |
 
 ### [AI Product Radar](https://t.me/ai_product_radar_cn)
 
@@ -77,11 +77,11 @@ Previous day: **2026-12-18**, 00:00–24:00 Asia/Shanghai. Last 30 days: 2026-11
 | --- | ---: | ---: |
 | Subscribers | 2 | 2 |
 | Status | Published | Published |
-| Items published | 7 | 12 |
+| Items published | 12 | 6 |
 
-Subscriber change yesterday: +0; snapshot collected: 2026-12-18T15:20:05.695Z.
-Current subscribers: 2 (2026-12-19; collected 2026-12-19 03:30:22 UTC).
-Yesterday's post: [view message](https://t.me/ai_product_radar_cn/60).
+Subscriber change yesterday: +0; snapshot collected: 2026-12-19T15:20:03.604Z.
+Current subscribers: 2 (2026-12-20; collected 2026-12-20 03:12:32 UTC).
+Yesterday's post: [view message](https://t.me/ai_product_radar_cn/61).
 
 ### [Steam Deals Radar](https://t.me/steam_deals_radar_cn)
 
@@ -89,11 +89,11 @@ Yesterday's post: [view message](https://t.me/ai_product_radar_cn/60).
 | --- | ---: | ---: |
 | Subscribers | 3 | 3 |
 | Status | Published | Published |
-| Items published | 1 | 4 |
+| Items published | 4 | 1 |
 
-Subscriber change yesterday: +0; snapshot collected: 2026-12-18T15:20:05.544Z.
-Current subscribers: 3 (2026-12-19; collected 2026-12-19 03:30:22 UTC).
-Yesterday's post: [view message](https://t.me/steam_deals_radar_cn/31).
+Subscriber change yesterday: +0; snapshot collected: 2026-12-19T15:20:05.281Z.
+Current subscribers: 3 (2026-12-20; collected 2026-12-20 03:12:32 UTC).
+Yesterday's post: [view message](https://t.me/steam_deals_radar_cn/32).
 
 Websites use Cloudflare Web Analytics; channel metrics include subscriber snapshots and publication receipts. Channel post views are not available through the Bot API. Products and metric types are not added together. Scheduled at 08:00 Asia/Shanghai (may be delayed). [Definitions and history](./analytics/README.md).
 <!-- TRAFFIC:END -->

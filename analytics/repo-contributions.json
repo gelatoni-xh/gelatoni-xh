@@ -1,53 +1,53 @@
 {
-  "generatedAt": "2026-12-19T03:30:23.906Z",
+  "generatedAt": "2026-12-20T03:12:33.610Z",
   "timezone": "Asia/Shanghai",
-  "startDate": "2026-11-19",
-  "endDate": "2026-12-18",
+  "startDate": "2026-11-20",
+  "endDate": "2026-12-19",
   "repositories": [
     {
       "name": "gelatoni-xh/tasuki-keifu",
       "url": "https://github.com/gelatoni-xh/tasuki-keifu",
       "commits": 68,
-      "pullRequests": 54,
-      "issues": 31,
+      "pullRequests": 55,
+      "issues": 33,
       "reviews": 0,
-      "total": 153
+      "total": 156
     },
     {
       "name": "gelatoni-xh/tasuki-keifu-agent",
       "url": "https://github.com/gelatoni-xh/tasuki-keifu-agent",
-      "commits": 60,
-      "pullRequests": 44,
-      "issues": 34,
+      "commits": 55,
+      "pullRequests": 42,
+      "issues": 33,
       "reviews": 0,
-      "total": 138
+      "total": 130
     },
     {
       "name": "gelatoni-xh/personal-site",
       "url": "https://github.com/gelatoni-xh/personal-site",
-      "commits": 15,
-      "pullRequests": 8,
+      "commits": 10,
+      "pullRequests": 4,
       "issues": 1,
       "reviews": 0,
-      "total": 24
+      "total": 15
     },
     {
       "name": "gelatoni-xh/gelatoni-xh",
       "url": "https://github.com/gelatoni-xh/gelatoni-xh",
-      "commits": 9,
-      "pullRequests": 3,
-      "issues": 2,
+      "commits": 7,
+      "pullRequests": 2,
+      "issues": 1,
       "reviews": 0,
-      "total": 14
+      "total": 10
     },
     {
       "name": "apache/opennlp",
       "url": "https://github.com/apache/opennlp",
-      "commits": 2,
+      "commits": 1,
       "pullRequests": 1,
       "issues": 0,
       "reviews": 0,
-      "total": 3
+      "total": 2
     },
     {
       "name": "CurvineIO/curvine",

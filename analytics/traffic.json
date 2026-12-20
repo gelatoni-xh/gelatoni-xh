@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T03:29:58.260Z",
+  "generatedAt": "2026-12-20T03:12:18.209Z",
   "source": "Cloudflare Web Analytics / rumPageloadEventsAdaptiveGroups",
   "timezone": "Asia/Shanghai",
   "metrics": {
@@ -10,39 +10,39 @@
     "running": {
       "domain": "tasukikeifu.com",
       "previousDay": {
+        "startDate": "2026-12-19",
+        "endDateExclusive": "2026-12-20",
+        "pageViews": 293,
+        "visits": 42,
+        "sampled": true
+      },
+      "dayBeforePrevious": {
         "startDate": "2026-12-18",
         "endDateExclusive": "2026-12-19",
         "pageViews": 207,
         "visits": 50,
         "sampled": false
       },
-      "dayBeforePrevious": {
-        "startDate": "2026-12-17",
-        "endDateExclusive": "2026-12-18",
-        "pageViews": 331,
-        "visits": 62,
-        "sampled": false
-      },
       "comparison": {
         "pageViews": {
-          "difference": -124,
-          "percent": -37.46223564954683
+          "difference": 86,
+          "percent": 41.54589371980676
         },
         "visits": {
-          "difference": -12,
-          "percent": -19.35483870967742
+          "difference": -8,
+          "percent": -16
         }
       },
       "last30Days": {
-        "startDate": "2026-11-19",
-        "endDateExclusive": "2026-12-19",
-        "pageViews": 3300,
-        "visits": 1029,
+        "startDate": "2026-11-20",
+        "endDateExclusive": "2026-12-20",
+        "pageViews": 3383,
+        "visits": 980,
         "sampled": true
       }
     }
   },
-  "reportDate": "2026-12-18",
+  "reportDate": "2026-12-19",
   "products": [
     {
       "key": "running",
@@ -69,14 +69,23 @@
   "channelStats": {
     "aiChannel": {
       "source": "Telegram Bot API getChatMemberCount + channel publication ledger",
-      "generatedAt": "2026-12-19T03:30:19.653384+00:00",
+      "generatedAt": "2026-12-20T03:12:28.79118+00:00",
       "currentSnapshot": {
-        "date": "2026-12-19",
-        "collectedAt": "2026-12-19T03:30:22.741Z",
+        "date": "2026-12-20",
+        "collectedAt": "2026-12-20T03:12:32.479Z",
         "memberCount": 2
       },
-      "trackingSince": "2026-11-19",
+      "trackingSince": "2026-11-20",
       "previousDay": {
+        "date": "2026-12-19",
+        "status": "sent",
+        "publishedItems": 6,
+        "memberCount": 2,
+        "messageId": 61,
+        "url": "https://t.me/ai_product_radar_cn/61",
+        "collectedAt": "2026-12-19T15:20:03.604Z"
+      },
+      "dayBeforePrevious": {
         "date": "2026-12-18",
         "status": "sent",
         "publishedItems": 12,
@@ -85,25 +94,7 @@
         "url": "https://t.me/ai_product_radar_cn/60",
         "collectedAt": "2026-12-18T15:20:05.695Z"
       },
-      "dayBeforePrevious": {
-        "date": "2026-12-17",
-        "status": "sent",
-        "publishedItems": 7,
-        "memberCount": 2,
-        "messageId": 57,
-        "url": "https://t.me/ai_product_radar_cn/57",
-        "collectedAt": "2026-12-17T15:20:05.647Z"
-      },
       "daily": [
-        {
-          "date": "2026-11-19",
-          "status": "sent",
-          "publishedItems": 8,
-          "memberCount": 2,
-          "messageId": 22,
-          "url": "https://t.me/ai_product_radar_cn/22",
-          "collectedAt": "2026-11-19T15:20:02.582Z"
-        },
         {
           "date": "2026-11-20",
           "status": "sent",
@@ -364,19 +355,37 @@
           "messageId": 60,
           "url": "https://t.me/ai_product_radar_cn/60",
           "collectedAt": "2026-12-18T15:20:05.695Z"
+        },
+        {
+          "date": "2026-12-19",
+          "status": "sent",
+          "publishedItems": 6,
+          "memberCount": 2,
+          "messageId": 61,
+          "url": "https://t.me/ai_product_radar_cn/61",
+          "collectedAt": "2026-12-19T15:20:03.604Z"
         }
       ]
     },
     "steamChannel": {
       "source": "Telegram Bot API getChatMemberCount + channel publication ledger",
-      "generatedAt": "2026-12-19T03:30:19.653384+00:00",
+      "generatedAt": "2026-12-20T03:12:28.79118+00:00",
       "currentSnapshot": {
-        "date": "2026-12-19",
-        "collectedAt": "2026-12-19T03:30:22.741Z",
+        "date": "2026-12-20",
+        "collectedAt": "2026-12-20T03:12:32.479Z",
         "memberCount": 3
       },
-      "trackingSince": "2026-11-19",
+      "trackingSince": "2026-11-20",
       "previousDay": {
+        "date": "2026-12-19",
+        "status": "sent",
+        "publishedItems": 1,
+        "memberCount": 3,
+        "messageId": 32,
+        "url": "https://t.me/steam_deals_radar_cn/32",
+        "collectedAt": "2026-12-19T15:20:05.281Z"
+      },
+      "dayBeforePrevious": {
         "date": "2026-12-18",
         "status": "sent",
         "publishedItems": 4,
@@ -385,25 +394,7 @@
         "url": "https://t.me/steam_deals_radar_cn/31",
         "collectedAt": "2026-12-18T15:20:05.544Z"
       },
-      "dayBeforePrevious": {
-        "date": "2026-12-17",
-        "status": "sent",
-        "publishedItems": 1,
-        "memberCount": 3,
-        "messageId": 30,
-        "url": "https://t.me/steam_deals_radar_cn/30",
-        "collectedAt": "2026-12-17T15:20:06.629Z"
-      },
       "daily": [
-        {
-          "date": "2026-11-19",
-          "status": "sent",
-          "publishedItems": 2,
-          "memberCount": null,
-          "messageId": 14,
-          "url": "https://t.me/steam_deals_radar_cn/14",
-          "collectedAt": "2026-11-19T15:20:02.764Z"
-        },
         {
           "date": "2026-11-20",
           "status": "sent",
@@ -664,6 +655,15 @@
           "messageId": 31,
           "url": "https://t.me/steam_deals_radar_cn/31",
           "collectedAt": "2026-12-18T15:20:05.544Z"
+        },
+        {
+          "date": "2026-12-19",
+          "status": "sent",
+          "publishedItems": 1,
+          "memberCount": 3,
+          "messageId": 32,
+          "url": "https://t.me/steam_deals_radar_cn/32",
+          "collectedAt": "2026-12-19T15:20:05.281Z"
         }
       ]
     }
