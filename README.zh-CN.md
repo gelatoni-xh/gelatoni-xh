@@ -23,14 +23,14 @@
 <!-- CONTRIBUTIONS:START -->
 ## 近 30 天贡献
 
-2026-11-20 至 2026-12-19 · 北京时间 · 公开仓库
+2026-11-21 至 2026-12-20 · 北京时间 · 公开仓库
 
 | 仓库 | Commit | PR | Issue | Review |
 | --- | ---: | ---: | ---: | ---: |
-| [gelatoni-xh/tasuki-keifu](https://github.com/gelatoni-xh/tasuki-keifu) | 68 | 55 | 33 | 0 |
-| [gelatoni-xh/tasuki-keifu-agent](https://github.com/gelatoni-xh/tasuki-keifu-agent) | 55 | 42 | 33 | 0 |
-| [gelatoni-xh/personal-site](https://github.com/gelatoni-xh/personal-site) | 10 | 4 | 1 | 0 |
-| [gelatoni-xh/gelatoni-xh](https://github.com/gelatoni-xh/gelatoni-xh) | 7 | 2 | 1 | 0 |
+| [gelatoni-xh/tasuki-keifu](https://github.com/gelatoni-xh/tasuki-keifu) | 68 | 54 | 32 | 0 |
+| [gelatoni-xh/tasuki-keifu-agent](https://github.com/gelatoni-xh/tasuki-keifu-agent) | 52 | 41 | 33 | 0 |
+| [gelatoni-xh/personal-site](https://github.com/gelatoni-xh/personal-site) | 7 | 3 | 0 | 0 |
+| [gelatoni-xh/gelatoni-xh](https://github.com/gelatoni-xh/gelatoni-xh) | 4 | 1 | 0 | 0 |
 | [apache/opennlp](https://github.com/apache/opennlp) | 1 | 1 | 0 | 0 |
 
 <details>
@@ -38,15 +38,15 @@
 
 | 仓库 | Commit | PR | Issue | Review |
 | --- | ---: | ---: | ---: | ---: |
-| [gelatoni-xh/tasuki-keifu](https://github.com/gelatoni-xh/tasuki-keifu) | 68 | 55 | 33 | 0 |
-| [gelatoni-xh/tasuki-keifu-agent](https://github.com/gelatoni-xh/tasuki-keifu-agent) | 55 | 42 | 33 | 0 |
-| [gelatoni-xh/personal-site](https://github.com/gelatoni-xh/personal-site) | 10 | 4 | 1 | 0 |
-| [gelatoni-xh/gelatoni-xh](https://github.com/gelatoni-xh/gelatoni-xh) | 7 | 2 | 1 | 0 |
+| [gelatoni-xh/tasuki-keifu](https://github.com/gelatoni-xh/tasuki-keifu) | 68 | 54 | 32 | 0 |
+| [gelatoni-xh/tasuki-keifu-agent](https://github.com/gelatoni-xh/tasuki-keifu-agent) | 52 | 41 | 33 | 0 |
+| [gelatoni-xh/personal-site](https://github.com/gelatoni-xh/personal-site) | 7 | 3 | 0 | 0 |
+| [gelatoni-xh/gelatoni-xh](https://github.com/gelatoni-xh/gelatoni-xh) | 4 | 1 | 0 | 0 |
 | [apache/opennlp](https://github.com/apache/opennlp) | 1 | 1 | 0 | 0 |
 | [CurvineIO/curvine](https://github.com/CurvineIO/curvine) | 1 | 1 | 0 | 0 |
 | [jbangdev/jbang](https://github.com/jbangdev/jbang) | 2 | 0 | 0 | 0 |
-| [repowise-dev/repowise](https://github.com/repowise-dev/repowise) | 1 | 1 | 0 | 0 |
 | [apache/iggy](https://github.com/apache/iggy) | 1 | 0 | 0 | 0 |
+| [repowise-dev/repowise](https://github.com/repowise-dev/repowise) | 1 | 0 | 0 | 0 |
 
 </details>
 
@@ -62,38 +62,38 @@
 <!-- TRAFFIC:START -->
 ## 服务使用记录
 
-前一天：**2026-12-19**（北京时间 00:00–24:00）；近 30 天：2026-11-20 至 2026-12-19。
+前一天：**2026-12-20**（北京时间 00:00–24:00）；近 30 天：2026-11-21 至 2026-12-20。
 
 ### [跑步数据站](https://tasukikeifu.com)
 
 | 指标 | 前天 | 昨日 | 日变化 | 近 30 天 |
 | --- | ---: | ---: | ---: | ---: |
-| 浏览量 | 207 | 293 | +86 (+41.5%) | 3383 |
-| 访问次数 | 50 | 42 | -8 (-16%) | 980 |
+| 浏览量 | 293 | 307 | +14 (+4.8%) | 3561 |
+| 访问次数 | 42 | 93 | +51 (+121.4%) | 1086 |
 
 ### [AI产品雷达](https://t.me/ai_product_radar_cn)
 
 | 指标 | 前天 | 昨日 |
 | --- | ---: | ---: |
 | 订阅人数 | 2 | 2 |
-| 发布状态 | 已发布 | 已发布 |
-| 发布条数 | 12 | 6 |
+| 发布状态 | 已发布 | no_run |
+| 发布条数 | 6 | 0 |
 
-昨日订阅人数变化：+0；快照采集时间：2026-12-19T15:20:03.604Z。
-当前订阅人数：2（2026-12-20；采集于 2026-12-20 03:12:32 UTC）。
-昨日消息：[查看发布](https://t.me/ai_product_radar_cn/61)。
+昨日订阅人数变化：+0；快照采集时间：2026-12-20T15:20:03.601Z。
+当前订阅人数：2（2026-12-21；采集于 2026-12-21 03:34:34 UTC）。
+
 
 ### [Steam折扣情报局](https://t.me/steam_deals_radar_cn)
 
 | 指标 | 前天 | 昨日 |
 | --- | ---: | ---: |
 | 订阅人数 | 3 | 3 |
-| 发布状态 | 已发布 | 已发布 |
-| 发布条数 | 4 | 1 |
+| 发布状态 | 已发布 | no_run |
+| 发布条数 | 1 | 0 |
 
-昨日订阅人数变化：+0；快照采集时间：2026-12-19T15:20:05.281Z。
-当前订阅人数：3（2026-12-20；采集于 2026-12-20 03:12:32 UTC）。
-昨日消息：[查看发布](https://t.me/steam_deals_radar_cn/32)。
+昨日订阅人数变化：+0；快照采集时间：2026-12-20T15:20:03.625Z。
+当前订阅人数：3（2026-12-21；采集于 2026-12-21 03:34:34 UTC）。
+
 
 网站来源为 Cloudflare Web Analytics；频道记录订阅人数快照与发布回执。频道帖子浏览量无法通过 Bot API 获取。不同产品与口径不合计。每天北京时间 08:00 调度（可能延迟）。[统计口径与历史](./analytics/README.md)。
 <!-- TRAFFIC:END -->
