@@ -23,12 +23,12 @@
 <!-- CONTRIBUTIONS:START -->
 ## 近 30 天贡献
 
-2026-11-24 至 2026-12-23 · 北京时间 · 公开仓库
+2026-11-25 至 2026-12-24 · 北京时间 · 公开仓库
 
 | 仓库 | Commit | PR | Issue | Review |
 | --- | ---: | ---: | ---: | ---: |
-| [gelatoni-xh/tasuki-keifu](https://github.com/gelatoni-xh/tasuki-keifu) | 88 | 67 | 41 | 0 |
-| [gelatoni-xh/tasuki-keifu-agent](https://github.com/gelatoni-xh/tasuki-keifu-agent) | 60 | 46 | 36 | 0 |
+| [gelatoni-xh/tasuki-keifu](https://github.com/gelatoni-xh/tasuki-keifu) | 83 | 62 | 37 | 0 |
+| [gelatoni-xh/tasuki-keifu-agent](https://github.com/gelatoni-xh/tasuki-keifu-agent) | 52 | 41 | 32 | 0 |
 | [apache/iggy](https://github.com/apache/iggy) | 1 | 0 | 0 | 0 |
 | [apache/opennlp](https://github.com/apache/opennlp) | 1 | 0 | 0 | 0 |
 | [jbangdev/jbang](https://github.com/jbangdev/jbang) | 1 | 0 | 0 | 0 |
@@ -45,14 +45,14 @@
 <!-- TRAFFIC:START -->
 ## 服务使用记录
 
-前一天：**2026-12-23**（北京时间 00:00–24:00）；近 30 天：2026-11-24 至 2026-12-23。
+前一天：**2026-12-24**（北京时间 00:00–24:00）；近 30 天：2026-11-25 至 2026-12-24。
 
 ### [跑步数据站](https://tasukikeifu.com)
 
 | 指标 | 前天 | 昨日 | 日变化 | 近 30 天 |
 | --- | ---: | ---: | ---: | ---: |
-| 浏览量 | 217 | 467 | +250 (+115.2%) | 4824 |
-| 访问次数 | 82 | 102 | +20 (+24.4%) | 1333 |
+| 浏览量 | 467 | 229 | -238 (-51%) | 4872 |
+| 访问次数 | 102 | 72 | -30 (-29.4%) | 1373 |
 
 ### [AI产品雷达](https://t.me/ai_product_radar_cn)
 
@@ -60,23 +60,23 @@
 | --- | ---: | ---: |
 | 订阅人数 | 2 | 2 |
 | 发布状态 | 已发布 | 已发布 |
-| 发布条数 | 4 | 6 |
+| 发布条数 | 6 | 3 |
 
-昨日订阅人数变化：+0；快照采集时间：2026-12-23T15:20:05.292Z。
-当前订阅人数：2（2026-12-24；采集于 2026-12-24 04:31:26 UTC）。
-昨日消息：[查看发布](https://t.me/ai_product_radar_cn/64)。
+昨日订阅人数变化：+0；快照采集时间：2026-12-24T15:20:05.164Z。
+当前订阅人数：2（2026-12-25；采集于 2026-12-25 04:11:18 UTC）。
+昨日消息：[查看发布](https://t.me/ai_product_radar_cn/66)。
 
 ### [Steam折扣情报局](https://t.me/steam_deals_radar_cn)
 
 | 指标 | 前天 | 昨日 |
 | --- | ---: | ---: |
 | 订阅人数 | 3 | 3 |
-| 发布状态 | no_run | 已发布 |
-| 发布条数 | 0 | 1 |
+| 发布状态 | 已发布 | no_run |
+| 发布条数 | 1 | 0 |
 
-昨日订阅人数变化：+0；快照采集时间：2026-12-23T15:20:05.289Z。
-当前订阅人数：3（2026-12-24；采集于 2026-12-24 04:31:26 UTC）。
-昨日消息：[查看发布](https://t.me/steam_deals_radar_cn/33)。
+昨日订阅人数变化：+0；快照采集时间：2026-12-24T15:20:05.156Z。
+当前订阅人数：3（2026-12-25；采集于 2026-12-25 04:11:18 UTC）。
+
 
 网站来源为 Cloudflare Web Analytics；频道记录订阅人数快照与发布回执。频道帖子浏览量无法通过 Bot API 获取。不同产品与口径不合计。每天北京时间 08:00 调度（可能延迟）。[统计口径与历史](./analytics/README.md)。
 <!-- TRAFFIC:END -->

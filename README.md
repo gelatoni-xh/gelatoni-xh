@@ -23,12 +23,12 @@ Recent posts and longer notes are on [gelatoni.uk](https://gelatoni.uk/en/articl
 <!-- CONTRIBUTIONS:START -->
 ## Contributions, last 30 days
 
-2026-11-24 through 2026-12-23 · Asia/Shanghai · public repositories
+2026-11-25 through 2026-12-24 · Asia/Shanghai · public repositories
 
 | Repository | Commit | PR | Issue | Review |
 | --- | ---: | ---: | ---: | ---: |
-| [gelatoni-xh/tasuki-keifu](https://github.com/gelatoni-xh/tasuki-keifu) | 88 | 67 | 41 | 0 |
-| [gelatoni-xh/tasuki-keifu-agent](https://github.com/gelatoni-xh/tasuki-keifu-agent) | 60 | 46 | 36 | 0 |
+| [gelatoni-xh/tasuki-keifu](https://github.com/gelatoni-xh/tasuki-keifu) | 83 | 62 | 37 | 0 |
+| [gelatoni-xh/tasuki-keifu-agent](https://github.com/gelatoni-xh/tasuki-keifu-agent) | 52 | 41 | 32 | 0 |
 | [apache/iggy](https://github.com/apache/iggy) | 1 | 0 | 0 | 0 |
 | [apache/opennlp](https://github.com/apache/opennlp) | 1 | 0 | 0 | 0 |
 | [jbangdev/jbang](https://github.com/jbangdev/jbang) | 1 | 0 | 0 | 0 |
@@ -45,14 +45,14 @@ Recent posts and longer notes are on [gelatoni.uk](https://gelatoni.uk/en/articl
 <!-- TRAFFIC:START -->
 ## Service usage
 
-Previous day: **2026-12-23**, 00:00–24:00 Asia/Shanghai. Last 30 days: 2026-11-24 through 2026-12-23.
+Previous day: **2026-12-24**, 00:00–24:00 Asia/Shanghai. Last 30 days: 2026-11-25 through 2026-12-24.
 
 ### [Tasuki Keifu](https://tasukikeifu.com)
 
 | Metric | Prior day | Yesterday | Daily change | Last 30 days |
 | --- | ---: | ---: | ---: | ---: |
-| Views | 217 | 467 | +250 (+115.2%) | 4824 |
-| Visits | 82 | 102 | +20 (+24.4%) | 1333 |
+| Views | 467 | 229 | -238 (-51%) | 4872 |
+| Visits | 102 | 72 | -30 (-29.4%) | 1373 |
 
 ### [AI Product Radar](https://t.me/ai_product_radar_cn)
 
@@ -60,23 +60,23 @@ Previous day: **2026-12-23**, 00:00–24:00 Asia/Shanghai. Last 30 days: 2026-11
 | --- | ---: | ---: |
 | Subscribers | 2 | 2 |
 | Status | Published | Published |
-| Items published | 4 | 6 |
+| Items published | 6 | 3 |
 
-Subscriber change yesterday: +0; snapshot collected: 2026-12-23T15:20:05.292Z.
-Current subscribers: 2 (2026-12-24; collected 2026-12-24 04:31:26 UTC).
-Yesterday's post: [view message](https://t.me/ai_product_radar_cn/64).
+Subscriber change yesterday: +0; snapshot collected: 2026-12-24T15:20:05.164Z.
+Current subscribers: 2 (2026-12-25; collected 2026-12-25 04:11:18 UTC).
+Yesterday's post: [view message](https://t.me/ai_product_radar_cn/66).
 
 ### [Steam Deals Radar](https://t.me/steam_deals_radar_cn)
 
 | Metric | Prior day | Yesterday |
 | --- | ---: | ---: |
 | Subscribers | 3 | 3 |
-| Status | no_run | Published |
-| Items published | 0 | 1 |
+| Status | Published | no_run |
+| Items published | 1 | 0 |
 
-Subscriber change yesterday: +0; snapshot collected: 2026-12-23T15:20:05.289Z.
-Current subscribers: 3 (2026-12-24; collected 2026-12-24 04:31:26 UTC).
-Yesterday's post: [view message](https://t.me/steam_deals_radar_cn/33).
+Subscriber change yesterday: +0; snapshot collected: 2026-12-24T15:20:05.156Z.
+Current subscribers: 3 (2026-12-25; collected 2026-12-25 04:11:18 UTC).
+
 
 Websites use Cloudflare Web Analytics; channel metrics include subscriber snapshots and publication receipts. Channel post views are not available through the Bot API. Products and metric types are not added together. Scheduled at 08:00 Asia/Shanghai (may be delayed). [Definitions and history](./analytics/README.md).
 <!-- TRAFFIC:END -->
