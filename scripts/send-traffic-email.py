@@ -76,11 +76,11 @@ def build_message(stats, contributions=None):
         if not contributions['repositories']:
             lines.append('  暂无公开贡献')
         lines.append('')
-    lines.extend([
-        '网站：Cloudflare Web Analytics，可能含采样估算；访问次数不等于独立用户。',
-        '频道订阅人数按每日快照记录；发布条数与状态来自发布回执。Telegram Bot API 不提供频道帖子的浏览量。',
-        '公开统计：https://github.com/gelatoni-xh/gelatoni-xh',
-    ])
+    has_channels = any(product['kind'] == 'telegram-channel' for product in products)
+    lines.append('网站：Cloudflare Web Analytics，可能含采样估算；访问次数不等于独立用户。')
+    if has_channels:
+        lines.append('频道订阅人数按每日快照记录；发布条数与状态来自发布回执。Telegram Bot API 不提供频道帖子的浏览量。')
+    lines.append('公开统计：https://github.com/gelatoni-xh/gelatoni-xh')
     if os.environ.get('GITHUB_RUN_ID'):
         lines.append(f'本次运行：https://github.com/{os.environ["GITHUB_REPOSITORY"]}/actions/runs/{os.environ["GITHUB_RUN_ID"]}')
     return subject, '\n'.join(lines) + '\n'

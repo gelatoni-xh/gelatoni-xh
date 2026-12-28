@@ -102,21 +102,28 @@ for (const site of sites) {
 
 result.reportDate = previousDay.date;
 result.products = products.map(({ key, kind, name, nameZh, url }) => ({ key, kind, name, ...(nameZh ? { nameZh } : {}), url }));
-const channelReport = await fetchChannelStats(previousDay.date);
-result.channelStats = Object.fromEntries(products.filter(product => product.kind === 'telegram-channel')
-  .map(product => [product.key, channelProductStats(channelReport, product.key)]));
+const channelProducts = products.filter(product => product.kind === 'telegram-channel');
+if (channelProducts.length > 0) {
+  const channelReport = await fetchChannelStats(previousDay.date);
+  result.channelStats = Object.fromEntries(channelProducts
+    .map(product => [product.key, channelProductStats(channelReport, product.key)]));
+}
 
 const begin = '<!-- TRAFFIC:START -->';
 const finish = '<!-- TRAFFIC:END -->';
 const readmes = [];
+const hasChannels = channelProducts.length > 0;
 for (const [filename, chinese] of [['README.md', false], ['README.zh-CN.md', true]]) {
   const lines = [begin,
     chinese ? '## 服务使用记录' : '## Service usage', '',
     chinese ? `前一天：**${previousDay.date}**（北京时间 00:00–24:00）；近 30 天：${daily[0].date} 至 ${previousDay.date}。` :
       `Previous day: **${previousDay.date}**, 00:00–24:00 Asia/Shanghai. Last 30 days: ${daily[0].date} through ${previousDay.date}.`, '',
     ...products.flatMap(product => productMarkdown(product, product.kind === 'website' ? result.sites[product.key] : result.channelStats[product.key], chinese)),
-    chinese ? '网站来源为 Cloudflare Web Analytics；频道记录订阅人数快照与发布回执。频道帖子浏览量无法通过 Bot API 获取。不同产品与口径不合计。每天北京时间 08:00 调度（可能延迟）。[统计口径与历史](./analytics/README.md)。' :
-      'Websites use Cloudflare Web Analytics; channel metrics include subscriber snapshots and publication receipts. Channel post views are not available through the Bot API. Products and metric types are not added together. Scheduled at 08:00 Asia/Shanghai (may be delayed). [Definitions and history](./analytics/README.md).',
+    hasChannels
+      ? (chinese ? '网站来源为 Cloudflare Web Analytics；频道记录订阅人数快照与发布回执。频道帖子浏览量无法通过 Bot API 获取。不同产品与口径不合计。每天北京时间 08:00 调度（可能延迟）。[统计口径与历史](./analytics/README.md)。' :
+          'Websites use Cloudflare Web Analytics; channel metrics include subscriber snapshots and publication receipts. Channel post views are not available through the Bot API. Products and metric types are not added together. Scheduled at 08:00 Asia/Shanghai (may be delayed). [Definitions and history](./analytics/README.md).')
+      : (chinese ? '网站来源为 Cloudflare Web Analytics。每天北京时间 08:00 调度（可能延迟）。[统计口径与历史](./analytics/README.md)。' :
+          'Websites use Cloudflare Web Analytics. Scheduled at 08:00 Asia/Shanghai (may be delayed). [Definitions and history](./analytics/README.md).'),
     finish,
   ];
   const content = await readFile(filename, 'utf8');

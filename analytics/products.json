@@ -1,5 +1,3 @@
 [
-  {"key":"running","kind":"website","name":"Tasuki Keifu","nameZh":"跑步数据站","domain":"tasukikeifu.com","url":"https://tasukikeifu.com"},
-  {"key":"aiChannel","kind":"telegram-channel","name":"AI Product Radar","nameZh":"AI产品雷达","url":"https://t.me/ai_product_radar_cn"},
-  {"key":"steamChannel","kind":"telegram-channel","name":"Steam Deals Radar","nameZh":"Steam折扣情报局","url":"https://t.me/steam_deals_radar_cn"}
+  {"key":"running","kind":"website","name":"Tasuki Keifu","nameZh":"跑步数据站","domain":"tasukikeifu.com","url":"https://tasukikeifu.com"}
 ]

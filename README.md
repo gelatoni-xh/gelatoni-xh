@@ -13,8 +13,6 @@ I’m Xu Huan. I build independent products, maintain open-source projects, and 
 | [Tasuki Keifu](https://github.com/gelatoni-xh/tasuki-keifu) | [Live site](https://tasukikeifu.com/en) · Running data, search, and race records |
 | [Tasuki Keifu Agent](https://github.com/gelatoni-xh/tasuki-keifu-agent) | Data quality checks and auditable data operations |
 | [Personal site](https://github.com/gelatoni-xh/personal-site) | [gelatoni.uk](https://gelatoni.uk) · Articles and project notes |
-| [AI Product Radar](https://t.me/ai_product_radar_cn) | Chinese Telegram channel about AI products |
-| [Steam Deals Radar](https://t.me/steam_deals_radar_cn) | Chinese Telegram channel for Steam discounts |
 
 ## Writing
 
@@ -54,29 +52,5 @@ Previous day: **2026-12-27**, 00:00–24:00 Asia/Shanghai. Last 30 days: 2026-11
 | Views | 177 | 246 | +69 (+39%) | 6360 |
 | Visits | 87 | 94 | +7 (+8%) | 1942 |
 
-### [AI Product Radar](https://t.me/ai_product_radar_cn)
-
-| Metric | Prior day | Yesterday |
-| --- | ---: | ---: |
-| Subscribers | 2 | 2 |
-| Status | no_run | Published |
-| Items published | 0 | 1 |
-
-Subscriber change yesterday: +0; snapshot collected: 2026-12-27T15:20:05.430Z.
-Current subscribers: 2 (2026-12-28; collected 2026-12-28 04:16:17 UTC).
-Yesterday's post: [view message](https://t.me/ai_product_radar_cn/67).
-
-### [Steam Deals Radar](https://t.me/steam_deals_radar_cn)
-
-| Metric | Prior day | Yesterday |
-| --- | ---: | ---: |
-| Subscribers | 3 | 3 |
-| Status | no_run | no_run |
-| Items published | 0 | 0 |
-
-Subscriber change yesterday: +0; snapshot collected: 2026-12-27T15:20:05.439Z.
-Current subscribers: 3 (2026-12-28; collected 2026-12-28 04:16:17 UTC).
-
-
-Websites use Cloudflare Web Analytics; channel metrics include subscriber snapshots and publication receipts. Channel post views are not available through the Bot API. Products and metric types are not added together. Scheduled at 08:00 Asia/Shanghai (may be delayed). [Definitions and history](./analytics/README.md).
+Websites use Cloudflare Web Analytics. Scheduled at 08:00 Asia/Shanghai (may be delayed). [Definitions and history](./analytics/README.md).
 <!-- TRAFFIC:END -->

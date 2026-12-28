@@ -13,8 +13,6 @@
 | [Tasuki Keifu](https://github.com/gelatoni-xh/tasuki-keifu) | [线上站点](https://tasukikeifu.com/zh) · 跑步数据、搜索与赛事记录 |
 | [Tasuki Keifu Agent](https://github.com/gelatoni-xh/tasuki-keifu-agent) | 数据质量检查与可审计的数据操作 |
 | [个人站点](https://github.com/gelatoni-xh/personal-site) | [gelatoni.uk](https://gelatoni.uk) · 文章与项目笔记 |
-| [AI 产品雷达](https://t.me/ai_product_radar_cn) | 关注 AI 产品的中文 Telegram 频道 |
-| [Steam 折扣雷达](https://t.me/steam_deals_radar_cn) | 发布 Steam 折扣的中文 Telegram 频道 |
 
 ## 文章
 
@@ -54,29 +52,5 @@
 | 浏览量 | 177 | 246 | +69 (+39%) | 6360 |
 | 访问次数 | 87 | 94 | +7 (+8%) | 1942 |
 
-### [AI产品雷达](https://t.me/ai_product_radar_cn)
-
-| 指标 | 前天 | 昨日 |
-| --- | ---: | ---: |
-| 订阅人数 | 2 | 2 |
-| 发布状态 | no_run | 已发布 |
-| 发布条数 | 0 | 1 |
-
-昨日订阅人数变化：+0；快照采集时间：2026-12-27T15:20:05.430Z。
-当前订阅人数：2（2026-12-28；采集于 2026-12-28 04:16:17 UTC）。
-昨日消息：[查看发布](https://t.me/ai_product_radar_cn/67)。
-
-### [Steam折扣情报局](https://t.me/steam_deals_radar_cn)
-
-| 指标 | 前天 | 昨日 |
-| --- | ---: | ---: |
-| 订阅人数 | 3 | 3 |
-| 发布状态 | no_run | no_run |
-| 发布条数 | 0 | 0 |
-
-昨日订阅人数变化：+0；快照采集时间：2026-12-27T15:20:05.439Z。
-当前订阅人数：3（2026-12-28；采集于 2026-12-28 04:16:17 UTC）。
-
-
-网站来源为 Cloudflare Web Analytics；频道记录订阅人数快照与发布回执。频道帖子浏览量无法通过 Bot API 获取。不同产品与口径不合计。每天北京时间 08:00 调度（可能延迟）。[统计口径与历史](./analytics/README.md)。
+网站来源为 Cloudflare Web Analytics。每天北京时间 08:00 调度（可能延迟）。[统计口径与历史](./analytics/README.md)。
 <!-- TRAFFIC:END -->
