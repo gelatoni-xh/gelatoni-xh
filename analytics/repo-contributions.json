@@ -1,26 +1,26 @@
 {
-  "generatedAt": "2026-12-27T03:51:00.183Z",
+  "generatedAt": "2026-12-28T04:16:18.842Z",
   "timezone": "Asia/Shanghai",
-  "startDate": "2026-11-27",
-  "endDate": "2026-12-26",
+  "startDate": "2026-11-28",
+  "endDate": "2026-12-27",
   "repositories": [
     {
       "name": "gelatoni-xh/tasuki-keifu",
       "url": "https://github.com/gelatoni-xh/tasuki-keifu",
-      "commits": 84,
-      "pullRequests": 62,
+      "commits": 86,
+      "pullRequests": 64,
       "issues": 36,
       "reviews": 0,
-      "total": 182
+      "total": 186
     },
     {
       "name": "gelatoni-xh/tasuki-keifu-agent",
       "url": "https://github.com/gelatoni-xh/tasuki-keifu-agent",
-      "commits": 52,
-      "pullRequests": 41,
-      "issues": 32,
+      "commits": 54,
+      "pullRequests": 43,
+      "issues": 34,
       "reviews": 0,
-      "total": 125
+      "total": 131
     },
     {
       "name": "apache/iggy",
