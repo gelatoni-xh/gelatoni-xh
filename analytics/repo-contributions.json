@@ -1,26 +1,26 @@
 {
-  "generatedAt": "2026-12-28T04:16:18.842Z",
+  "generatedAt": "2026-12-29T05:33:49.522Z",
   "timezone": "Asia/Shanghai",
-  "startDate": "2026-11-28",
-  "endDate": "2026-12-27",
+  "startDate": "2026-11-29",
+  "endDate": "2026-12-28",
   "repositories": [
     {
       "name": "gelatoni-xh/tasuki-keifu",
       "url": "https://github.com/gelatoni-xh/tasuki-keifu",
-      "commits": 86,
-      "pullRequests": 64,
-      "issues": 36,
+      "commits": 95,
+      "pullRequests": 69,
+      "issues": 40,
       "reviews": 0,
-      "total": 186
+      "total": 204
     },
     {
       "name": "gelatoni-xh/tasuki-keifu-agent",
       "url": "https://github.com/gelatoni-xh/tasuki-keifu-agent",
-      "commits": 54,
-      "pullRequests": 43,
-      "issues": 34,
+      "commits": 55,
+      "pullRequests": 44,
+      "issues": 35,
       "reviews": 0,
-      "total": 131
+      "total": 134
     },
     {
       "name": "apache/iggy",
@@ -34,6 +34,15 @@
     {
       "name": "apache/opennlp",
       "url": "https://github.com/apache/opennlp",
+      "commits": 1,
+      "pullRequests": 0,
+      "issues": 0,
+      "reviews": 0,
+      "total": 1
+    },
+    {
+      "name": "gelatoni-xh/gelatoni-xh",
+      "url": "https://github.com/gelatoni-xh/gelatoni-xh",
       "commits": 1,
       "pullRequests": 0,
       "issues": 0,

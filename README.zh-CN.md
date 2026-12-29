@@ -21,15 +21,29 @@
 <!-- CONTRIBUTIONS:START -->
 ## 近 30 天贡献
 
-2026-11-28 至 2026-12-27 · 北京时间 · 公开仓库
+2026-11-29 至 2026-12-28 · 北京时间 · 公开仓库
 
 | 仓库 | Commit | PR | Issue | Review |
 | --- | ---: | ---: | ---: | ---: |
-| [gelatoni-xh/tasuki-keifu](https://github.com/gelatoni-xh/tasuki-keifu) | 86 | 64 | 36 | 0 |
-| [gelatoni-xh/tasuki-keifu-agent](https://github.com/gelatoni-xh/tasuki-keifu-agent) | 54 | 43 | 34 | 0 |
+| [gelatoni-xh/tasuki-keifu](https://github.com/gelatoni-xh/tasuki-keifu) | 95 | 69 | 40 | 0 |
+| [gelatoni-xh/tasuki-keifu-agent](https://github.com/gelatoni-xh/tasuki-keifu-agent) | 55 | 44 | 35 | 0 |
 | [apache/iggy](https://github.com/apache/iggy) | 1 | 0 | 0 | 0 |
 | [apache/opennlp](https://github.com/apache/opennlp) | 1 | 0 | 0 | 0 |
+| [gelatoni-xh/gelatoni-xh](https://github.com/gelatoni-xh/gelatoni-xh) | 1 | 0 | 0 | 0 |
+
+<details>
+<summary>展开全部</summary>
+
+| 仓库 | Commit | PR | Issue | Review |
+| --- | ---: | ---: | ---: | ---: |
+| [gelatoni-xh/tasuki-keifu](https://github.com/gelatoni-xh/tasuki-keifu) | 95 | 69 | 40 | 0 |
+| [gelatoni-xh/tasuki-keifu-agent](https://github.com/gelatoni-xh/tasuki-keifu-agent) | 55 | 44 | 35 | 0 |
+| [apache/iggy](https://github.com/apache/iggy) | 1 | 0 | 0 | 0 |
+| [apache/opennlp](https://github.com/apache/opennlp) | 1 | 0 | 0 | 0 |
+| [gelatoni-xh/gelatoni-xh](https://github.com/gelatoni-xh/gelatoni-xh) | 1 | 0 | 0 | 0 |
 | [jbangdev/jbang](https://github.com/jbangdev/jbang) | 1 | 0 | 0 | 0 |
+
+</details>
 
 <!-- CONTRIBUTIONS:END -->
 
@@ -43,14 +57,14 @@
 <!-- TRAFFIC:START -->
 ## 服务使用记录
 
-前一天：**2026-12-27**（北京时间 00:00–24:00）；近 30 天：2026-11-28 至 2026-12-27。
+前一天：**2026-12-28**（北京时间 00:00–24:00）；近 30 天：2026-11-29 至 2026-12-28。
 
 ### [跑步数据站](https://tasukikeifu.com)
 
 | 指标 | 前天 | 昨日 | 日变化 | 近 30 天 |
 | --- | ---: | ---: | ---: | ---: |
-| 浏览量 | 177 | 246 | +69 (+39%) | 6360 |
-| 访问次数 | 87 | 94 | +7 (+8%) | 1942 |
+| 浏览量 | 246 | 341 | +95 (+38.6%) | 6649 |
+| 访问次数 | 94 | 137 | +43 (+45.7%) | 2057 |
 
 网站来源为 Cloudflare Web Analytics。每天北京时间 08:00 调度（可能延迟）。[统计口径与历史](./analytics/README.md)。
 <!-- TRAFFIC:END -->
