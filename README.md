@@ -21,29 +21,15 @@ Recent posts and longer notes are on [gelatoni.uk](https://gelatoni.uk/en/articl
 <!-- CONTRIBUTIONS:START -->
 ## Contributions, last 30 days
 
-2026-11-29 through 2026-12-28 · Asia/Shanghai · public repositories
+2026-11-30 through 2026-12-29 · Asia/Shanghai · public repositories
 
 | Repository | Commit | PR | Issue | Review |
 | --- | ---: | ---: | ---: | ---: |
-| [gelatoni-xh/tasuki-keifu](https://github.com/gelatoni-xh/tasuki-keifu) | 95 | 69 | 40 | 0 |
-| [gelatoni-xh/tasuki-keifu-agent](https://github.com/gelatoni-xh/tasuki-keifu-agent) | 55 | 44 | 35 | 0 |
+| [gelatoni-xh/tasuki-keifu](https://github.com/gelatoni-xh/tasuki-keifu) | 101 | 73 | 43 | 0 |
+| [gelatoni-xh/tasuki-keifu-agent](https://github.com/gelatoni-xh/tasuki-keifu-agent) | 57 | 46 | 37 | 0 |
 | [apache/iggy](https://github.com/apache/iggy) | 1 | 0 | 0 | 0 |
 | [apache/opennlp](https://github.com/apache/opennlp) | 1 | 0 | 0 | 0 |
 | [gelatoni-xh/gelatoni-xh](https://github.com/gelatoni-xh/gelatoni-xh) | 1 | 0 | 0 | 0 |
-
-<details>
-<summary>Show all</summary>
-
-| Repository | Commit | PR | Issue | Review |
-| --- | ---: | ---: | ---: | ---: |
-| [gelatoni-xh/tasuki-keifu](https://github.com/gelatoni-xh/tasuki-keifu) | 95 | 69 | 40 | 0 |
-| [gelatoni-xh/tasuki-keifu-agent](https://github.com/gelatoni-xh/tasuki-keifu-agent) | 55 | 44 | 35 | 0 |
-| [apache/iggy](https://github.com/apache/iggy) | 1 | 0 | 0 | 0 |
-| [apache/opennlp](https://github.com/apache/opennlp) | 1 | 0 | 0 | 0 |
-| [gelatoni-xh/gelatoni-xh](https://github.com/gelatoni-xh/gelatoni-xh) | 1 | 0 | 0 | 0 |
-| [jbangdev/jbang](https://github.com/jbangdev/jbang) | 1 | 0 | 0 | 0 |
-
-</details>
 
 <!-- CONTRIBUTIONS:END -->
 
@@ -57,14 +43,14 @@ Recent posts and longer notes are on [gelatoni.uk](https://gelatoni.uk/en/articl
 <!-- TRAFFIC:START -->
 ## Service usage
 
-Previous day: **2026-12-28**, 00:00–24:00 Asia/Shanghai. Last 30 days: 2026-11-29 through 2026-12-28.
+Previous day: **2026-12-29**, 00:00–24:00 Asia/Shanghai. Last 30 days: 2026-11-30 through 2026-12-29.
 
 ### [Tasuki Keifu](https://tasukikeifu.com)
 
 | Metric | Prior day | Yesterday | Daily change | Last 30 days |
 | --- | ---: | ---: | ---: | ---: |
-| Views | 246 | 341 | +95 (+38.6%) | 6649 |
-| Visits | 94 | 137 | +43 (+45.7%) | 2057 |
+| Views | 341 | 495 | +154 (+45.2%) | 7117 |
+| Visits | 137 | 176 | +39 (+28.5%) | 2211 |
 
 Websites use Cloudflare Web Analytics. Scheduled at 08:00 Asia/Shanghai (may be delayed). [Definitions and history](./analytics/README.md).
 <!-- TRAFFIC:END -->
