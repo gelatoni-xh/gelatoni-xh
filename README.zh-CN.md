@@ -21,11 +21,11 @@
 <!-- CONTRIBUTIONS:START -->
 ## 近 30 天贡献
 
-2026-11-30 至 2026-12-29 · 北京时间 · 公开仓库
+2026-12-01 至 2026-12-30 · 北京时间 · 公开仓库
 
 | 仓库 | Commit | PR | Issue | Review |
 | --- | ---: | ---: | ---: | ---: |
-| [gelatoni-xh/tasuki-keifu](https://github.com/gelatoni-xh/tasuki-keifu) | 101 | 73 | 43 | 0 |
+| [gelatoni-xh/tasuki-keifu](https://github.com/gelatoni-xh/tasuki-keifu) | 110 | 79 | 49 | 0 |
 | [gelatoni-xh/tasuki-keifu-agent](https://github.com/gelatoni-xh/tasuki-keifu-agent) | 57 | 46 | 37 | 0 |
 | [apache/iggy](https://github.com/apache/iggy) | 1 | 0 | 0 | 0 |
 | [apache/opennlp](https://github.com/apache/opennlp) | 1 | 0 | 0 | 0 |
@@ -43,14 +43,14 @@
 <!-- TRAFFIC:START -->
 ## 服务使用记录
 
-前一天：**2026-12-29**（北京时间 00:00–24:00）；近 30 天：2026-11-30 至 2026-12-29。
+前一天：**2026-12-30**（北京时间 00:00–24:00）；近 30 天：2026-12-01 至 2026-12-30。
 
 ### [跑步数据站](https://tasukikeifu.com)
 
 | 指标 | 前天 | 昨日 | 日变化 | 近 30 天 |
 | --- | ---: | ---: | ---: | ---: |
-| 浏览量 | 341 | 495 | +154 (+45.2%) | 7117 |
-| 访问次数 | 137 | 176 | +39 (+28.5%) | 2211 |
+| 浏览量 | 495 | 717 | +222 (+44.8%) | 7807 |
+| 访问次数 | 176 | 357 | +181 (+102.8%) | 2576 |
 
 网站来源为 Cloudflare Web Analytics。每天北京时间 08:00 调度（可能延迟）。[统计口径与历史](./analytics/README.md)。
 <!-- TRAFFIC:END -->
