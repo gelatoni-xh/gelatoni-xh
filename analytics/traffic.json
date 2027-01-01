@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T04:41:16.444Z",
+  "generatedAt": "2027-01-01T04:56:30.994Z",
   "source": "Cloudflare Web Analytics / rumPageloadEventsAdaptiveGroups",
   "timezone": "Asia/Shanghai",
   "metrics": {
@@ -10,39 +10,39 @@
     "running": {
       "domain": "tasukikeifu.com",
       "previousDay": {
+        "startDate": "2026-12-31",
+        "endDateExclusive": "2027-01-01",
+        "pageViews": 937,
+        "visits": 388,
+        "sampled": false
+      },
+      "dayBeforePrevious": {
         "startDate": "2026-12-30",
         "endDateExclusive": "2026-12-31",
         "pageViews": 717,
         "visits": 357,
         "sampled": true
       },
-      "dayBeforePrevious": {
-        "startDate": "2026-12-29",
-        "endDateExclusive": "2026-12-30",
-        "pageViews": 495,
-        "visits": 176,
-        "sampled": false
-      },
       "comparison": {
         "pageViews": {
-          "difference": 222,
-          "percent": 44.84848484848485
+          "difference": 220,
+          "percent": 30.683403068340308
         },
         "visits": {
-          "difference": 181,
-          "percent": 102.8409090909091
+          "difference": 31,
+          "percent": 8.683473389355742
         }
       },
       "last30Days": {
-        "startDate": "2026-12-01",
-        "endDateExclusive": "2026-12-31",
-        "pageViews": 7807,
-        "visits": 2576,
+        "startDate": "2026-12-02",
+        "endDateExclusive": "2027-01-01",
+        "pageViews": 8555,
+        "visits": 2962,
         "sampled": true
       }
     }
   },
-  "reportDate": "2026-12-30",
+  "reportDate": "2026-12-31",
   "products": [
     {
       "key": "running",

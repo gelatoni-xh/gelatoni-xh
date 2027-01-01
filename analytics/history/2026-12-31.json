@@ -1,0 +1,357 @@
+{
+  "generatedAt": "2027-01-01T04:56:30.994Z",
+  "source": "Cloudflare Web Analytics / rumPageloadEventsAdaptiveGroups",
+  "timezone": "Asia/Shanghai",
+  "metrics": {
+    "pageViews": "Browser page load events; may be estimated through adaptive sampling",
+    "visits": "Page views initiated from a different website (referrer hostname differs); not unique users or GA4 sessions"
+  },
+  "sites": {
+    "running": {
+      "domain": "tasukikeifu.com",
+      "previousDay": {
+        "startDate": "2026-12-31",
+        "endDateExclusive": "2027-01-01",
+        "pageViews": 937,
+        "visits": 388,
+        "sampled": false
+      },
+      "dayBeforePrevious": {
+        "startDate": "2026-12-30",
+        "endDateExclusive": "2026-12-31",
+        "pageViews": 717,
+        "visits": 357,
+        "sampled": true
+      },
+      "comparison": {
+        "pageViews": {
+          "difference": 220,
+          "percent": 30.683403068340308
+        },
+        "visits": {
+          "difference": 31,
+          "percent": 8.683473389355742
+        }
+      },
+      "last30Days": {
+        "startDate": "2026-12-02",
+        "endDateExclusive": "2027-01-01",
+        "pageViews": 8555,
+        "visits": 2962,
+        "sampled": true
+      }
+    }
+  },
+  "reportDate": "2026-12-31",
+  "products": [
+    {
+      "key": "running",
+      "kind": "website",
+      "name": "Tasuki Keifu",
+      "nameZh": "跑步数据站",
+      "url": "https://tasukikeifu.com"
+    }
+  ],
+  "daily": [
+    {
+      "date": "2026-12-02",
+      "sites": {
+        "running": {
+          "pageViews": 90,
+          "visits": 30,
+          "sampled": true
+        }
+      }
+    },
+    {
+      "date": "2026-12-03",
+      "sites": {
+        "running": {
+          "pageViews": 30,
+          "visits": 0,
+          "sampled": true
+        }
+      }
+    },
+    {
+      "date": "2026-12-04",
+      "sites": {
+        "running": {
+          "pageViews": 40,
+          "visits": 20,
+          "sampled": true
+        }
+      }
+    },
+    {
+      "date": "2026-12-05",
+      "sites": {
+        "running": {
+          "pageViews": 70,
+          "visits": 40,
+          "sampled": true
+        }
+      }
+    },
+    {
+      "date": "2026-12-06",
+      "sites": {
+        "running": {
+          "pageViews": 30,
+          "visits": 20,
+          "sampled": true
+        }
+      }
+    },
+    {
+      "date": "2026-12-07",
+      "sites": {
+        "running": {
+          "pageViews": 50,
+          "visits": 30,
+          "sampled": true
+        }
+      }
+    },
+    {
+      "date": "2026-12-08",
+      "sites": {
+        "running": {
+          "pageViews": 40,
+          "visits": 20,
+          "sampled": true
+        }
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "sites": {
+        "running": {
+          "pageViews": 70,
+          "visits": 30,
+          "sampled": true
+        }
+      }
+    },
+    {
+      "date": "2026-12-10",
+      "sites": {
+        "running": {
+          "pageViews": 100,
+          "visits": 40,
+          "sampled": true
+        }
+      }
+    },
+    {
+      "date": "2026-12-11",
+      "sites": {
+        "running": {
+          "pageViews": 60,
+          "visits": 10,
+          "sampled": true
+        }
+      }
+    },
+    {
+      "date": "2026-12-12",
+      "sites": {
+        "running": {
+          "pageViews": 30,
+          "visits": 10,
+          "sampled": true
+        }
+      }
+    },
+    {
+      "date": "2026-12-13",
+      "sites": {
+        "running": {
+          "pageViews": 50,
+          "visits": 40,
+          "sampled": true
+        }
+      }
+    },
+    {
+      "date": "2026-12-14",
+      "sites": {
+        "running": {
+          "pageViews": 250,
+          "visits": 30,
+          "sampled": true
+        }
+      }
+    },
+    {
+      "date": "2026-12-15",
+      "sites": {
+        "running": {
+          "pageViews": 70,
+          "visits": 20,
+          "sampled": true
+        }
+      }
+    },
+    {
+      "date": "2026-12-16",
+      "sites": {
+        "running": {
+          "pageViews": 190,
+          "visits": 30,
+          "sampled": true
+        }
+      }
+    },
+    {
+      "date": "2026-12-17",
+      "sites": {
+        "running": {
+          "pageViews": 310,
+          "visits": 50,
+          "sampled": true
+        }
+      }
+    },
+    {
+      "date": "2026-12-18",
+      "sites": {
+        "running": {
+          "pageViews": 250,
+          "visits": 60,
+          "sampled": true
+        }
+      }
+    },
+    {
+      "date": "2026-12-19",
+      "sites": {
+        "running": {
+          "pageViews": 320,
+          "visits": 50,
+          "sampled": true
+        }
+      }
+    },
+    {
+      "date": "2026-12-20",
+      "sites": {
+        "running": {
+          "pageViews": 360,
+          "visits": 90,
+          "sampled": true
+        }
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "sites": {
+        "running": {
+          "pageViews": 1240,
+          "visits": 300,
+          "sampled": true
+        }
+      }
+    },
+    {
+      "date": "2026-12-22",
+      "sites": {
+        "running": {
+          "pageViews": 190,
+          "visits": 60,
+          "sampled": true
+        }
+      }
+    },
+    {
+      "date": "2026-12-23",
+      "sites": {
+        "running": {
+          "pageViews": 460,
+          "visits": 120,
+          "sampled": true
+        }
+      }
+    },
+    {
+      "date": "2026-12-24",
+      "sites": {
+        "running": {
+          "pageViews": 240,
+          "visits": 120,
+          "sampled": true
+        }
+      }
+    },
+    {
+      "date": "2026-12-25",
+      "sites": {
+        "running": {
+          "pageViews": 1102,
+          "visits": 503,
+          "sampled": false
+        }
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "sites": {
+        "running": {
+          "pageViews": 177,
+          "visits": 87,
+          "sampled": true
+        }
+      }
+    },
+    {
+      "date": "2026-12-27",
+      "sites": {
+        "running": {
+          "pageViews": 246,
+          "visits": 94,
+          "sampled": false
+        }
+      }
+    },
+    {
+      "date": "2026-12-28",
+      "sites": {
+        "running": {
+          "pageViews": 341,
+          "visits": 137,
+          "sampled": false
+        }
+      }
+    },
+    {
+      "date": "2026-12-29",
+      "sites": {
+        "running": {
+          "pageViews": 495,
+          "visits": 176,
+          "sampled": false
+        }
+      }
+    },
+    {
+      "date": "2026-12-30",
+      "sites": {
+        "running": {
+          "pageViews": 717,
+          "visits": 357,
+          "sampled": true
+        }
+      }
+    },
+    {
+      "date": "2026-12-31",
+      "sites": {
+        "running": {
+          "pageViews": 937,
+          "visits": 388,
+          "sampled": false
+        }
+      }
+    }
+  ]
+}
