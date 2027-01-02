@@ -21,12 +21,12 @@ Recent posts and longer notes are on [gelatoni.uk](https://gelatoni.uk/en/articl
 <!-- CONTRIBUTIONS:START -->
 ## Contributions, last 30 days
 
-2026-12-02 through 2026-12-31 · Asia/Shanghai · public repositories
+2026-12-03 through 2027-01-01 · Asia/Shanghai · public repositories
 
 | Repository | Commit | PR | Issue | Review |
 | --- | ---: | ---: | ---: | ---: |
-| [gelatoni-xh/tasuki-keifu](https://github.com/gelatoni-xh/tasuki-keifu) | 112 | 80 | 50 | 0 |
-| [gelatoni-xh/tasuki-keifu-agent](https://github.com/gelatoni-xh/tasuki-keifu-agent) | 56 | 45 | 36 | 0 |
+| [gelatoni-xh/tasuki-keifu](https://github.com/gelatoni-xh/tasuki-keifu) | 108 | 79 | 51 | 0 |
+| [gelatoni-xh/tasuki-keifu-agent](https://github.com/gelatoni-xh/tasuki-keifu-agent) | 50 | 41 | 34 | 0 |
 | [apache/iggy](https://github.com/apache/iggy) | 1 | 0 | 0 | 0 |
 | [apache/opennlp](https://github.com/apache/opennlp) | 1 | 0 | 0 | 0 |
 | [gelatoni-xh/gelatoni-xh](https://github.com/gelatoni-xh/gelatoni-xh) | 1 | 0 | 0 | 0 |
@@ -43,14 +43,14 @@ Recent posts and longer notes are on [gelatoni.uk](https://gelatoni.uk/en/articl
 <!-- TRAFFIC:START -->
 ## Service usage
 
-Previous day: **2026-12-31**, 00:00–24:00 Asia/Shanghai. Last 30 days: 2026-12-02 through 2026-12-31.
+Previous day: **2027-01-01**, 00:00–24:00 Asia/Shanghai. Last 30 days: 2026-12-03 through 2027-01-01.
 
 ### [Tasuki Keifu](https://tasukikeifu.com)
 
 | Metric | Prior day | Yesterday | Daily change | Last 30 days |
 | --- | ---: | ---: | ---: | ---: |
-| Views | 717 | 937 | +220 (+30.7%) | 8555 |
-| Visits | 357 | 388 | +31 (+8.7%) | 2962 |
+| Views | 937 | 8756 | +7819 (+834.5%) | 17379 |
+| Visits | 388 | 3747 | +3359 (+865.7%) | 6676 |
 
 Websites use Cloudflare Web Analytics. Scheduled at 08:00 Asia/Shanghai (may be delayed). [Definitions and history](./analytics/README.md).
 <!-- TRAFFIC:END -->
